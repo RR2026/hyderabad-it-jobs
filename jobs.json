@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:07:51.819951Z",
+ "updated": "2026-11-29T09:01:54.192389Z",
  "sample": false,
  "jobs": [
   {
@@ -95,28 +95,6 @@
     "VPN"
    ],
    "first_seen": "2026-11-20T08:50:32.526695Z",
-   "is_new": false
-  },
-  {
-   "id": "c226e73aa29f",
-   "title": "Desktop Support Engineer",
-   "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/desktop-support-engineer/svn-systech-india-private-limited/20059817",
-   "posted": "2026-11-11T00:00:00.000Z",
-   "score": 95,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-11-15T08:06:53.223982Z",
    "is_new": false
   },
   {
@@ -220,7 +198,7 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/it-support-engineer-iii-at-mitratech-4485830461",
-   "posted": "2026-11-27T13:00:00.000Z",
+   "posted": "2026-11-27T00:00:00.000Z",
    "score": 89,
    "matched": [
     "Active Directory",
@@ -230,6 +208,27 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-11-28T09:07:51.819951Z",
+   "is_new": true
+  },
+  {
+   "id": "a4bad1c0dc20",
+   "title": "L3 End User Computing Engineer",
+   "company": "GSPANN Technologies, Inc.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/l3-end-user-computing-engineer--hyderabad--e93bf1b2da4b820054b5d693a76ef1dc8",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 87,
+   "matched": [
+    "L1/L2 support",
+    "MFA",
+    "Microsoft 365",
+    "VPN"
+   ],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
    "is_new": true
   },
   {
@@ -373,25 +372,6 @@
    "is_new": false
   },
   {
-   "id": "286c550b5689",
-   "title": "Technical Support, Associate Specialist",
-   "company": "Blackbaud",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Blackbaud Careers",
-   "url": "https://careers.blackbaud.com/us/en/job/R0014741/Technical-Support-Associate-Specialist",
-   "posted": "2026-11-10T00:00:00.000Z",
-   "score": 76,
-   "matched": [
-    "MFA",
-    "Salesforce"
-   ],
-   "first_seen": "2026-11-15T08:06:53.223982Z",
-   "is_new": false
-  },
-  {
    "id": "7a510236af2a",
    "title": "Service Delivery Client Engineering -Remote Engineer (L2)",
    "company": "NTT India Private Limited",
@@ -409,7 +389,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bb6acc1070c5",
@@ -428,7 +408,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a3495dbe7ea8",
@@ -485,7 +465,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9acd7536fe38",
@@ -504,7 +484,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "86c99277f4ad",
@@ -602,6 +582,25 @@
    "is_new": false
   },
   {
+   "id": "c47224e27134",
+   "title": "ServiceNow Developers (Finance & SAP Integration)",
+   "company": "Optimum Solutions Pte Ltd",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/servicenow-developers-finance-sap-integration-optimum-solutions-pte-ltd-hyderabad--fj-2489644048",
+   "posted": "2026-11-27T00:00:00.000Z",
+   "score": 69,
+   "matched": [
+    "Azure",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
+   "is_new": true
+  },
+  {
    "id": "f9aebf135860",
    "title": "L3 Support Engineer",
    "company": "algoleap",
@@ -640,6 +639,24 @@
    "is_new": false
   },
   {
+   "id": "c58680ccd554",
+   "title": "ServiceNow Developer with UI Customization and Playbook",
+   "company": "Cygnus Professionals Inc.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/servicenow-developer-with-ui-customization-and-playbook-cygnus-professionals-inc-hyderabad--fj-2489643968",
+   "posted": "2026-11-27T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
+   "is_new": true
+  },
+  {
    "id": "e168b0c1cef4",
    "title": "AMS Support Engineer - GE Vernova APM",
    "company": "Nubes Inc",
@@ -655,7 +672,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7b8bc24e5a88",
@@ -746,7 +763,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d66184154290",
@@ -783,7 +800,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2e7f2aa9739e",
@@ -801,7 +818,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "48f07f7d69b1",
@@ -856,7 +873,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7467f5ad2574",
@@ -874,7 +891,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6c3805247b8b",
@@ -886,13 +903,13 @@
    "degree": "any",
    "source": "Jooble",
    "url": "https://in.jooble.org/jdp/-736536197576941507",
-   "posted": "2026-11-26T13:00:00.000Z",
+   "posted": "2026-11-26T00:00:00.000Z",
    "score": 63,
    "matched": [
     "ServiceNow"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4fc34d79d961",
@@ -1129,6 +1146,26 @@
    "is_new": false
   },
   {
+   "id": "2c4b883b3b70",
+   "title": "Analyst, EUC",
+   "company": "ICE",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/analyst-euc-at-ice-4480324508",
+   "posted": "2026-11-27T00:00:00.000Z",
+   "score": 62,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "VPN"
+   ],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
+   "is_new": true
+  },
+  {
    "id": "e20c462b4c0b",
    "title": "Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking)",
    "company": "Tableau",
@@ -1148,36 +1185,22 @@
    "is_new": false
   },
   {
-   "id": "e564bfa064f9",
-   "title": "Analyst, Enforcement and Reporting (Fraud Reporting)",
-   "company": "Tide Software BV",
+   "id": "e52ac2ddbce0",
+   "title": "Servicenow Hrsd + Csm Developer / Consultant Hyderabad",
+   "company": "Techaivv Technologies",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "voice",
+   "voice": "",
    "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/analyst-enforcement-and-reporting-fraud-reporting--hyderabad--e0ae8959e453b96b05130a558432693ce",
-   "posted": "2026-11-11T00:00:00.000Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-11-15T08:06:53.223982Z",
-   "is_new": false
-  },
-  {
-   "id": "4e9e7df0edf2",
-   "title": "Walk In Tech Mahindra Is Hiring For Trust & Safety Fraud Analyst Hyderabad (India)",
-   "company": "Tech Mahindra",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/3109701630711300096",
-   "posted": "2026-11-12T00:00:00.000Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-11-15T08:06:53.223982Z",
-   "is_new": false
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-hrsd-csm-developer-consultant-hyderabad/techaivv-technologies/20143112",
+   "posted": "2026-11-26T00:00:00.000Z",
+   "score": 61,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
+   "is_new": true
   },
   {
    "id": "e4f8f7b9304c",
@@ -1195,42 +1218,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-20T08:50:32.526695Z",
-   "is_new": false
-  },
-  {
-   "id": "b06ff1b18f84",
-   "title": "Support Engineer III, BXT",
-   "company": "Amazon Railings",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/support-engineer-iii-bxt-amazon-railings-hyderabad-secunderabad-telangana-69812019",
-   "posted": "2026-11-14T00:00:00.000Z",
-   "score": 59,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-15T08:06:53.223982Z",
-   "is_new": false
-  },
-  {
-   "id": "24e9fda74378",
-   "title": "Specialist, ServiceNow Platform Operations - Technology Workflows",
-   "company": "MSD",
-   "location": "Secunderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "check",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/specialist-servicenow-platform-operations-technology-workflows-msd-hyderabad-secunderabad-telangana-69811039",
-   "posted": "2026-11-14T00:00:00.000Z",
-   "score": 59,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-15T08:06:53.223982Z",
    "is_new": false
   },
   {
@@ -1304,6 +1291,38 @@
    "is_new": false
   },
   {
+   "id": "888754d2aeba",
+   "title": "Support Engineer 1",
+   "company": "Oracle",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/support-engineer-1--hyderabad--e2194b398f7915474ddeba476254199e3",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-11-24T11:21:27.937241Z",
+   "is_new": false
+  },
+  {
+   "id": "d732a4d6c43f",
+   "title": "Fraud Analyst - Debit Cards, Credit Card",
+   "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-analyst-debit-cards-credit-card/converse-placement-services-india-private-limited/20127564",
+   "posted": "2026-11-23T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-11-25T10:06:17.029344Z",
+   "is_new": false
+  },
+  {
    "id": "7964f042184c",
    "title": "Associate - Service Desk",
    "company": "Microland Limited",
@@ -1333,38 +1352,6 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "d732a4d6c43f",
-   "title": "Fraud Analyst - Debit Cards, Credit Card",
-   "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-analyst-debit-cards-credit-card/converse-placement-services-india-private-limited/20127564",
-   "posted": "2026-11-23T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "888754d2aeba",
-   "title": "Support Engineer 1",
-   "company": "Oracle",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/support-engineer-1-at-oracle-4492640380",
-   "posted": "2026-11-23T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-24T11:21:27.937241Z",
    "is_new": false
   },
   {
@@ -1550,6 +1537,22 @@
    "is_new": false
   },
   {
+   "id": "ca0e96d893e5",
+   "title": "Fraud Analyst-Credit Cards",
+   "company": "Impetus Career Consultants",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/fraud-analyst-credit-cards-impetus-career-consultants-hyderabad-secunderabad-telangana-69968495",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 53,
+   "matched": [],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
+   "is_new": true
+  },
+  {
    "id": "6867845187bb",
    "title": "App Dev & Support Engineer II",
    "company": "Conduent",
@@ -1564,6 +1567,24 @@
    "matched": [],
    "first_seen": "2026-11-18T08:49:52.732512Z",
    "is_new": false
+  },
+  {
+   "id": "0207b1381373",
+   "title": "ServiceNow Developer with ITSM, CMDB, UI Builder, Playbooks exp - 4-6 Years - Immediate joiners",
+   "company": "Cygnus Professionals Inc.",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/servicenow-developer-with-itsm-cmdb-ui-builder-playbooks-exp-4-6-years-immediate-joiners-cygnus-professionals-inc-hyderabad-secunderabad-telangana-69952748",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 52,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
+   "is_new": true
   },
   {
    "id": "36a4a2453657",
@@ -1670,24 +1691,6 @@
    "is_new": false
   },
   {
-   "id": "2d83a844f2a0",
-   "title": "Application Development Engineer",
-   "company": "SERVICENOW SOFTWARE DEVELOPMENT INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/applications-dev-engineer-1557719574",
-   "posted": "2026-11-12T00:00:00.000Z",
-   "score": 50,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-15T08:06:53.223982Z",
-   "is_new": false
-  },
-  {
    "id": "b7555e179552",
    "title": "Support Specialist",
    "company": "InvoiceCloud, Inc.",
@@ -1738,6 +1741,24 @@
    "score": 42,
    "matched": [],
    "first_seen": "2026-11-27T09:54:03.383401Z",
+   "is_new": false
+  },
+  {
+   "id": "8df56e1613c9",
+   "title": "IT Engineer - Networking & Infrastructure",
+   "company": "PureSpectrum",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/it-engineer-networking-infrastructure-purespectrum-hyderabad-secunderabad-telangana-69952043",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 41,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
    "is_new": true
   },
   {
@@ -1857,7 +1878,7 @@
    "score": 35,
    "matched": [],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8261a3a8d3ad",
@@ -1909,22 +1930,6 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-11-24T11:21:27.937241Z",
-   "is_new": false
-  },
-  {
-   "id": "96afb5d1ba5d",
-   "title": "R&D Regional Systems Functional Analyst",
-   "company": "Mars International",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "BeBee",
-   "url": "https://bebee.com/in/jobs/rd-regional-systems-functional-analyst-mars-international-hyderabad--t7xk-933571736",
-   "posted": "2026-11-12T00:00:00.000Z",
-   "score": 33,
-   "matched": [],
-   "first_seen": "2026-11-15T08:06:53.223982Z",
    "is_new": false
   },
   {
