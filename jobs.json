@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:01:54.192389Z",
+ "updated": "2026-11-30T10:12:27.374209Z",
  "sample": false,
  "jobs": [
   {
@@ -142,6 +142,29 @@
    "is_new": false
   },
   {
+   "id": "8bbc920db129",
+   "title": "Desktop Support Analyst",
+   "company": "Protolabs",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/desktop-support-analyst-protolabs-hyderabad-secunderabad-telangana-70009833",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 91,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "Intune",
+    "L1/L2 support",
+    "Microsoft 365",
+    "VPN"
+   ],
+   "first_seen": "2026-11-30T10:12:27.374209Z",
+   "is_new": true
+  },
+  {
    "id": "e07ea9261804",
    "title": "Service Desk Agent (French Bilingual)",
    "company": "Momentum Financial Services Group",
@@ -163,29 +186,6 @@
     "VPN"
    ],
    "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": true
-  },
-  {
-   "id": "709ae3cd32cc",
-   "title": "Technical Service Desk Analyst L1",
-   "company": "Unisys",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/technical-service-desk-analyst-l1-unisys-hyderabad-secunderabad-telangana-69810830",
-   "posted": "2026-11-14T00:00:00.000Z",
-   "score": 91,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "Microsoft 365",
-    "ServiceNow",
-    "VPN"
-   ],
-   "first_seen": "2026-11-16T08:15:25.247533Z",
    "is_new": false
   },
   {
@@ -208,7 +208,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a4bad1c0dc20",
@@ -229,7 +229,7 @@
     "VPN"
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "eed3c372d387",
@@ -292,6 +292,26 @@
    "is_new": false
   },
   {
+   "id": "55e70d51fe8a",
+   "title": "Walk-in || Technical Support Voice",
+   "company": "Jobography Recruiting Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Trabajo.org",
+   "url": "https://in.trabajo.org/job-5036-db2407a758150875630fc374252679f7",
+   "posted": "2026-11-24T00:00:00.000Z",
+   "score": 79,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support",
+    "VPN"
+   ],
+   "first_seen": "2026-11-30T10:12:27.374209Z",
+   "is_new": true
+  },
+  {
    "id": "e3784a6a507c",
    "title": "IT Support Mitarbeiter (m/w/d) - Service Desk & Anwendersupport",
    "company": "HPM Die Handwerksgruppe",
@@ -309,7 +329,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "21facfaf7500",
@@ -430,25 +450,6 @@
    "is_new": false
   },
   {
-   "id": "6d40bfe60d9b",
-   "title": "Service Desk Engineer Pan India Wfo Hyderabad",
-   "company": "Shivoham InfoSolutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Kit Job",
-   "url": "https://www.kitjob.in/job/352681264/service-desk-engineer-pan-india-wfo-hyderabad",
-   "posted": "2026-11-13T00:00:00.000Z",
-   "score": 72,
-   "matched": [
-    "Hardware troubleshooting",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-16T08:15:25.247533Z",
-   "is_new": false
-  },
-  {
    "id": "5d19c050cb20",
    "title": "Technical Support Specialist - Troubleshooting, Active Directory",
    "company": "Accentrix Solutions",
@@ -563,25 +564,6 @@
    "is_new": false
   },
   {
-   "id": "aaca5da827a4",
-   "title": "Technical Support Specialist - Troubleshooting, Windows, Microsoft 365",
-   "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/technical-support-specialist-troubleshooting-windows-microsoft/livec-staffing-services-private-limited/20071064",
-   "posted": "2026-11-14T00:00:00.000Z",
-   "score": 71,
-   "matched": [
-    "Hardware troubleshooting",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-11-16T08:15:25.247533Z",
-   "is_new": false
-  },
-  {
    "id": "c47224e27134",
    "title": "ServiceNow Developers (Finance & SAP Integration)",
    "company": "Optimum Solutions Pte Ltd",
@@ -598,7 +580,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f9aebf135860",
@@ -639,6 +621,24 @@
    "is_new": false
   },
   {
+   "id": "80003914a075",
+   "title": "Technical Support Executive - PST Shift",
+   "company": "Techdome",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Jobaaj",
+   "url": "https://www.jobaaj.com/job/techdome-technical-support-executive-pst-shift-hyderabad-india-indore-india-2-to-5-years-2167678",
+   "posted": "2026-11-29T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-11-16T08:15:25.247533Z",
+   "is_new": false
+  },
+  {
    "id": "c58680ccd554",
    "title": "ServiceNow Developer with UI Customization and Playbook",
    "company": "Cygnus Professionals Inc.",
@@ -654,7 +654,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e168b0c1cef4",
@@ -726,24 +726,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-19T09:04:31.406235Z",
-   "is_new": false
-  },
-  {
-   "id": "80003914a075",
-   "title": "Technical Support Executive (PST Shift)",
-   "company": "Techdome",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "SimplyHired",
-   "url": "https://www.simplyhired.co.in/job/_NcYPbE-kC43EXbFMyPdMNFVkVIXkSKlUTQZdAVyVrs4TdXhywC7Vg",
-   "posted": "2026-11-16T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-16T08:15:25.247533Z",
    "is_new": false
   },
   {
@@ -858,6 +840,24 @@
    "is_new": false
   },
   {
+   "id": "774483d41c41",
+   "title": "Desktop Support Technician",
+   "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/desktop-support-technician/svn-systech-india-private-limited/20131999",
+   "posted": "2026-11-24T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-11-26T09:49:20.253216Z",
+   "is_new": false
+  },
+  {
    "id": "6de3c3b2d853",
    "title": "Product Support Engineer",
    "company": "ITP Software India Pvt Ltd",
@@ -874,6 +874,24 @@
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
+  },
+  {
+   "id": "7f6715dd94a7",
+   "title": "385751 Network Support Engineer Hyderabad (India)",
+   "company": "Gratitude",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/network-support-engineer-hyderabad-india/gratitude/20170266?jobtype=cr&position_in_results=4",
+   "posted": "2026-11-29T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-11-30T10:12:27.374209Z",
+   "is_new": true
   },
   {
    "id": "7467f5ad2574",
@@ -945,24 +963,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "774483d41c41",
-   "title": "Desktop Support Technician",
-   "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/desktop-support-technician/svn-systech-india-private-limited/20131999",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-26T09:49:20.253216Z",
    "is_new": false
   },
   {
@@ -1110,24 +1110,6 @@
    "is_new": false
   },
   {
-   "id": "a694a5fcd2a6",
-   "title": "Technical Support Associate \u2013 Global  Process",
-   "company": "Gratitude Inc",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "MyGlit ATS",
-   "url": "https://myglit.com/india/job/gratitude-india-technical-support-associate-global-voice-process-hyderabad-0BZ6",
-   "posted": "2026-11-11T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-16T08:15:25.247533Z",
-   "is_new": false
-  },
-  {
    "id": "202ca0ff186e",
    "title": "Desktop Support Engineer - Technical Support, IT Support, Remote Support",
    "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
@@ -1163,7 +1145,7 @@
     "VPN"
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e20c462b4c0b",
@@ -1200,7 +1182,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e4f8f7b9304c",
@@ -1230,7 +1212,7 @@
    "degree": "check",
    "source": "Shine",
    "url": "https://www.shine.com/jobs/rma-technical-support-engineer/orbcomm/20143741?jobtype=cr&position_in_results=4",
-   "posted": "2026-11-26T00:00:00.000Z",
+   "posted": "2026-11-25T00:00:00.000Z",
    "score": 57,
    "matched": [
     "Hardware troubleshooting"
@@ -1254,7 +1236,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "94a8a11e2f09",
@@ -1273,6 +1255,22 @@
    ],
    "first_seen": "2026-11-25T10:06:17.029344Z",
    "is_new": false
+  },
+  {
+   "id": "990058b64a31",
+   "title": "Support Engineer, Associate",
+   "company": "Qualcomm",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/support-engineer-associate/qualcomm/20142400",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-11-30T10:12:27.374209Z",
+   "is_new": true
   },
   {
    "id": "52e2c96fa575",
@@ -1550,7 +1548,7 @@
    "score": 53,
    "matched": [],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6867845187bb",
@@ -1584,7 +1582,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "36a4a2453657",
@@ -1759,7 +1757,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8fe2f81438a7",
@@ -1896,7 +1894,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e0b48f536312",
