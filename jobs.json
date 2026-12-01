@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:12:27.374209Z",
+ "updated": "2026-12-01T17:45:51.187342Z",
  "sample": false,
  "jobs": [
   {
@@ -162,7 +162,7 @@
     "VPN"
    ],
    "first_seen": "2026-11-30T10:12:27.374209Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e07ea9261804",
@@ -187,6 +187,31 @@
    ],
    "first_seen": "2026-11-28T09:07:51.819951Z",
    "is_new": false
+  },
+  {
+   "id": "fd23207359d8",
+   "title": "Service Desk Engineer - L2 (Enduser Support)",
+   "company": "Itc Infotech India",
+   "location": "Secunderabad",
+   "mode": "hybrid",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/service-desk-engineer-l2-enduser-support-itc-infotech-india-hyderabad-secunderabad-telangana-69956103",
+   "posted": "2026-11-27T00:00:00.000Z",
+   "score": 90,
+   "matched": [
+    "Active Directory",
+    "Azure",
+    "Hardware troubleshooting",
+    "Intune",
+    "L1/L2 support",
+    "MFA",
+    "Microsoft 365",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
   },
   {
    "id": "49587531783d",
@@ -309,7 +334,7 @@
     "VPN"
    ],
    "first_seen": "2026-11-30T10:12:27.374209Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e3784a6a507c",
@@ -392,6 +417,45 @@
    "is_new": false
   },
   {
+   "id": "6cd80bc291a4",
+   "title": "Power Platform Support Engineer",
+   "company": "WaferWire Cloud Technologies",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/power-platform-support-engineer-at-waferwire-cloud-technologies-4494980976",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Azure",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
+  },
+  {
+   "id": "99a0aa5c4e15",
+   "title": "End User Support - Associate Services Specialist I - Hyderabad",
+   "company": "Deloitte",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/end-user-support-associate-services-specialist-i-hyderabad-deloitte-hyderabad-secunderabad-telangana-69984368",
+   "posted": "2026-11-27T00:00:00.000Z",
+   "score": 75,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
+  },
+  {
    "id": "7a510236af2a",
    "title": "Service Delivery Client Engineering -Remote Engineer (L2)",
    "company": "NTT India Private Limited",
@@ -429,6 +493,25 @@
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
+  },
+  {
+   "id": "3b8555554455",
+   "title": "Product Support Specialist - L1 | Hyderabad | Night Shift - US",
+   "company": "Cornerstone OnDemand",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/product-support-specialist-l1-hyderabad-night-shift-us-at-cornerstone-ondemand-4459880399",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 72,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
   },
   {
    "id": "a3495dbe7ea8",
@@ -573,7 +656,7 @@
    "degree": "any",
    "source": "BeBee",
    "url": "https://bebee.com/in/jobs/servicenow-developers-finance-sap-integration-optimum-solutions-pte-ltd-hyderabad--fj-2489644048",
-   "posted": "2026-11-27T00:00:00.000Z",
+   "posted": "2026-11-26T00:00:00.000Z",
    "score": 69,
    "matched": [
     "Azure",
@@ -621,22 +704,40 @@
    "is_new": false
   },
   {
-   "id": "80003914a075",
-   "title": "Technical Support Executive - PST Shift",
-   "company": "Techdome",
+   "id": "eabc573fb0b2",
+   "title": "ServiceNow Developer with UI Customization and Playbook (Hyderabad)",
+   "company": "Cygnus Professionals",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "nonvoice",
+   "voice": "",
    "degree": "any",
-   "source": "Jobaaj",
-   "url": "https://www.jobaaj.com/job/techdome-technical-support-executive-pst-shift-hyderabad-india-indore-india-2-to-5-years-2167678",
-   "posted": "2026-11-29T00:00:00.000Z",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-developer-with-ui-customization-and-playbook-hyderabad/cygnus-professionals/20166957",
+   "posted": "2026-11-28T00:00:00.000Z",
    "score": 68,
    "matched": [
-    "L1/L2 support"
+    "ServiceNow"
    ],
-   "first_seen": "2026-11-16T08:15:25.247533Z",
-   "is_new": false
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
+  },
+  {
+   "id": "945a2d28cb5c",
+   "title": "ServiceNow Developer  UI Builder & Integrations (Hyderabad)",
+   "company": "Cygnus Professionals Inc",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-developer-ui-builder-integrations-hyderabad/cygnus-professionals-inc/20165594",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
   },
   {
    "id": "c58680ccd554",
@@ -729,6 +830,25 @@
    "is_new": false
   },
   {
+   "id": "f556d28b9cad",
+   "title": "Platform Support Engineer (L2)",
+   "company": "NTT DATA",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "check",
+   "source": "NTT DATA Careers",
+   "url": "https://careers.nttdata.com/de/de/job/R-152067/Platform-Support-Engineer-L2",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 67,
+   "matched": [
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
+  },
+  {
    "id": "bf0521efbab7",
    "title": "Platform Support Engineer Level 2",
    "company": "NTT DATA Global Delivery Services Ltd",
@@ -776,13 +896,31 @@
    "degree": "check",
    "source": "Apna Jobs",
    "url": "https://apna.co/job/hyderabad/salesforce-support-engineer-industries-revenue-clo-1460326215",
-   "posted": "2026-11-27T00:00:00.000Z",
+   "posted": "2026-11-26T00:00:00.000Z",
    "score": 64,
    "matched": [
     "Salesforce"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
+  },
+  {
+   "id": "5ffdda6a5724",
+   "title": "Associate Specialist - ServiceNow HRSD",
+   "company": "Electronic Arts (EA)",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/associate-specialist-servicenow-hrsd-at-electronic-arts-ea-4494559301",
+   "posted": "2026-11-30T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
   },
   {
    "id": "2e7f2aa9739e",
@@ -840,6 +978,24 @@
    "is_new": false
   },
   {
+   "id": "1173eab19a6a",
+   "title": "Executive Support Engineer Vista Hyderabad (India)",
+   "company": "BOOKMYSHOW.COM",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/executive-support-engineer-vista-hyderabad-india/bookmyshowcom/20143979",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
+  },
+  {
    "id": "774483d41c41",
    "title": "Desktop Support Technician",
    "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
@@ -891,7 +1047,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-11-30T10:12:27.374209Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7467f5ad2574",
@@ -1110,24 +1266,6 @@
    "is_new": false
   },
   {
-   "id": "202ca0ff186e",
-   "title": "Desktop Support Engineer - Technical Support, IT Support, Remote Support",
-   "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/desktop-support-engineer-technical-support-it-support-remote-support/svn-systech-india-private-limited/20059277",
-   "posted": "2026-11-11T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-17T09:29:48.896826Z",
-   "is_new": false
-  },
-  {
    "id": "2c4b883b3b70",
    "title": "Analyst, EUC",
    "company": "ICE",
@@ -1185,6 +1323,22 @@
    "is_new": false
   },
   {
+   "id": "7fbe2e8df828",
+   "title": "Data Analyst - Risk & Fraud",
+   "company": "YourMoneyWise",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/data-analyst-risk-fraud--hyderabad--e23b2a487d80da9e1efa7f32ef4d8318a",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
+  },
+  {
    "id": "e4f8f7b9304c",
    "title": "Junior Service Desk Engineer",
    "company": "Guidehouse India Pvt Ltd",
@@ -1201,6 +1355,24 @@
    ],
    "first_seen": "2026-11-20T08:50:32.526695Z",
    "is_new": false
+  },
+  {
+   "id": "90a943ed5b93",
+   "title": "ServiceNow Administrator Training for HR Administrator in Manikonda",
+   "company": "UrbanPro.com",
+   "location": "Manikonda",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "UrbanPro Jobs",
+   "url": "https://jobs.urbanpro.com/hyderabad/servicenow-administrator-training-for-hr-administrator-in-manikonda-in-manikonda/68076270",
+   "posted": "2026-12-01T10:00:00.000Z",
+   "score": 58,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
   },
   {
    "id": "da8e463f0e64",
@@ -1257,6 +1429,22 @@
    "is_new": false
   },
   {
+   "id": "f131749ef9f0",
+   "title": "Customer Care-Technical Support Specialist",
+   "company": "UWorld",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/customer-care-technical-support-specialist-at-uworld-4492366067",
+   "posted": "2026-12-01T07:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
+  },
+  {
    "id": "990058b64a31",
    "title": "Support Engineer, Associate",
    "company": "Qualcomm",
@@ -1270,7 +1458,7 @@
    "score": 56,
    "matched": [],
    "first_seen": "2026-11-30T10:12:27.374209Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "52e2c96fa575",
@@ -1481,22 +1669,6 @@
    "is_new": false
   },
   {
-   "id": "0ef3e0bff565",
-   "title": "Customer Service Executive / Technical Support Executive",
-   "company": "Gratitude India",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "SimplyHired",
-   "url": "https://www.simplyhired.co.in/job/TgALq4NbEVjNyQlRpZi8YCgZsZB5rNk0BzA-FHcDz4YNAu-r3C0KUw",
-   "posted": "2026-11-12T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-17T09:29:48.896826Z",
-   "is_new": false
-  },
-  {
    "id": "536dfa39197e",
    "title": "Escalation Specialist (SME) - Technical voice support",
    "company": "HTC Global Services",
@@ -1533,6 +1705,22 @@
    ],
    "first_seen": "2026-11-23T09:26:20.983998Z",
    "is_new": false
+  },
+  {
+   "id": "3a2bfb41e70e",
+   "title": "Fraud Analyst-Credit Card Risk",
+   "company": "Impetus Career Consultants",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/fraud-analyst-credit-card-risk-impetus-career-consultants-hyderabad-telangana--t7xk-979251082",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 53,
+   "matched": [],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
   },
   {
    "id": "ca0e96d893e5",
@@ -1601,22 +1789,6 @@
    "is_new": false
   },
   {
-   "id": "1898393b4c80",
-   "title": "Fraud Analyst Hyderabad (India)",
-   "company": "Buzzworks Business Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-analyst-hyderabad-india/buzzworks-business-services/20086752",
-   "posted": "2026-11-16T00:00:00.000Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-11-17T09:29:48.896826Z",
-   "is_new": false
-  },
-  {
    "id": "5db181ffed27",
    "title": "Support and Service Engineer",
    "company": "Propix Technologies Private Limited",
@@ -1671,24 +1843,6 @@
    "is_new": false
   },
   {
-   "id": "b08207fd9c6a",
-   "title": "Research EngineerScientist",
-   "company": "ServiceNow",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "any",
-   "source": "Talent.com",
-   "url": "https://in.talent.com/view?id=646298226647697938",
-   "posted": "2026-11-16T00:00:00.000Z",
-   "score": 50,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-17T09:29:48.896826Z",
-   "is_new": false
-  },
-  {
    "id": "b7555e179552",
    "title": "Support Specialist",
    "company": "InvoiceCloud, Inc.",
@@ -1706,6 +1860,24 @@
    ],
    "first_seen": "2026-11-24T11:21:27.937241Z",
    "is_new": false
+  },
+  {
+   "id": "197bd5beebf6",
+   "title": "Early in Career Recruiter | APAC & EMEA",
+   "company": "servicenow",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/early-in-career-recruiter-apac-emea-servicenow-hyderabad-secunderabad-telangana-69964220",
+   "posted": "2026-11-27T00:00:00.000Z",
+   "score": 46,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
   },
   {
    "id": "e3ea0fd15769",
@@ -1751,7 +1923,7 @@
    "degree": "check",
    "source": "Foundit",
    "url": "https://www.foundit.in/job/it-engineer-networking-infrastructure-purespectrum-hyderabad-secunderabad-telangana-69952043",
-   "posted": "2026-11-28T00:00:00.000Z",
+   "posted": "2026-11-27T00:00:00.000Z",
    "score": 41,
    "matched": [
     "Hardware troubleshooting"
@@ -1797,6 +1969,22 @@
    "is_new": false
   },
   {
+   "id": "dd58043c9571",
+   "title": "Deloitte- Product Support Specialist- SMB- Customer Strategy & Design",
+   "company": "Deloitte Shared Services India",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "check",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/deloitte-product-support-specialist-smb-customer-strategy-design--hyderabad--e8292d44db708d9a4580e9433ef0dc8a8",
+   "posted": "2026-11-27T00:00:00.000Z",
+   "score": 38,
+   "matched": [],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
+  },
+  {
    "id": "1bd882256f6f",
    "title": "Deal Desk Analyst Hyderabad (India)",
    "company": "Cognizant",
@@ -1828,22 +2016,6 @@
    "score": 37,
    "matched": [],
    "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "bafc8cbf08af",
-   "title": "Service Engineer & Drive Expert",
-   "company": "XPEEDAS INDUSTRIAL AUTOMATION TECHNOLOGIES",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "NextHire",
-   "url": "https://www.nexthireconsulting.com/jobs/view/service-engineer-drive-expert-at-xpeedas-industrial-automation-technologies-dkqwbxv2dy/",
-   "posted": "2026-11-15T00:00:00.000Z",
-   "score": 37,
-   "matched": [],
-   "first_seen": "2026-11-17T09:29:48.896826Z",
    "is_new": false
   },
   {
@@ -1945,6 +2117,22 @@
    "matched": [],
    "first_seen": "2026-11-19T09:04:31.406235Z",
    "is_new": false
+  },
+  {
+   "id": "ffb6bf55099e",
+   "title": "SAP PPQM Freshers (ITI / Diploma Freshers)",
+   "company": "Placement Baba",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/sap-ppqm-freshers-iti-diploma-freshers--hyderabad--e2fb65ec4083eed4dea11e0a2f313a292",
+   "posted": "2026-11-26T00:00:00.000Z",
+   "score": 30,
+   "matched": [],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": true
   }
  ]
 }
