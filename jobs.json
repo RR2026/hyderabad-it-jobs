@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:45:51.187342Z",
+ "updated": "2026-12-02T23:00:41.773247Z",
  "sample": false,
  "jobs": [
   {
@@ -24,6 +24,28 @@
    ],
    "first_seen": "2026-11-25T10:06:17.029344Z",
    "is_new": false
+  },
+  {
+   "id": "6134a02b6dc7",
+   "title": "Desktop Support Engineer",
+   "company": "UWorld, LLC",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Workable Jobs",
+   "url": "https://apply.workable.com/uworld/j/FCC97952E4/",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 96,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "MFA",
+    "ServiceNow",
+    "VPN"
+   ],
+   "first_seen": "2026-12-02T23:00:41.773247Z",
+   "is_new": true
   },
   {
    "id": "a9c1e03d978e",
@@ -98,29 +120,6 @@
    "is_new": false
   },
   {
-   "id": "7f990e99a87d",
-   "title": "End User Support Specialist",
-   "company": "Navsan",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/end-user-support-specialist-at-navsan-4490273727",
-   "posted": "2026-11-16T00:00:00.000Z",
-   "score": 93,
-   "matched": [
-    "Azure",
-    "Hardware troubleshooting",
-    "Intune",
-    "MFA",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-11-18T08:49:52.732512Z",
-   "is_new": false
-  },
-  {
    "id": "198394224a40",
    "title": "Linux Technical Support - Security",
    "company": "Sutherland Global Service Limited",
@@ -139,6 +138,30 @@
     "Salesforce"
    ],
    "first_seen": "2026-11-22T08:27:26.132937Z",
+   "is_new": false
+  },
+  {
+   "id": "e07ea9261804",
+   "title": "Service Desk Agent (French Bilingual)",
+   "company": "Momentum Financial Services Group",
+   "location": "Secunderabad",
+   "mode": "hybrid",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/service-desk-agent-french-bilingual-momentum-financial-services-group-hyderabad-secunderabad-telangana-69968679",
+   "posted": "2026-11-27T00:00:00.000Z",
+   "score": 91,
+   "matched": [
+    "Active Directory",
+    "Azure",
+    "Hardware troubleshooting",
+    "L1/L2 support",
+    "MFA",
+    "Microsoft 365",
+    "VPN"
+   ],
+   "first_seen": "2026-11-28T09:07:51.819951Z",
    "is_new": false
   },
   {
@@ -165,30 +188,6 @@
    "is_new": false
   },
   {
-   "id": "e07ea9261804",
-   "title": "Service Desk Agent (French Bilingual)",
-   "company": "Momentum Financial Services Group",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "NextHire",
-   "url": "https://www.nexthireconsulting.com/jobs/view/service-desk-agent-french-bilingual-at-momentum-financial-services-group-pdjuqop65y/",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 91,
-   "matched": [
-    "Active Directory",
-    "Azure",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "MFA",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": false
-  },
-  {
    "id": "fd23207359d8",
    "title": "Service Desk Engineer - L2 (Enduser Support)",
    "company": "Itc Infotech India",
@@ -211,6 +210,28 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": false
+  },
+  {
+   "id": "86f2c46535cd",
+   "title": "IT Support Engineer III",
+   "company": "Mitratech India",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "check",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/it-support-engineer-iii--hyderabad--eb7d21717a8c7cc8b5d77c96afe3e9006",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 89,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "L1/L2 support",
+    "MFA",
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-02T23:00:41.773247Z",
    "is_new": true
   },
   {
@@ -397,26 +418,6 @@
    "is_new": false
   },
   {
-   "id": "737aca468de1",
-   "title": "EUC - Remote Desktop Support Engineer - Virtual Drive 19th Nov",
-   "company": "Cerebra",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "BeBee",
-   "url": "https://bebee.com/in/jobs/euc-remote-desktop-support-engineer-virtual-drive-19th-nov-cerebra-hyderabad--t7xk-948446291",
-   "posted": "2026-11-17T00:00:00.000Z",
-   "score": 77,
-   "matched": [
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-11-18T08:49:52.732512Z",
-   "is_new": false
-  },
-  {
    "id": "6cd80bc291a4",
    "title": "Power Platform Support Engineer",
    "company": "WaferWire Cloud Technologies",
@@ -433,7 +434,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "99a0aa5c4e15",
@@ -453,7 +454,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7a510236af2a",
@@ -504,14 +505,14 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/product-support-specialist-l1-hyderabad-night-shift-us-at-cornerstone-ondemand-4459880399",
-   "posted": "2026-11-28T00:00:00.000Z",
+   "posted": "2026-11-27T00:00:00.000Z",
    "score": 72,
    "matched": [
     "L1/L2 support",
     "Salesforce"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a3495dbe7ea8",
@@ -719,7 +720,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "945a2d28cb5c",
@@ -737,7 +738,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c58680ccd554",
@@ -846,7 +847,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bf0521efbab7",
@@ -920,7 +921,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2e7f2aa9739e",
@@ -978,6 +979,42 @@
    "is_new": false
   },
   {
+   "id": "6de3c3b2d853",
+   "title": "Product Support Engineer",
+   "company": "ITP Software India Pvt Ltd",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "SimplyHired",
+   "url": "https://www.simplyhired.co.in/job/frlhqx1SzOOs10Ru0aPiCTvZOwi4p_Lw2Nny22HnqF48d__kntetUA",
+   "posted": "2026-11-25T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-11-27T09:54:03.383401Z",
+   "is_new": false
+  },
+  {
+   "id": "1c76fe83ebb3",
+   "title": "Java Support Engineer - INF (8-15) YRS",
+   "company": "Infosys",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/java-support-engineer-inf-8-yrs/infosys/20164268",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-02T23:00:41.773247Z",
+   "is_new": true
+  },
+  {
    "id": "1173eab19a6a",
    "title": "Executive Support Engineer Vista Hyderabad (India)",
    "company": "BOOKMYSHOW.COM",
@@ -993,7 +1030,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "774483d41c41",
@@ -1011,24 +1048,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-26T09:49:20.253216Z",
-   "is_new": false
-  },
-  {
-   "id": "6de3c3b2d853",
-   "title": "Product Support Engineer",
-   "company": "ITP Software India Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "SimplyHired",
-   "url": "https://www.simplyhired.co.in/job/frlhqx1SzOOs10Ru0aPiCTvZOwi4p_Lw2Nny22HnqF48d__kntetUA",
-   "posted": "2026-11-26T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
   },
   {
@@ -1336,6 +1355,24 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": false
+  },
+  {
+   "id": "f01979a5862d",
+   "title": "Laptop Technician,Customer Support Executive",
+   "company": "Ishvora",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/laptop-technician-customer-support-executive-at-ishvora-4494581084",
+   "posted": "2026-11-30T00:00:00.000Z",
+   "score": 59,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-02T23:00:41.773247Z",
    "is_new": true
   },
   {
@@ -1372,7 +1409,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "da8e463f0e64",
@@ -1438,11 +1475,11 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/customer-care-technical-support-specialist-at-uworld-4492366067",
-   "posted": "2026-12-01T07:00:00.000Z",
+   "posted": "2026-11-30T00:00:00.000Z",
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "990058b64a31",
@@ -1475,6 +1512,22 @@
    "matched": [],
    "first_seen": "2026-11-24T11:21:27.937241Z",
    "is_new": false
+  },
+  {
+   "id": "d04b69ce77f7",
+   "title": "System Administrator I  IT Support (Hyderabad)",
+   "company": "Colruyt Group India",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/system-administrator-i-it-support-hyderabad/colruyt-group-india/20171993?jobtype=cr&position_in_results=1",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-02T23:00:41.773247Z",
+   "is_new": true
   },
   {
    "id": "888754d2aeba",
@@ -1653,22 +1706,6 @@
    "is_new": false
   },
   {
-   "id": "0b6bf7b2dec1",
-   "title": "Junior Technical Support Associate - Fresher",
-   "company": "Educase India",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Internshala",
-   "url": "https://internshala.com/job/detail/fresher-junior-technical-support-associate-job-in-hyderabad-at-educase-india1794678625",
-   "posted": "2026-11-14T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-18T08:49:52.732512Z",
-   "is_new": false
-  },
-  {
    "id": "536dfa39197e",
    "title": "Escalation Specialist (SME) - Technical voice support",
    "company": "HTC Global Services",
@@ -1720,7 +1757,7 @@
    "score": 53,
    "matched": [],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ca0e96d893e5",
@@ -1736,22 +1773,6 @@
    "score": 53,
    "matched": [],
    "first_seen": "2026-11-29T09:01:54.192389Z",
-   "is_new": false
-  },
-  {
-   "id": "6867845187bb",
-   "title": "App Dev & Support Engineer II",
-   "company": "Conduent",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/app-dev-support-engineer-ii-at-conduent-4483316097",
-   "posted": "2026-11-14T00:00:00.000Z",
-   "score": 53,
-   "matched": [],
-   "first_seen": "2026-11-18T08:49:52.732512Z",
    "is_new": false
   },
   {
@@ -1773,20 +1794,22 @@
    "is_new": false
   },
   {
-   "id": "36a4a2453657",
-   "title": "Service Desk Trainer - US Process",
-   "company": "HTC Global Services",
+   "id": "2c03564dd868",
+   "title": "Managed Services Analyst II (EMS)",
+   "company": "GHX India",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/service-desk-trainer-us-process/htc-global-services/20113366",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-11-18T08:49:52.732512Z",
-   "is_new": false
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/managed-services-analyst-ii-ems-at-ghx-india-4479848899",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 50,
+   "matched": [
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-02T23:00:41.773247Z",
+   "is_new": true
   },
   {
    "id": "5db181ffed27",
@@ -1877,7 +1900,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e3ea0fd15769",
@@ -1932,25 +1955,6 @@
    "is_new": false
   },
   {
-   "id": "8fe2f81438a7",
-   "title": "Virtual Desktop Engineer",
-   "company": "Macquarie Group",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/virtual-desktop-engineer-at-macquarie-group-4490298822",
-   "posted": "2026-11-16T00:00:00.000Z",
-   "score": 41,
-   "matched": [
-    "Azure",
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-18T08:49:52.732512Z",
-   "is_new": false
-  },
-  {
    "id": "ae515d7b76d6",
    "title": "Network Operations Center - Analyst",
    "company": "Zelis Healthcare",
@@ -1982,7 +1986,7 @@
    "score": 38,
    "matched": [],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1bd882256f6f",
@@ -2132,7 +2136,7 @@
    "score": 30,
    "matched": [],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": true
+   "is_new": false
   }
  ]
 }
