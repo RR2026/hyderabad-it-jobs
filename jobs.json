@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:00:41.773247Z",
+ "updated": "2026-12-04T02:17:20.823524Z",
  "sample": false,
  "jobs": [
   {
@@ -45,7 +45,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a9c1e03d978e",
@@ -141,6 +141,29 @@
    "is_new": false
   },
   {
+   "id": "8bbc920db129",
+   "title": "Desktop Support Analyst",
+   "company": "Protolabs",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/desktop-support-analyst-protolabs-hyderabad-secunderabad-telangana-70009833",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 91,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "Intune",
+    "L1/L2 support",
+    "Microsoft 365",
+    "VPN"
+   ],
+   "first_seen": "2026-11-30T10:12:27.374209Z",
+   "is_new": false
+  },
+  {
    "id": "e07ea9261804",
    "title": "Service Desk Agent (French Bilingual)",
    "company": "Momentum Financial Services Group",
@@ -165,29 +188,6 @@
    "is_new": false
   },
   {
-   "id": "8bbc920db129",
-   "title": "Desktop Support Analyst",
-   "company": "Protolabs",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/desktop-support-analyst-protolabs-hyderabad-secunderabad-telangana-70009833",
-   "posted": "2026-11-28T00:00:00.000Z",
-   "score": 91,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "Intune",
-    "L1/L2 support",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-11-30T10:12:27.374209Z",
-   "is_new": false
-  },
-  {
    "id": "fd23207359d8",
    "title": "Service Desk Engineer - L2 (Enduser Support)",
    "company": "Itc Infotech India",
@@ -197,7 +197,7 @@
    "degree": "any",
    "source": "Foundit",
    "url": "https://www.foundit.in/job/service-desk-engineer-l2-enduser-support-itc-infotech-india-hyderabad-secunderabad-telangana-69956103",
-   "posted": "2026-11-27T00:00:00.000Z",
+   "posted": "2026-11-28T00:00:00.000Z",
    "score": 90,
    "matched": [
     "Active Directory",
@@ -232,7 +232,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "49587531783d",
@@ -477,6 +477,25 @@
    "is_new": false
   },
   {
+   "id": "3b8555554455",
+   "title": "Product Support Specialist - L1 | Hyderabad | Night Shift - US",
+   "company": "Cornerstone OnDemand",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/product-support-specialist-l1-hyderabad-night-shift-us-at-cornerstone-ondemand-4459880399",
+   "posted": "2026-11-28T00:00:00.000Z",
+   "score": 72,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": false
+  },
+  {
    "id": "bb6acc1070c5",
    "title": "Technical Support Engineer II \u2013 Channel Data Management (CDM)",
    "company": "Vendavo",
@@ -493,25 +512,6 @@
     "Salesforce"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
-   "id": "3b8555554455",
-   "title": "Product Support Specialist - L1 | Hyderabad | Night Shift - US",
-   "company": "Cornerstone OnDemand",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/product-support-specialist-l1-hyderabad-night-shift-us-at-cornerstone-ondemand-4459880399",
-   "posted": "2026-11-27T00:00:00.000Z",
-   "score": 72,
-   "matched": [
-    "L1/L2 support",
-    "Salesforce"
-   ],
-   "first_seen": "2026-12-01T17:45:51.187342Z",
    "is_new": false
   },
   {
@@ -705,6 +705,24 @@
    "is_new": false
   },
   {
+   "id": "af02ad101425",
+   "title": "Tech Support Engineer",
+   "company": "Ozonetel Communication Pvt Ltd",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/tech-support-engineer/ozonetel-communication-pvt-ltd/20173747",
+   "posted": "2026-11-29T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-04T02:17:20.823524Z",
+   "is_new": true
+  },
+  {
    "id": "eabc573fb0b2",
    "title": "ServiceNow Developer with UI Customization and Playbook (Hyderabad)",
    "company": "Cygnus Professionals",
@@ -810,24 +828,6 @@
     "Azure"
    ],
    "first_seen": "2026-11-21T08:31:32.162745Z",
-   "is_new": false
-  },
-  {
-   "id": "d490a2f447f0",
-   "title": "Consultant-Servicenow-secops",
-   "company": "NTT DATA Business Solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/consultant-servicenow-secops-at-ntt-data-business-solutions-4484077224",
-   "posted": "2026-11-18T11:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-19T09:04:31.406235Z",
    "is_new": false
   },
   {
@@ -979,6 +979,24 @@
    "is_new": false
   },
   {
+   "id": "1c76fe83ebb3",
+   "title": "Java Support Engineer - INF (8-15) YRS",
+   "company": "Infosys",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/java-support-engineer-inf-8-yrs/infosys/20164268",
+   "posted": "2026-12-02T23:00:41.773247Z",
+   "score": 63,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-02T23:00:41.773247Z",
+   "is_new": false
+  },
+  {
    "id": "6de3c3b2d853",
    "title": "Product Support Engineer",
    "company": "ITP Software India Pvt Ltd",
@@ -995,24 +1013,6 @@
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
-  },
-  {
-   "id": "1c76fe83ebb3",
-   "title": "Java Support Engineer - INF (8-15) YRS",
-   "company": "Infosys",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/java-support-engineer-inf-8-yrs/infosys/20164268",
-   "posted": "2026-11-28T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": true
   },
   {
    "id": "1173eab19a6a",
@@ -1249,42 +1249,6 @@
    "is_new": false
   },
   {
-   "id": "cb183454d6d2",
-   "title": "ServiceNow Developer - Itsm, Itom, Cmdb",
-   "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/servicenow-developer-itsm-itom-cmdb/converse-placement-services-india-private-limited/20082805",
-   "posted": "2026-11-14T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-19T09:04:31.406235Z",
-   "is_new": false
-  },
-  {
-   "id": "cb187d9f2510",
-   "title": "Servicenow Platform Engineering And Support 170155 Hyderabad (India)",
-   "company": "ADP",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/7681174660620222464",
-   "posted": "2026-11-13T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-19T09:04:31.406235Z",
-   "is_new": false
-  },
-  {
    "id": "2c4b883b3b70",
    "title": "Analyst, EUC",
    "company": "ICE",
@@ -1373,7 +1337,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e4f8f7b9304c",
@@ -1475,7 +1439,7 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/customer-care-technical-support-specialist-at-uworld-4492366067",
-   "posted": "2026-11-30T00:00:00.000Z",
+   "posted": "2026-12-01T17:45:51.187342Z",
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-01T17:45:51.187342Z",
@@ -1523,11 +1487,11 @@
    "degree": "any",
    "source": "Shine",
    "url": "https://www.shine.com/jobs/system-administrator-i-it-support-hyderabad/colruyt-group-india/20171993?jobtype=cr&position_in_results=1",
-   "posted": "2026-11-28T00:00:00.000Z",
+   "posted": "2026-11-29T00:00:00.000Z",
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "888754d2aeba",
@@ -1794,6 +1758,22 @@
    "is_new": false
   },
   {
+   "id": "070dac55ecf5",
+   "title": "Application and Production Support Engineer",
+   "company": "Invesco (india) Private Limited",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "check",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/eng-i-eng-run-1710437041",
+   "posted": "2026-11-30T00:00:00.000Z",
+   "score": 51,
+   "matched": [],
+   "first_seen": "2026-12-04T02:17:20.823524Z",
+   "is_new": true
+  },
+  {
    "id": "2c03564dd868",
    "title": "Managed Services Analyst II (EMS)",
    "company": "GHX India",
@@ -1809,7 +1789,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5db181ffed27",
@@ -1883,6 +1863,25 @@
    ],
    "first_seen": "2026-11-24T11:21:27.937241Z",
    "is_new": false
+  },
+  {
+   "id": "f9e9188c0bb1",
+   "title": "POS Functional Support Specialist",
+   "company": "OSI Digital",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/pos-functional-support-specialist-at-osi-digital-4497612873",
+   "posted": "2026-12-04T02:17:20.823524Z",
+   "score": 47,
+   "matched": [
+    "Azure",
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-04T02:17:20.823524Z",
+   "is_new": true
   },
   {
    "id": "197bd5beebf6",
@@ -2023,22 +2022,6 @@
    "is_new": false
   },
   {
-   "id": "cf50b6da371a",
-   "title": "Application Support - ASP.Net and C#",
-   "company": "Edvensoft Solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/application-support-asp-net-and-c%23-at-edvensoft-solutions-4490869502",
-   "posted": "2026-11-18T00:00:00.000Z",
-   "score": 37,
-   "matched": [],
-   "first_seen": "2026-11-19T09:04:31.406235Z",
-   "is_new": false
-  },
-  {
    "id": "9771faaf867c",
    "title": "Supply Planner & SAP Key User",
    "company": "Safran Aircraft Engine Services India Private Limited",
@@ -2104,22 +2087,6 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-11-24T11:21:27.937241Z",
-   "is_new": false
-  },
-  {
-   "id": "c819119e0118",
-   "title": "Assistant Vice President,Trade Investigations",
-   "company": "HSBC",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/assistant-vice-president-trade-investigations-at-hsbc-4490652175",
-   "posted": "2026-11-16T00:00:00.000Z",
-   "score": 31,
-   "matched": [],
-   "first_seen": "2026-11-19T09:04:31.406235Z",
    "is_new": false
   },
   {
