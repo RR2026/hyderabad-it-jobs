@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:17:20.823524Z",
+ "updated": "2026-12-05T09:28:57.445500Z",
  "sample": false,
  "jobs": [
   {
@@ -96,30 +96,6 @@
    "is_new": false
   },
   {
-   "id": "57f242906315",
-   "title": "Technical Service Desk - L1+/L2",
-   "company": "SHI Solutions India Pvt. Ltd.",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/technical-service-desk-l1%2B-l2-at-shi-solutions-india-pvt-ltd-4492412673?position=41&pageNum=0&refId=0%2BXOeYr%2Fm7Nwc9y8mgSGRQ%3D%3D&trackingId=kB9Ba7oC5z2tuyBlFI9%2FYQ%3D%3D",
-   "posted": "2026-11-19T00:00:00.000Z",
-   "score": 95,
-   "matched": [
-    "Active Directory",
-    "Azure",
-    "Hardware troubleshooting",
-    "Intune",
-    "L1/L2 support",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-11-20T08:50:32.526695Z",
-   "is_new": false
-  },
-  {
    "id": "198394224a40",
    "title": "Linux Technical Support - Security",
    "company": "Sutherland Global Service Limited",
@@ -213,6 +189,28 @@
    "is_new": false
   },
   {
+   "id": "52b5ff1502e2",
+   "title": "Technical Support Engineer - Remote or Hybrid",
+   "company": "Mitratech",
+   "location": "Secunderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "check",
+   "source": "Jooble",
+   "url": "https://in.jooble.org/rjdp/8563482740354239438",
+   "posted": "2026-12-05T09:28:57.445500Z",
+   "score": 89,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "L1/L2 support",
+    "MFA",
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-05T09:28:57.445500Z",
+   "is_new": true
+  },
+  {
    "id": "86f2c46535cd",
    "title": "IT Support Engineer III",
    "company": "Mitratech India",
@@ -266,7 +264,7 @@
    "degree": "any",
    "source": "JobLeads",
    "url": "https://www.jobleads.com/in/job/l3-end-user-computing-engineer--hyderabad--e93bf1b2da4b820054b5d693a76ef1dc8",
-   "posted": "2026-11-25T00:00:00.000Z",
+   "posted": "2026-11-29T09:01:54.192389Z",
    "score": 87,
    "matched": [
     "L1/L2 support",
@@ -315,26 +313,6 @@
     "VPN"
    ],
    "first_seen": "2026-11-26T09:49:20.253216Z",
-   "is_new": false
-  },
-  {
-   "id": "757031a8ab5a",
-   "title": "Support Engineer I",
-   "company": "Seismic",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "SimplyHired",
-   "url": "https://www.simplyhired.co.in/job/7tdXiKJw0lwVCoc5IV-am7oC9P_Tq-19fftBrNuITVumldKLdjdgZQ",
-   "posted": "2026-11-18T00:00:00.000Z",
-   "score": 80,
-   "matched": [
-    "L1/L2 support",
-    "Salesforce",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-20T08:50:32.526695Z",
    "is_new": false
   },
   {
@@ -398,24 +376,27 @@
    "is_new": false
   },
   {
-   "id": "0eb1d972a231",
-   "title": "Service Desk Analyst - Technical Support, Troubleshooting, Itil",
-   "company": "GHRS TRAINING LLP",
+   "id": "9bf4656f0826",
+   "title": "Associate IT Analyst",
+   "company": "Acumatica",
    "location": "Hyderabad",
-   "mode": "onsite",
+   "mode": "remote",
    "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/service-desk-analyst-technical-support-troubleshooting-itil/ghrs-training-llp/20070054",
-   "posted": "2026-11-13T00:00:00.000Z",
-   "score": 79,
+   "degree": "check",
+   "source": "Talent.com",
+   "url": "https://in.talent.com/view?id=643141912141040931",
+   "posted": "2026-12-05T09:28:57.445500Z",
+   "score": 78,
    "matched": [
-    "Active Directory",
+    "Azure",
     "Hardware troubleshooting",
-    "ServiceNow"
+    "Intune",
+    "L1/L2 support",
+    "Microsoft 365",
+    "VPN"
    ],
-   "first_seen": "2026-11-20T08:50:32.526695Z",
-   "is_new": false
+   "first_seen": "2026-12-05T09:28:57.445500Z",
+   "is_new": true
   },
   {
    "id": "6cd80bc291a4",
@@ -714,13 +695,13 @@
    "degree": "any",
    "source": "Shine",
    "url": "https://www.shine.com/jobs/tech-support-engineer/ozonetel-communication-pvt-ltd/20173747",
-   "posted": "2026-11-29T00:00:00.000Z",
+   "posted": "2026-12-04T02:17:20.823524Z",
    "score": 68,
    "matched": [
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-04T02:17:20.823524Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "eabc573fb0b2",
@@ -810,24 +791,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "6f003408df81",
-   "title": "Support Engineer -  AS400, RPGLE, CLLE & DB2",
-   "company": "Blue Yonder",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/support-engineer-as400-rpgle-clle-db2-at-blue-yonder-4491873381",
-   "posted": "2026-11-18T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "Azure"
-   ],
-   "first_seen": "2026-11-21T08:31:32.162745Z",
    "is_new": false
   },
   {
@@ -942,41 +905,40 @@
    "is_new": false
   },
   {
-   "id": "48f07f7d69b1",
-   "title": "NOC Engineer L1",
-   "company": "iBASIS",
+   "id": "3f38194dcc31",
+   "title": "ServiceNow Developers/Consultants",
+   "company": "LOCUZ ENTERPRISE SOLUTIONS PRIVATE LIMITED",
    "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/noc-engineer-l1-at-ibasis-4492439948",
-   "posted": "2026-11-19T00:00:00.000Z",
-   "score": 64,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-20T08:50:32.526695Z",
-   "is_new": false
-  },
-  {
-   "id": "b2be7148702a",
-   "title": "ServiceNow Admin",
-   "company": "Valuelabs",
-   "location": "Secunderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "any",
-   "source": "Talent.com",
-   "url": "https://in.talent.com/view?id=614926116188921519",
-   "posted": "2026-11-16T00:00:00.000Z",
-   "score": 64,
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-developers-consultants/locuz-enterprise-solutions-private-limited/20166043",
+   "posted": "2026-12-05T09:28:57.445500Z",
+   "score": 63,
    "matched": [
-    "Azure",
     "ServiceNow"
    ],
-   "first_seen": "2026-11-21T08:31:32.162745Z",
-   "is_new": false
+   "first_seen": "2026-12-05T09:28:57.445500Z",
+   "is_new": true
+  },
+  {
+   "id": "69fa980d99e3",
+   "title": "ServiceNow Professional",
+   "company": "Diverse Lynx, LLC",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/servicenow-professional--hyderabad--e6c72f0ce82c8086bbc727caf011a43d8",
+   "posted": "2026-12-05T09:28:57.445500Z",
+   "score": 63,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-05T09:28:57.445500Z",
+   "is_new": true
   },
   {
    "id": "1c76fe83ebb3",
@@ -1141,24 +1103,6 @@
    "is_new": false
   },
   {
-   "id": "0b5378181a66",
-   "title": "ServiceNow Devloper -ITSM",
-   "company": "Zen Technologies Limited",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Jobaaj",
-   "url": "https://www.jobaaj.com/job/zen-technologies-limited-servicenow-devloper-itsm-hyderabad-telangana-india-2-to-5-years-2108175",
-   "posted": "2026-11-19T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-21T08:31:32.162745Z",
-   "is_new": false
-  },
-  {
    "id": "506484a2b9bc",
    "title": "Fraud Analyst - Content & Reviews Abuse",
    "company": "AuraOne Human Data",
@@ -1228,24 +1172,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-23T09:26:20.983998Z",
-   "is_new": false
-  },
-  {
-   "id": "c16bb0a0ee12",
-   "title": "TL, Card Fraud",
-   "company": "Manning Consulting",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/tl-card-fraud--hyderabad--ebe8b9088fe972297cf4ee4530bd2208f",
-   "posted": "2026-11-17T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-21T08:31:32.162745Z",
    "is_new": false
   },
   {
@@ -1337,24 +1263,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": false
-  },
-  {
-   "id": "e4f8f7b9304c",
-   "title": "Junior Service Desk Engineer",
-   "company": "Guidehouse India Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "SimplyHired",
-   "url": "https://www.simplyhired.co.in/job/Pa443eM-Mjf65psfGNjceCVuEjvhxQLWc8-6Ezm3pVJXRGyDmkAF9g",
-   "posted": "2026-11-19T00:00:00.000Z",
-   "score": 59,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-20T08:50:32.526695Z",
    "is_new": false
   },
   {
@@ -1590,22 +1498,6 @@
    "is_new": false
   },
   {
-   "id": "28cb2ae80672",
-   "title": "Fraud and Dispute Analyst",
-   "company": "WATERLEAF CONSULTANTS (P) LTD.",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-and-dispute-analyst/waterleaf-consultants-p-ltd/20100431",
-   "posted": "2026-11-19T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-21T08:31:32.162745Z",
-   "is_new": false
-  },
-  {
    "id": "ab0bf8bece33",
    "title": "Apprentice Technical Support Engineer",
    "company": "Perceptive",
@@ -1654,22 +1546,6 @@
    "is_new": false
   },
   {
-   "id": "55ddb51c669b",
-   "title": "Technical Support Associate - Voice Process, Chat Process",
-   "company": "Accentrix Solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/technical-support-associate-voice-process-chat-process/accentrix-solutions/20086122",
-   "posted": "2026-11-16T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-20T08:50:32.526695Z",
-   "is_new": false
-  },
-  {
    "id": "536dfa39197e",
    "title": "Escalation Specialist (SME) - Technical voice support",
    "company": "HTC Global Services",
@@ -1708,6 +1584,22 @@
    "is_new": false
   },
   {
+   "id": "ca0e96d893e5",
+   "title": "Fraud Analyst - Credit Cards",
+   "company": "impetus career consultants",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Jooble",
+   "url": "https://in.jooble.org/jdp/8687236193788223738",
+   "posted": "2026-11-29T09:01:54.192389Z",
+   "score": 53,
+   "matched": [],
+   "first_seen": "2026-11-29T09:01:54.192389Z",
+   "is_new": false
+  },
+  {
    "id": "3a2bfb41e70e",
    "title": "Fraud Analyst-Credit Card Risk",
    "company": "Impetus Career Consultants",
@@ -1721,22 +1613,6 @@
    "score": 53,
    "matched": [],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": false
-  },
-  {
-   "id": "ca0e96d893e5",
-   "title": "Fraud Analyst-Credit Cards",
-   "company": "Impetus Career Consultants",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/fraud-analyst-credit-cards-impetus-career-consultants-hyderabad-secunderabad-telangana-69968495",
-   "posted": "2026-11-28T00:00:00.000Z",
-   "score": 53,
-   "matched": [],
-   "first_seen": "2026-11-29T09:01:54.192389Z",
    "is_new": false
   },
   {
@@ -1767,11 +1643,11 @@
    "degree": "check",
    "source": "Apna Jobs",
    "url": "https://apna.co/job/hyderabad/eng-i-eng-run-1710437041",
-   "posted": "2026-11-30T00:00:00.000Z",
+   "posted": "2026-12-04T02:17:20.823524Z",
    "score": 51,
    "matched": [],
    "first_seen": "2026-12-04T02:17:20.823524Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2c03564dd868",
@@ -1881,7 +1757,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-04T02:17:20.823524Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "197bd5beebf6",
@@ -1988,22 +1864,36 @@
    "is_new": false
   },
   {
-   "id": "1bd882256f6f",
-   "title": "Deal Desk Analyst Hyderabad (India)",
-   "company": "Cognizant",
+   "id": "9fb59e2a0b7a",
+   "title": "Electronics Service Engineer",
+   "company": "Ezone Security",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "any",
-   "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/3915655679779536896",
-   "posted": "2026-11-18T00:00:00.000Z",
-   "score": 38,
-   "matched": [
-    "Salesforce"
-   ],
-   "first_seen": "2026-11-20T08:50:32.526695Z",
-   "is_new": false
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/electronics-service-engineer/ezone-security/20185206",
+   "posted": "2026-12-05T09:28:57.445500Z",
+   "score": 37,
+   "matched": [],
+   "first_seen": "2026-12-05T09:28:57.445500Z",
+   "is_new": true
+  },
+  {
+   "id": "e24693a5dc60",
+   "title": "Open Position For Java Angular",
+   "company": "Capgemini",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Careerfit",
+   "url": "https://careerfit.ai/find-jobs/open-position-for-java-angular-capgemini-407065",
+   "posted": "2026-12-05T09:28:57.445500Z",
+   "score": 37,
+   "matched": [],
+   "first_seen": "2026-12-05T09:28:57.445500Z",
+   "is_new": true
   },
   {
    "id": "48429faafbda",
