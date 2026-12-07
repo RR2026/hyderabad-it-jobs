@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-06T09:09:15.060776Z",
+ "updated": "2026-12-07T10:11:45.166295Z",
  "sample": false,
  "jobs": [
+  {
+   "id": "167b2a85e475",
+   "title": "Helpdesk Associate (IT Support)",
+   "company": "Answerthink India Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/helpdesk-associate-it-support--hyderabad--e13d33fd2d617948463f466a424924841",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 100,
+   "matched": [
+    "Active Directory",
+    "Azure",
+    "Hardware troubleshooting",
+    "Microsoft 365",
+    "VPN"
+   ],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
+  },
   {
    "id": "b002de16beb4",
    "title": "IT Technical Support Specialist",
@@ -46,6 +68,28 @@
    ],
    "first_seen": "2026-12-02T23:00:41.773247Z",
    "is_new": false
+  },
+  {
+   "id": "2b1f01dfc16c",
+   "title": "Onsite Support Engineer",
+   "company": "Endava",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/onsite-support-engineer-at-endava-4497148028",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 95,
+   "matched": [
+    "Active Directory",
+    "Azure",
+    "Hardware troubleshooting",
+    "Intune",
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
   },
   {
    "id": "91a529737edb",
@@ -164,7 +208,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "86f2c46535cd",
@@ -332,7 +376,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6cd80bc291a4",
@@ -394,6 +438,25 @@
    "is_new": false
   },
   {
+   "id": "2b0ca14eb9ec",
+   "title": "Desktop Support / Technical Support Engineer",
+   "company": "Prathipati",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/desktop-support-technical-support-engineer--hyderabad--eb269d27001709609fddb98e718b3efe4",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 72,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
+  },
+  {
    "id": "3b8555554455",
    "title": "Product Support Specialist - L1 | Hyderabad | Night Shift - US",
    "company": "Cornerstone OnDemand",
@@ -448,6 +511,25 @@
     "ServiceNow"
    ],
    "first_seen": "2026-11-25T10:06:17.029344Z",
+   "is_new": false
+  },
+  {
+   "id": "faffb866852d",
+   "title": "Walk-in | Desktop Support Engineer ( Male )",
+   "company": "Continental Hospitals",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/walk-in-desktop-support-engineer-male/continental-hospitals/20185071",
+   "posted": "2026-11-23T09:26:20.983998Z",
+   "score": 71,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-11-23T09:26:20.983998Z",
    "is_new": false
   },
   {
@@ -546,25 +628,6 @@
    "is_new": false
   },
   {
-   "id": "faffb866852d",
-   "title": "Walk-in || Desktop Support Engineer ( Male )",
-   "company": "Continental Hospitals",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/walk-in-desktop-support-engineer-male/continental-hospitals/20102154?jobtype=cr&position_in_results=6",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "score": 71,
-   "matched": [
-    "Hardware troubleshooting",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-23T09:26:20.983998Z",
-   "is_new": false
-  },
-  {
    "id": "c47224e27134",
    "title": "ServiceNow Developers (Finance & SAP Integration)",
    "company": "Optimum Solutions Pte Ltd",
@@ -600,25 +663,6 @@
     "Salesforce"
    ],
    "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "806c77271451",
-   "title": "Salesforce Support Engineer",
-   "company": "Kaizen Sra Technologies",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/salesforce-support-engineer--hyderabad--efc7c9f234d5b6c631a1c2b9b88b3baff",
-   "posted": "2026-11-17T00:00:00.000Z",
-   "score": 69,
-   "matched": [
-    "Salesforce",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-23T09:26:20.983998Z",
    "is_new": false
   },
   {
@@ -787,6 +831,62 @@
    "is_new": false
   },
   {
+   "id": "aacad855392c",
+   "title": "Support Intermediate",
+   "company": "Nextpower",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/support-intermediate-at-nextpower-4464878522",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 66,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
+  },
+  {
+   "id": "5ffdda6a5724",
+   "title": "Associate Specialist - ServiceNow HRSD",
+   "company": "Electronic Arts (EA)",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/associate-specialist-servicenow-hrsd-at-electronic-arts-ea-4494559301",
+   "posted": "2026-12-01T17:45:51.187342Z",
+   "score": 64,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": false
+  },
+  {
+   "id": "e02b82f318bc",
+   "title": "Associate Specialist - ServiceNow HRSD Hyderabad (India) Electronic Arts Full-time employee Human Resources (HR) 2\u20135 years Information Technology (IT)",
+   "company": "Gameharbour",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/associate-specialist-servicenow-hrsd-hyderabad-india-electronic-arts-full-time-employee-human-resources-hr-2-5-years-information-technology-it--hyderabad--ed929a2e5a9f99bb3dcc51f9512b77d1e",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 64,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
+  },
+  {
    "id": "931309268b98",
    "title": "Technical Support Engineer - Salesforce Industries & Revenue Cloud",
    "company": "Salesforce.com India Pvt Ltd",
@@ -802,24 +902,6 @@
     "Salesforce"
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
-   "id": "5ffdda6a5724",
-   "title": "Associate Specialist - ServiceNow HRSD",
-   "company": "Electronic Arts (EA)",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/associate-specialist-servicenow-hrsd-at-electronic-arts-ea-4494559301",
-   "posted": "2026-11-30T00:00:00.000Z",
-   "score": 64,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-01T17:45:51.187342Z",
    "is_new": false
   },
   {
@@ -841,6 +923,24 @@
    "is_new": false
   },
   {
+   "id": "8d22c8b7639f",
+   "title": "ServiceNow IRM Developer - Technical Consultant",
+   "company": "NTT DATA Global Delivery Services Ltd",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/tech-consultant-servicenow-irm-developer-1977878577",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 63,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
+  },
+  {
    "id": "3f38194dcc31",
    "title": "ServiceNow Developers/Consultants",
    "company": "LOCUZ ENTERPRISE SOLUTIONS PRIVATE LIMITED",
@@ -856,7 +956,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "69fa980d99e3",
@@ -874,7 +974,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1c76fe83ebb3",
@@ -1039,42 +1139,6 @@
    "is_new": false
   },
   {
-   "id": "da165050b979",
-   "title": "ServiceNow Devloper -ITSM",
-   "company": "Zensar Technologies",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/servicenow-devloper-itsm--hyderabad--ed70d42f93055dc8da37b55b9c3eddc70",
-   "posted": "2026-11-21T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-23T09:26:20.983998Z",
-   "is_new": false
-  },
-  {
-   "id": "35edf8a9cba5",
-   "title": "Servicenow - Platform Engineering and Support 170155",
-   "company": "ADP",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "BeBee",
-   "url": "https://bebee.com/in/jobs/servicenow-platform-engineering-and-support-170155-adp-hyderabad-in--t7xk-961002782",
-   "posted": "2026-11-21T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-23T09:26:20.983998Z",
-   "is_new": false
-  },
-  {
    "id": "2c4b883b3b70",
    "title": "Analyst, EUC",
    "company": "ICE",
@@ -1095,6 +1159,24 @@
    "is_new": false
   },
   {
+   "id": "c400036c8363",
+   "title": "Portal Developer & web component developer Servicenow -Remote",
+   "company": "Technogen, Inc.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Olibr",
+   "url": "https://olibr.com/jobs/portal-developer-web-component-developer-servicenow-remote-technogen-inc-y83il",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 61,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
+  },
+  {
    "id": "e52ac2ddbce0",
    "title": "Servicenow Hrsd + Csm Developer / Consultant Hyderabad",
    "company": "Techaivv Technologies",
@@ -1113,6 +1195,22 @@
    "is_new": false
   },
   {
+   "id": "3dcd7e6ac5d3",
+   "title": "Analyst, Enforcement and Reporting (Fraud Reporting) 6 month contract",
+   "company": "Tide",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Talent.com",
+   "url": "https://in.talent.com/view?id=641596998295290795",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
+  },
+  {
    "id": "796a4bf766f6",
    "title": "Media & Telecom Customer Support",
    "company": "Sutherland",
@@ -1126,7 +1224,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-06T09:09:15.060776Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7fbe2e8df828",
@@ -1283,6 +1381,22 @@
    "is_new": false
   },
   {
+   "id": "aa45d5ea11dc",
+   "title": "Fraud Investigator",
+   "company": "Hucon Solutions India Pvt.Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-investigator/hucon-solutions-india-pvtltd/20176146",
+   "posted": "2026-12-07T10:11:45.166295Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": true
+  },
+  {
    "id": "d04b69ce77f7",
    "title": "System Administrator I  IT Support (Hyderabad)",
    "company": "Colruyt Group India",
@@ -1395,44 +1509,6 @@
    "is_new": false
   },
   {
-   "id": "536dfa39197e",
-   "title": "Escalation Specialist (SME) - Technical voice support",
-   "company": "HTC Global Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/escalation-specialist-sme-technical-voice-support-at-htc-global-services-4490971031",
-   "posted": "2026-11-17T00:00:00.000Z",
-   "score": 54,
-   "matched": [
-    "L1/L2 support",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-23T09:26:20.983998Z",
-   "is_new": false
-  },
-  {
-   "id": "ab5fc57e8622",
-   "title": "Laptop/PC Technician - Dell, Lenovo, HP & Acer",
-   "company": "Tidecore AVIT Solutions Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/laptop-pc-technician-dell-lenovo-hp-acer-at-tidecore-avit-solutions-pvt-ltd-4490857998",
-   "posted": "2026-11-18T00:00:00.000Z",
-   "score": 54,
-   "matched": [
-    "Hardware troubleshooting",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-23T09:26:20.983998Z",
-   "is_new": false
-  },
-  {
    "id": "ca0e96d893e5",
    "title": "Fraud Analyst - Credit Cards",
    "company": "impetus career consultants",
@@ -1490,8 +1566,8 @@
    "mode": "hybrid",
    "voice": "",
    "degree": "check",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/eng-i-eng-run-1868889515",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/application-and-production-support-engineer/invesco-india-private-limited/20178359",
    "posted": "2026-12-04T02:17:20.823524Z",
    "score": 51,
    "matched": [],
@@ -1677,22 +1753,6 @@
    "is_new": false
   },
   {
-   "id": "9fb59e2a0b7a",
-   "title": "Electronics Service Engineer",
-   "company": "Ezone Security",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/electronics-service-engineer/ezone-security/20185206",
-   "posted": "2026-12-05T09:28:57.445500Z",
-   "score": 37,
-   "matched": [],
-   "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": true
-  },
-  {
    "id": "e24693a5dc60",
    "title": "Open Position For Java Angular",
    "company": "Capgemini",
@@ -1706,7 +1766,23 @@
    "score": 37,
    "matched": [],
    "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": true
+   "is_new": false
+  },
+  {
+   "id": "9fb59e2a0b7a",
+   "title": "Electronics Service Engineer",
+   "company": "Ezone Security",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/electronics-service-engineer/ezone-security/20185206",
+   "posted": "2026-12-05T09:28:57.445500Z",
+   "score": 37,
+   "matched": [],
+   "first_seen": "2026-12-05T09:28:57.445500Z",
+   "is_new": false
   },
   {
    "id": "48429faafbda",
@@ -1756,7 +1832,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-06T09:09:15.060776Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8261a3a8d3ad",
