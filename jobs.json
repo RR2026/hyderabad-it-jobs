@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:03:53.802125Z",
+ "updated": "2026-12-09T13:11:36.738780Z",
  "sample": false,
  "jobs": [
   {
@@ -22,7 +22,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "167b2a85e475",
@@ -47,29 +47,6 @@
    "is_new": false
   },
   {
-   "id": "b002de16beb4",
-   "title": "IT Technical Support Specialist",
-   "company": "Ivanti",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/it-technical-support-specialist-at-ivanti-4493009452",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 100,
-   "matched": [
-    "Active Directory",
-    "Azure",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
    "id": "35719cf1cc4b",
    "title": "Remote Desktop Support Engineer",
    "company": "UWorld",
@@ -89,7 +66,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6134a02b6dc7",
@@ -292,7 +269,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a4bad1c0dc20",
@@ -334,7 +311,27 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
+  },
+  {
+   "id": "99a0aa5c4e15",
+   "title": "End User Support - Associate Services Specialist I - Hyderabad",
+   "company": "Deloitte",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/end-user-support-associate-services-specialist-i-hyderabad-at-deloitte-4489885295",
+   "posted": "2026-12-08T00:00:00.000Z",
+   "score": 80,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-01T17:45:51.187342Z",
+   "is_new": false
   },
   {
    "id": "c08bf7daeb9f",
@@ -420,6 +417,25 @@
    "is_new": false
   },
   {
+   "id": "37ba1b6a6047",
+   "title": "Manufacturing IT support Engineer",
+   "company": "Align Technology",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Align Technology Careers",
+   "url": "https://jobs.aligntech.com/jobs/629488",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Active Directory",
+    "VPN"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
+  },
+  {
    "id": "7c603aa6ff9d",
    "title": "Desktop Support Engineer - L1",
    "company": "Sysnet Global Technologies Pvt.Ltd",
@@ -436,7 +452,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6cd80bc291a4",
@@ -453,26 +469,6 @@
    "matched": [
     "Azure",
     "L1/L2 support"
-   ],
-   "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": false
-  },
-  {
-   "id": "99a0aa5c4e15",
-   "title": "End User Support - Associate Services Specialist I - Hyderabad",
-   "company": "Deloitte",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/end-user-support-associate-services-specialist-i-hyderabad-deloitte-hyderabad-secunderabad-telangana-69984368",
-   "posted": "2026-11-27T00:00:00.000Z",
-   "score": 75,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "Microsoft 365"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
    "is_new": false
@@ -555,25 +551,6 @@
    "is_new": false
   },
   {
-   "id": "a3495dbe7ea8",
-   "title": "ServiceNow professional",
-   "company": "Diverse Lynx",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "BeBee",
-   "url": "https://bebee.com/in/jobs/servicenow-professional-diverse-lynx-hyderabad--t7xk-956696746",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "score": 72,
-   "matched": [
-    "Azure",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
    "id": "5d19c050cb20",
    "title": "Technical Support Specialist - Troubleshooting, Active Directory",
    "company": "Accentrix Solutions",
@@ -650,25 +627,6 @@
    "is_new": false
   },
   {
-   "id": "f9aebf135860",
-   "title": "L3 Support Engineer",
-   "company": "algoleap",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/l3-support-engineer-at-algoleap-4455863945",
-   "posted": "2026-11-18T00:00:00.000Z",
-   "score": 69,
-   "matched": [
-    "L1/L2 support",
-    "Salesforce"
-   ],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
    "id": "c995118de359",
    "title": "IT Support Associate",
    "company": "Amazon",
@@ -684,7 +642,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "af02ad101425",
@@ -777,24 +735,6 @@
    "is_new": false
   },
   {
-   "id": "7b8bc24e5a88",
-   "title": "ServiceNow Engineer- HRSD & CSM",
-   "company": "Micron Technology",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/servicenow-engineer-hrsd-csm-at-micron-technology-4466502759",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
    "id": "f556d28b9cad",
    "title": "Platform Support Engineer (L2)",
    "company": "NTT DATA",
@@ -833,25 +773,6 @@
    "is_new": false
   },
   {
-   "id": "d66184154290",
-   "title": "Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking)",
-   "company": "621 Salesforce.com India Private Limited Hyderabad Branch",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "voice",
-   "degree": "check",
-   "source": "Workday",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Associate-Technical-Support-Engineer_JR356515",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "score": 67,
-   "matched": [
-    "L1/L2 support",
-    "Salesforce"
-   ],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
    "id": "aacad855392c",
    "title": "Support Intermediate",
    "company": "Nextpower",
@@ -870,6 +791,42 @@
    ],
    "first_seen": "2026-12-07T10:11:45.166295Z",
    "is_new": false
+  },
+  {
+   "id": "93abc66b3222",
+   "title": "ServiceNow CMDB - Consultant",
+   "company": "Deloitte",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/servicenow-cmdb-consultant-at-deloitte-4497484887",
+   "posted": "2026-12-08T23:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
+  },
+  {
+   "id": "3b190e5b446f",
+   "title": "ServiceNow Functional",
+   "company": "APN Consulting Inc",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "check",
+   "source": "Talent.com",
+   "url": "https://in.talent.com/view?id=643904265247596519",
+   "posted": "2026-12-04T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
   },
   {
    "id": "5ffdda6a5724",
@@ -942,6 +899,24 @@
    ],
    "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
+  },
+  {
+   "id": "93676c309c06",
+   "title": "MFT Prod Support engineer 5-8-Hyderabad",
+   "company": "SP Staffing",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/mft-prod-support-engineer-5-8-hyderabad/sp-staffing/20205860",
+   "posted": "2026-12-08T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
   },
   {
    "id": "8d22c8b7639f",
@@ -1124,42 +1099,6 @@
    "is_new": false
   },
   {
-   "id": "76a20e93eb49",
-   "title": "IT Support / Desktop Support Analyst",
-   "company": "protolabs",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/it-support-desktop-support-analyst/protolabs/20102158",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "506484a2b9bc",
-   "title": "Fraud Analyst - Content & Reviews Abuse",
-   "company": "AuraOne Human Data",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Jooble",
-   "url": "https://in.jooble.org/jdp/-6166200968247246017",
-   "posted": "2026-11-21T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
    "id": "2c4b883b3b70",
    "title": "Analyst, EUC",
    "company": "ICE",
@@ -1189,7 +1128,7 @@
    "degree": "any",
    "source": "Olibr",
    "url": "https://olibr.com/jobs/portal-developer-web-component-developer-servicenow-remote-technogen-inc-y83il",
-   "posted": "2026-12-07T10:11:45.166295Z",
+   "posted": "2026-12-03T00:00:00.000Z",
    "score": 61,
    "matched": [
     "ServiceNow"
@@ -1229,7 +1168,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3dcd7e6ac5d3",
@@ -1280,6 +1219,24 @@
    "is_new": false
   },
   {
+   "id": "716e29a9e2a0",
+   "title": "Package Consultant-ServiceNow",
+   "company": "IBM",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/package-consultant-servicenow-at-ibm-4480670311",
+   "posted": "2026-12-05T00:00:00.000Z",
+   "score": 59,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
+  },
+  {
    "id": "f01979a5862d",
    "title": "Laptop Technician,Customer Support Executive",
    "company": "Ishvora",
@@ -1296,6 +1253,24 @@
    ],
    "first_seen": "2026-12-02T23:00:41.773247Z",
    "is_new": false
+  },
+  {
+   "id": "6dc57c3f587b",
+   "title": "ServiceNow Administrator ITSM Training in Miyapur, Hyderabad",
+   "company": "UrbanPro.com",
+   "location": "Miyapur",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "UrbanPro Jobs",
+   "url": "https://jobs.urbanpro.com/hyderabad/servicenow-administrator-itsm-training-in-miyapur-hyderabad-in-miyapur/68136185",
+   "posted": "2026-12-05T00:00:00.000Z",
+   "score": 58,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
   },
   {
    "id": "90a943ed5b93",
@@ -1352,24 +1327,6 @@
    "is_new": false
   },
   {
-   "id": "94a8a11e2f09",
-   "title": "ServiceNow Technical Consultant",
-   "company": "Cprime",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "CoreHRx",
-   "url": "https://www.corehrx.com/jobs/servicenow-technical-consultant-hrsd/lznausvfsvfir/",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "score": 57,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
    "id": "f1471240c063",
    "title": "Support Engineer II, Selling Partner Experience, Selling Partner Experience - SPECS Invictus",
    "company": "Amazon",
@@ -1383,7 +1340,7 @@
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f131749ef9f0",
@@ -1418,6 +1375,22 @@
    "is_new": false
   },
   {
+   "id": "888754d2aeba",
+   "title": "Support Engineer 1",
+   "company": "Oracle",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/support-engineer-1-at-oracle-4497435230",
+   "posted": "2026-12-08T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
+  },
+  {
    "id": "aa45d5ea11dc",
    "title": "Fraud Investigator",
    "company": "Hucon Solutions India Pvt.Ltd.",
@@ -1450,54 +1423,6 @@
    "is_new": false
   },
   {
-   "id": "d732a4d6c43f",
-   "title": "Fraud Analyst - Debit Cards, Credit Card",
-   "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-analyst-debit-cards-credit-card/converse-placement-services-india-private-limited/20127564",
-   "posted": "2026-11-23T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "57e3a4279947",
-   "title": "International Customer Service & Technical Support | Hyderabad",
-   "company": "Gratitude Inc",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "Jooble",
-   "url": "https://in.jooble.org/jdp/-3681165811850668010",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
-   "id": "cdb0b5a51723",
-   "title": "Apprentice Technical Support Engineer",
-   "company": "LE1055 Perceptive Informatics, LLC",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/apprentice-technical-support-engineer/le1055-perceptive-informatics-llc/20104000",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
-  },
-  {
    "id": "294a49095a13",
    "title": "Cloud Infrastructure Support Engineer - Windows Server Administration",
    "company": "Alphacom Systems and Solutions Pvt Ltd",
@@ -1512,6 +1437,25 @@
    "matched": [],
    "first_seen": "2026-11-26T09:49:20.253216Z",
    "is_new": false
+  },
+  {
+   "id": "536dfa39197e",
+   "title": "Escalation Specialist (SME) - Technical voice support",
+   "company": "HTC Global Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/escalation-specialist-sme-technical-voice-support-at-htc-global-services-4490971031",
+   "posted": "2026-12-08T15:00:00.000Z",
+   "score": 54,
+   "matched": [
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
   },
   {
    "id": "ca0e96d893e5",
@@ -1702,7 +1646,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "dd58043c9571",
@@ -1753,20 +1697,22 @@
    "is_new": false
   },
   {
-   "id": "48429faafbda",
-   "title": "Talent System Administrator - JSON",
-   "company": "SPGI",
-   "location": "Hyderabad",
+   "id": "5f797a51e1c2",
+   "title": "FP&A Analyst - Remote working",
+   "company": "ServiceNow",
+   "location": "Secunderabad",
    "mode": "remote",
    "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/talent-system-administrator-json--hyderabad--e6ced57b18ea489dd485a2b32deb8a83e",
-   "posted": "2026-11-19T00:00:00.000Z",
-   "score": 37,
-   "matched": [],
-   "first_seen": "2026-11-25T10:06:17.029344Z",
-   "is_new": false
+   "degree": "check",
+   "source": "Jooble",
+   "url": "https://in.jooble.org/rjdp/871236192912270453",
+   "posted": "2026-12-05T00:00:00.000Z",
+   "score": 36,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
   },
   {
    "id": "9771faaf867c",
@@ -1783,6 +1729,24 @@
    "matched": [],
    "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
+  },
+  {
+   "id": "e0d3fe98c47d",
+   "title": "Area Service Engineer Hyderabad",
+   "company": "Danaher",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "engineering",
+   "source": "Danaher Careers - Danaher Corporation",
+   "url": "https://jobs.danaher.com/global/en/job/DANAGLOBALR1322248EXTERNALENGLOBAL/Area-Service-Engineer-Hyderabad",
+   "posted": "2026-12-02T00:00:00.000Z",
+   "score": 33,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": true
   },
   {
    "id": "8b9953a79ae0",
