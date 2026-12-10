@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:11:36.738780Z",
+ "updated": "2026-12-10T15:40:39.637906Z",
  "sample": false,
  "jobs": [
   {
@@ -260,7 +260,7 @@
    "degree": "any",
    "source": "JobLeads",
    "url": "https://www.jobleads.com/in/job/information-technology-support-engineer--hyderabad--e807727c9eb689b1b7545140b877eb9ae",
-   "posted": "2026-12-08T00:00:00.000Z",
+   "posted": "2026-12-07T00:00:00.000Z",
    "score": 87,
    "matched": [
     "Active Directory",
@@ -331,26 +331,6 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": false
-  },
-  {
-   "id": "c08bf7daeb9f",
-   "title": "Tech Support Engineer",
-   "company": "AVEVA",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/tech-support-engineer-at-aveva-4442631191",
-   "posted": "2026-11-25T00:00:00.000Z",
-   "score": 80,
-   "matched": [
-    "Azure",
-    "L1/L2 support",
-    "VPN"
-   ],
-   "first_seen": "2026-11-26T09:49:20.253216Z",
    "is_new": false
   },
   {
@@ -425,7 +405,7 @@
    "voice": "",
    "degree": "any",
    "source": "Align Technology Careers",
-   "url": "https://jobs.aligntech.com/jobs/629488",
+   "url": "https://jobs.aligntech.com/postings/a588fbdc-33a5-4538-b6b9-52776ce55acf",
    "posted": "2026-12-07T00:00:00.000Z",
    "score": 76,
    "matched": [
@@ -433,7 +413,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7c603aa6ff9d",
@@ -502,7 +482,7 @@
    "voice": "",
    "degree": "check",
    "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/product-support-specialist-l1-pune-night-shift-us-at-cornerstone-ondemand-4459880399",
+   "url": "https://in.linkedin.com/jobs/view/product-support-specialist-l1-hyderabad-night-shift-us-at-cornerstone-ondemand-4459880399",
    "posted": "2026-12-04T00:00:00.000Z",
    "score": 72,
    "matched": [
@@ -589,25 +569,6 @@
    "is_new": false
   },
   {
-   "id": "86c99277f4ad",
-   "title": "IT Support Engineer - Intune, MAC, MAC OS",
-   "company": "Alphacom Systems and Solutions Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/it-support-engineer-intune-mac-mac-os/alphacom-systems-and-solutions-pvt-ltd/20131304?jobtype=rs&position_in_results=4",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 71,
-   "matched": [
-    "Hardware troubleshooting",
-    "Intune"
-   ],
-   "first_seen": "2026-11-26T09:49:20.253216Z",
-   "is_new": false
-  },
-  {
    "id": "c47224e27134",
    "title": "ServiceNow Developers (Finance & SAP Integration)",
    "company": "Optimum Solutions Pte Ltd",
@@ -636,7 +597,7 @@
    "degree": "any",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/it-support-associate-at-amazon-4455903989",
-   "posted": "2026-12-05T00:00:00.000Z",
+   "posted": "2026-12-09T16:00:00.000Z",
    "score": 68,
    "matched": [
     "Hardware troubleshooting"
@@ -808,7 +769,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3b190e5b446f",
@@ -826,7 +787,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5ffdda6a5724",
@@ -901,6 +862,24 @@
    "is_new": false
   },
   {
+   "id": "ba6815c0c2da",
+   "title": "Desktop Support Engineer - Technical Support, Itsupport, Troubleshooting",
+   "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/desktop-support-engineer-technical-support-itsupport-troubleshooting/svn-systech-india-private-limited/20211978",
+   "posted": "2026-12-09T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": true
+  },
+  {
    "id": "93676c309c06",
    "title": "MFT Prod Support engineer 5-8-Hyderabad",
    "company": "SP Staffing",
@@ -910,13 +889,13 @@
    "degree": "any",
    "source": "Shine",
    "url": "https://www.shine.com/jobs/mft-prod-support-engineer-5-8-hyderabad/sp-staffing/20205860",
-   "posted": "2026-12-08T00:00:00.000Z",
+   "posted": "2026-12-07T00:00:00.000Z",
    "score": 63,
    "matched": [
     "L1/L2 support"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8d22c8b7639f",
@@ -1024,24 +1003,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": false
-  },
-  {
-   "id": "774483d41c41",
-   "title": "Desktop Support Technician",
-   "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/desktop-support-technician/svn-systech-india-private-limited/20131999",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-26T09:49:20.253216Z",
    "is_new": false
   },
   {
@@ -1155,6 +1116,38 @@
    "is_new": false
   },
   {
+   "id": "5064ca16e431",
+   "title": "Technical Support Executive and Project Operations",
+   "company": "Best Infra Pvt Ltd",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "SimplyHired",
+   "url": "https://www.simplyhired.co.in/job/_jmsIXkY31V3i8YGh5PSHFsD0rQm_5jWF8u0Lg6kXOLFo-V8oc9YTQ",
+   "posted": "2026-12-04T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": true
+  },
+  {
+   "id": "26f987735bd8",
+   "title": "Technical Support \u2013 SPE (1 to 4 Years)",
+   "company": "Cognizant",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Frontrunner Jobs",
+   "url": "https://jobsfrontrunner.com/jobs/cognizant-walk-in-technical-support-spe-1-to-4-years-1kk90",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": true
+  },
+  {
    "id": "9b308eba2374",
    "title": "Customer Support",
    "company": "Tricolour Manpower Solutions LLP",
@@ -1234,7 +1227,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f01979a5862d",
@@ -1270,7 +1263,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "90a943ed5b93",
@@ -1309,22 +1302,20 @@
    "is_new": false
   },
   {
-   "id": "da8e463f0e64",
-   "title": "RMA & Technical Support Engineer",
-   "company": "ORBCOMM",
+   "id": "677bf1759491",
+   "title": "Technical Support Engineer - Banking Technology",
+   "company": "Better World Technology",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/rma-technical-support-engineer/orbcomm/20143741?jobtype=cr&position_in_results=4",
-   "posted": "2026-11-25T00:00:00.000Z",
-   "score": 57,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-26T09:49:20.253216Z",
-   "is_new": false
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/technical-support-engineer-i-1645027919",
+   "posted": "2026-12-08T00:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": true
   },
   {
    "id": "f1471240c063",
@@ -1388,7 +1379,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "aa45d5ea11dc",
@@ -1423,22 +1414,6 @@
    "is_new": false
   },
   {
-   "id": "294a49095a13",
-   "title": "Cloud Infrastructure Support Engineer - Windows Server Administration",
-   "company": "Alphacom Systems and Solutions Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/cloud-infrastructure-support-engineer-windows-server-administration/alphacom-systems-and-solutions-pvt-ltd/20156495",
-   "posted": "2026-11-26T06:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-11-26T09:49:20.253216Z",
-   "is_new": false
-  },
-  {
    "id": "536dfa39197e",
    "title": "Escalation Specialist (SME) - Technical voice support",
    "company": "HTC Global Services",
@@ -1455,7 +1430,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ca0e96d893e5",
@@ -1506,6 +1481,38 @@
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
    "is_new": false
+  },
+  {
+   "id": "c60bcb0ca3c6",
+   "title": "Customer Helpdesk Executive",
+   "company": "Gratitude Inc",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/customer-helpdesk-executive/gratitude-inc/20203220",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "score": 51,
+   "matched": [],
+   "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": true
+  },
+  {
+   "id": "36a4a2453657",
+   "title": "Service Desk Trainer \u2013 US Process",
+   "company": "HTC Global Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/service-desk-trainer-%E2%80%93-us-process-at-htc-global-services-4490960374",
+   "posted": "2026-12-08T00:00:00.000Z",
+   "score": 51,
+   "matched": [],
+   "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": true
   },
   {
    "id": "070dac55ecf5",
@@ -1579,24 +1586,6 @@
    "is_new": false
   },
   {
-   "id": "e3ea0fd15769",
-   "title": "Desktop Suupot Enginer",
-   "company": "Care infotech",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/desktop-suupot-enginer-at-care-infotech-4493011809",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 45,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-26T09:49:20.253216Z",
-   "is_new": false
-  },
-  {
    "id": "b9fbb4b77d69",
    "title": "SAC Back-End Developer (Hyderabad)",
    "company": "Important Company of the Sector",
@@ -1611,6 +1600,25 @@
    "matched": [],
    "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
+  },
+  {
+   "id": "8fe2f81438a7",
+   "title": "Virtual Desktop Engineer",
+   "company": "Macquarie Group",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/virtual-desktop-engineer-at-macquarie-group-4490298822",
+   "posted": "2026-12-06T00:00:00.000Z",
+   "score": 41,
+   "matched": [
+    "Azure",
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": true
   },
   {
    "id": "8df56e1613c9",
@@ -1712,7 +1720,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9771faaf867c",
@@ -1746,7 +1754,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8b9953a79ae0",
@@ -1782,22 +1790,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": false
-  },
-  {
-   "id": "e0b48f536312",
-   "title": "Tech Support Intern",
-   "company": "Muzigal Edutech Pvt. Ltd.",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/tech-support-intern/muzigal-edutech-pvt-ltd/20122086",
-   "posted": "2026-11-23T00:00:00.000Z",
-   "score": 33,
-   "matched": [],
-   "first_seen": "2026-11-26T09:49:20.253216Z",
    "is_new": false
   },
   {
