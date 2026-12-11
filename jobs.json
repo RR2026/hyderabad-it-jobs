@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:40:39.637906Z",
+ "updated": "2026-12-11T16:50:13.819866Z",
  "sample": false,
  "jobs": [
   {
@@ -334,6 +334,26 @@
    "is_new": false
   },
   {
+   "id": "cb14aea19fa2",
+   "title": "Servicenow Expert (Across Level / Location) (Hyderabad)",
+   "company": "Cognizant",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-expert-across-level-location-hyderabad/cognizant/20196421",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "score": 79,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
+  },
+  {
    "id": "55e70d51fe8a",
    "title": "Walk-in || Technical Support Voice",
    "company": "Jobography Recruiting Services",
@@ -454,26 +474,6 @@
    "is_new": false
   },
   {
-   "id": "7a510236af2a",
-   "title": "Service Delivery Client Engineering -Remote Engineer (L2)",
-   "company": "NTT India Private Limited",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "check",
-   "source": "Workday",
-   "url": "https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Hyderabad-India/Service-Delivery-Client-Engineering--Remote-Engineer--L2-_R-152956?utm_source=instahyre",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 75,
-   "matched": [
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
    "id": "3b8555554455",
    "title": "Product Support Specialist - L1 | Hyderabad | Night Shift - US",
    "company": "Cornerstone OnDemand",
@@ -512,63 +512,6 @@
    "is_new": false
   },
   {
-   "id": "bb6acc1070c5",
-   "title": "Technical Support Engineer II \u2013 Channel Data Management (CDM)",
-   "company": "Vendavo",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/technical-support-engineer-ii-%E2%80%93-channel-data-management-cdm-at-vendavo-4493831566",
-   "posted": "2026-11-26T00:00:00.000Z",
-   "score": 72,
-   "matched": [
-    "Hardware troubleshooting",
-    "Salesforce"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
-   "id": "5d19c050cb20",
-   "title": "Technical Support Specialist - Troubleshooting, Active Directory",
-   "company": "Accentrix Solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/technical-support-specialist-troubleshooting-active-directory/accentrix-solutions/20129169",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 71,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
-   "id": "9acd7536fe38",
-   "title": "Network Engineer - L1",
-   "company": "Powerbridge Technologies",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/network-engineer-l1-powerbridge-technologies-hyderabad-secunderabad-telangana-69884705",
-   "posted": "2026-11-21T00:00:00.000Z",
-   "score": 71,
-   "matched": [
-    "Hardware troubleshooting",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
    "id": "c47224e27134",
    "title": "ServiceNow Developers (Finance & SAP Integration)",
    "company": "Optimum Solutions Pte Ltd",
@@ -586,6 +529,24 @@
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
    "is_new": false
+  },
+  {
+   "id": "d490a2f447f0",
+   "title": "Consultant-Servicenow-secops",
+   "company": "NTT DATA Business Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/consultant-servicenow-secops-at-ntt-data-business-solutions-4484077224",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
   },
   {
    "id": "c995118de359",
@@ -678,24 +639,6 @@
    "is_new": false
   },
   {
-   "id": "e168b0c1cef4",
-   "title": "AMS Support Engineer - GE Vernova APM",
-   "company": "Nubes Inc",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Talent.com",
-   "url": "https://in.talent.com/view?id=647574771302471269",
-   "posted": "2026-11-25T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
    "id": "f556d28b9cad",
    "title": "Platform Support Engineer (L2)",
    "company": "NTT DATA",
@@ -712,25 +655,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-01T17:45:51.187342Z",
-   "is_new": false
-  },
-  {
-   "id": "bf0521efbab7",
-   "title": "Platform Support Engineer Level 2",
-   "company": "NTT DATA Global Delivery Services Ltd",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "check",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/platform-support-engineer-l2-1166136652",
-   "posted": "2026-11-27T00:00:00.000Z",
-   "score": 67,
-   "matched": [
-    "L1/L2 support",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
   },
   {
@@ -826,40 +750,40 @@
    "is_new": false
   },
   {
-   "id": "931309268b98",
-   "title": "Technical Support Engineer - Salesforce Industries & Revenue Cloud",
-   "company": "Salesforce.com India Pvt Ltd",
+   "id": "1408336020eb",
+   "title": "ServiceNow Developer - Core Platform, Glide, Javascript",
+   "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
-   "degree": "check",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/salesforce-support-engineer-industries-revenue-clo-1460326215",
-   "posted": "2026-11-26T00:00:00.000Z",
-   "score": 64,
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-developer-core-platform-glide-javascript/livec-staffing-services-private-limited/20216770",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 63,
    "matched": [
-    "Salesforce"
+    "ServiceNow"
    ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
   },
   {
-   "id": "2e7f2aa9739e",
-   "title": "Support Engineer (First Line Support)",
-   "company": "Amazon",
+   "id": "655ec683a759",
+   "title": "ServiceNow Developer - Itsm, Cmdb",
+   "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
-   "degree": "check",
-   "source": "Jooble",
-   "url": "https://in.jooble.org/rjdp/1984816669894096716",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 64,
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-developer-itsm-cmdb/converse-placement-services-india-private-limited/20214845",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 63,
    "matched": [
-    "Hardware troubleshooting"
+    "ServiceNow"
    ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
   },
   {
    "id": "ba6815c0c2da",
@@ -877,7 +801,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "93676c309c06",
@@ -970,24 +894,6 @@
    "is_new": false
   },
   {
-   "id": "6de3c3b2d853",
-   "title": "Product Support Engineer",
-   "company": "ITP Software India Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "SimplyHired",
-   "url": "https://www.simplyhired.co.in/job/frlhqx1SzOOs10Ru0aPiCTvZOwi4p_Lw2Nny22HnqF48d__kntetUA",
-   "posted": "2026-11-25T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
    "id": "1173eab19a6a",
    "title": "Executive Support Engineer Vista Hyderabad (India)",
    "company": "BOOKMYSHOW.COM",
@@ -1024,42 +930,6 @@
    "is_new": false
   },
   {
-   "id": "7467f5ad2574",
-   "title": "Technical Support Engineer Full Time (Secunderabad)",
-   "company": "ValueLabs",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/technical-support-engineer-full-time-secunderabad/valuelabs/20118668",
-   "posted": "2026-11-23T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
-   "id": "6c3805247b8b",
-   "title": "Servicenow Presales Consultant",
-   "company": "Saaki Argus & Averil Consulting",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Jooble",
-   "url": "https://in.jooble.org/jdp/-736536197576941507",
-   "posted": "2026-11-26T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
    "id": "2c4b883b3b70",
    "title": "Analyst, EUC",
    "company": "ICE",
@@ -1078,6 +948,24 @@
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
    "is_new": false
+  },
+  {
+   "id": "65d2706b3a57",
+   "title": "ServiceNow Developer: HRSD (Hyderabad)",
+   "company": "Infosys",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Kit Job",
+   "url": "https://www.kitjob.in/job/359370611/servicenow-developer-hrsd-hyderabad",
+   "posted": "2026-12-08T00:00:00.000Z",
+   "score": 61,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
   },
   {
    "id": "c400036c8363",
@@ -1129,7 +1017,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "26f987735bd8",
@@ -1145,7 +1033,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9b308eba2374",
@@ -1284,6 +1172,24 @@
    "is_new": false
   },
   {
+   "id": "1dd868bc1305",
+   "title": "Controls Support Engineer (Mid-Level \u2013 Offshore)",
+   "company": "Quest Global",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/controls-support-engineer-mid-level-%E2%80%93-offshore-at-quest-global-4500112277",
+   "posted": "2026-12-11T05:00:00.000Z",
+   "score": 57,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
+  },
+  {
    "id": "7e3b71e59b9e",
    "title": "RMA And Technical Support Engineer",
    "company": "ORBCOMM",
@@ -1315,6 +1221,22 @@
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": false
+  },
+  {
+   "id": "923ced24fcaa",
+   "title": "Fraud Investigation Analyst",
+   "company": "Teamware Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/fraud-investigation-analyst-at-teamware-solutions-4499494704?refId=KZUWPnoYetJbMqybSV3niQ%3D%3D&trackingId=rGWrEkoN%2Bq5%2B%2Blyzxei9zA%3D%3D",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
    "is_new": true
   },
   {
@@ -1382,6 +1304,42 @@
    "is_new": false
   },
   {
+   "id": "113383b75412",
+   "title": "Network Automation Engineer (Hyderabad)",
+   "company": "HCA Healthcare",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/8324745874651480064",
+   "posted": "2026-12-06T00:00:00.000Z",
+   "score": 55,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support",
+    "VPN"
+   ],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
+  },
+  {
+   "id": "2b7637d0479b",
+   "title": "AML Analyst - Fraud Analytics",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/aml-analyst-fraud-analytics/axis-services/20213376",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
+  },
+  {
    "id": "aa45d5ea11dc",
    "title": "Fraud Investigator",
    "company": "Hucon Solutions India Pvt.Ltd.",
@@ -1423,7 +1381,7 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/escalation-specialist-sme-technical-voice-support-at-htc-global-services-4490971031",
-   "posted": "2026-12-08T15:00:00.000Z",
+   "posted": "2026-12-08T00:00:00.000Z",
    "score": 54,
    "matched": [
     "L1/L2 support",
@@ -1496,7 +1454,7 @@
    "score": 51,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "36a4a2453657",
@@ -1512,7 +1470,7 @@
    "score": 51,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "070dac55ecf5",
@@ -1586,22 +1544,6 @@
    "is_new": false
   },
   {
-   "id": "b9fbb4b77d69",
-   "title": "SAC Back-End Developer (Hyderabad)",
-   "company": "Important Company of the Sector",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/sac-back-end-developer-hyderabad/important-company-of-the-sector/20152570",
-   "posted": "2026-11-26T00:00:00.000Z",
-   "score": 42,
-   "matched": [],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
-   "is_new": false
-  },
-  {
    "id": "8fe2f81438a7",
    "title": "Virtual Desktop Engineer",
    "company": "Macquarie Group",
@@ -1618,7 +1560,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8df56e1613c9",
@@ -1655,6 +1597,22 @@
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
+  },
+  {
+   "id": "e2c0c1bf8cef",
+   "title": "Field Service Engineer Junior - Hyderabad",
+   "company": "Fresenius Medical Care",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Fresenius Medical Care Careers",
+   "url": "https://jobs.freseniusmedicalcare.com/field-service-engineer-junior-hyderabad/job/0CDBF1733DF647527CB1DEBDA5ACCA8B",
+   "posted": "2026-12-11T04:00:00.000Z",
+   "score": 38,
+   "matched": [],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": true
   },
   {
    "id": "dd58043c9571",
@@ -1720,22 +1678,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": false
-  },
-  {
-   "id": "9771faaf867c",
-   "title": "Supply Planner & SAP Key User",
-   "company": "Safran Aircraft Engine Services India Private Limited",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/supply-planner-sap-key-user--hyderabad--ec6f7d2f8d2ffc81f8d8e61934aae48f2",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 35,
-   "matched": [],
-   "first_seen": "2026-11-27T09:54:03.383401Z",
    "is_new": false
   },
   {
