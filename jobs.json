@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:50:13.819866Z",
+ "updated": "2026-12-12T15:50:18.850078Z",
  "sample": false,
  "jobs": [
   {
@@ -136,30 +136,6 @@
    "is_new": false
   },
   {
-   "id": "e07ea9261804",
-   "title": "Service Desk Agent (French Bilingual)",
-   "company": "Momentum Financial Services Group",
-   "location": "Secunderabad",
-   "mode": "hybrid",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/service-desk-agent-french-bilingual-momentum-financial-services-group-hyderabad-secunderabad-telangana-69968679",
-   "posted": "2026-11-27T00:00:00.000Z",
-   "score": 91,
-   "matched": [
-    "Active Directory",
-    "Azure",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "MFA",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": false
-  },
-  {
    "id": "fd23207359d8",
    "title": "Service Desk Engineer - L2 (Enduser Support)",
    "company": "Itc Infotech India",
@@ -229,28 +205,6 @@
    "is_new": false
   },
   {
-   "id": "49587531783d",
-   "title": "IT Support Engineer III",
-   "company": "Mitratech",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/it-support-engineer-iii-at-mitratech-4485830461",
-   "posted": "2026-11-27T00:00:00.000Z",
-   "score": 89,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "MFA",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": false
-  },
-  {
    "id": "f78cb0295b08",
    "title": "Information Technology Support Engineer",
    "company": "Imaging Endpoints",
@@ -291,6 +245,26 @@
    ],
    "first_seen": "2026-11-29T09:01:54.192389Z",
    "is_new": false
+  },
+  {
+   "id": "6bb3b8d97c3c",
+   "title": "Service Desk/IT Support - WFO(Hyderabad) - 24*7 Rotaional shift",
+   "company": "Nexturn",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/service-desk-it-support-wfo-hyderabad-24-7-rotaional-shift--hyderabad--ef6926d54914292d9858f4669ddfc38fe",
+   "posted": "2026-12-09T00:00:00.000Z",
+   "score": 84,
+   "matched": [
+    "Active Directory",
+    "ServiceNow",
+    "VPN"
+   ],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
   },
   {
    "id": "45442e7cd747",
@@ -374,26 +348,6 @@
    "is_new": false
   },
   {
-   "id": "e3784a6a507c",
-   "title": "IT Support Mitarbeiter (m/w/d) - Service Desk & Anwendersupport",
-   "company": "HPM Die Handwerksgruppe",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Talent.com",
-   "url": "https://in.talent.com/view?id=644109356616916967",
-   "posted": "2026-11-23T00:00:00.000Z",
-   "score": 79,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": false
-  },
-  {
    "id": "9bf4656f0826",
    "title": "Associate IT Analyst",
    "company": "Acumatica",
@@ -415,6 +369,25 @@
    ],
    "first_seen": "2026-12-05T09:28:57.445500Z",
    "is_new": false
+  },
+  {
+   "id": "6c67b3124bb2",
+   "title": "IT Helpdesk Analyst",
+   "company": "Larsen & Toubro Infotech Ltd (LTI)",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/engineer-cloud-infra-management-1542294321",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Active Directory",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
   },
   {
    "id": "37ba1b6a6047",
@@ -510,6 +483,25 @@
    ],
    "first_seen": "2026-12-07T10:11:45.166295Z",
    "is_new": false
+  },
+  {
+   "id": "8274ce13d1e1",
+   "title": "Tech Associate, Service Desk 5A",
+   "company": "Genpact India Pvt. Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "SimplyHired",
+   "url": "https://www.simplyhired.co.in/job/GxctHxihc3KjlYKhtriIiQGYmuvNAjRDxiHF8vbz9DZvNYv0bDmMRA",
+   "posted": "2026-12-11T00:00:00.000Z",
+   "score": 71,
+   "matched": [
+    "Azure",
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
   },
   {
    "id": "c47224e27134",
@@ -678,6 +670,24 @@
    "is_new": false
   },
   {
+   "id": "aa3e4b8cc931",
+   "title": "System Admin or Technical Support Engineer",
+   "company": "SysTechCorp Inc",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/system-admin-or-technical-support-engineer-systechcorp-inc-hyderabad--t7xk-1021590411",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
+  },
+  {
    "id": "93abc66b3222",
    "title": "ServiceNow CMDB - Consultant",
    "company": "Deloitte",
@@ -750,6 +760,24 @@
    "is_new": false
   },
   {
+   "id": "93676c309c06",
+   "title": "MFT Prod Support engineer 5-8-Hyderabad",
+   "company": "SP Staffing",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/mft-prod-support-engineer-5-8-hyderabad/sp-staffing/20205860",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-09T13:11:36.738780Z",
+   "is_new": false
+  },
+  {
    "id": "1408336020eb",
    "title": "ServiceNow Developer - Core Platform, Glide, Javascript",
    "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",
@@ -801,24 +829,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
-  },
-  {
-   "id": "93676c309c06",
-   "title": "MFT Prod Support engineer 5-8-Hyderabad",
-   "company": "SP Staffing",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/mft-prod-support-engineer-5-8-hyderabad/sp-staffing/20205860",
-   "posted": "2026-12-07T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-09T13:11:36.738780Z",
    "is_new": false
   },
   {
@@ -1181,31 +1191,13 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/controls-support-engineer-mid-level-%E2%80%93-offshore-at-quest-global-4500112277",
-   "posted": "2026-12-11T05:00:00.000Z",
+   "posted": "2026-12-11T00:00:00.000Z",
    "score": 57,
    "matched": [
     "L1/L2 support"
    ],
    "first_seen": "2026-12-11T16:50:13.819866Z",
    "is_new": true
-  },
-  {
-   "id": "7e3b71e59b9e",
-   "title": "RMA And Technical Support Engineer",
-   "company": "ORBCOMM",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/rma-and-technical-support-engineer--hyderabad--e8100a4a5f8091b651484e8b228db5d32",
-   "posted": "2026-11-28T09:07:51.819951Z",
-   "score": 57,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-28T09:07:51.819951Z",
-   "is_new": false
   },
   {
    "id": "677bf1759491",
@@ -1304,6 +1296,54 @@
    "is_new": false
   },
   {
+   "id": "40695a4855aa",
+   "title": "App Development & Support Engineer Services III (Hyderabad)",
+   "company": "Conduent",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/app-development-support-engineer-services-iii-hyderabad/conduent/20192956?jobtype=cr&position_in_results=92",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
+  },
+  {
+   "id": "b5b42faa6198",
+   "title": "Technical Support Specialist Intern",
+   "company": "Steps AI",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technical-support-specialist-intern-at-steps-ai-4499558240",
+   "posted": "2026-12-12T10:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
+  },
+  {
+   "id": "6fbc77e71af4",
+   "title": "Help Desk",
+   "company": "Pumpkin physio",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "SimplyHired",
+   "url": "https://www.simplyhired.co.in/job/7gq78l4iARc4BHlDbll22TcMf46qQg6559JQUWEU9rtKm-JrKAWQgg",
+   "posted": "2026-12-12T09:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
+  },
+  {
    "id": "113383b75412",
    "title": "Network Automation Engineer (Hyderabad)",
    "company": "HCA Healthcare",
@@ -1391,6 +1431,25 @@
    "is_new": false
   },
   {
+   "id": "36392a7e3eea",
+   "title": "Analyst Support And Operations",
+   "company": "HCL Technologies Limited",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/analyst-support-and-operations--hyderabad--e623d4b2ca9a3e4ff2f25aff13c691096",
+   "posted": "2026-12-09T00:00:00.000Z",
+   "score": 53,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
+  },
+  {
    "id": "ca0e96d893e5",
    "title": "Fraud Analyst - Credit Cards",
    "company": "impetus career consultants",
@@ -1441,20 +1500,23 @@
    "is_new": false
   },
   {
-   "id": "c60bcb0ca3c6",
-   "title": "Customer Helpdesk Executive",
-   "company": "Gratitude Inc",
+   "id": "53f3bbc370af",
+   "title": "Business Analyst Claim center (Hyderabad)",
+   "company": "PwC Acceleration Center India",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/customer-helpdesk-executive/gratitude-inc/20203220",
-   "posted": "2026-12-07T00:00:00.000Z",
+   "degree": "any",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/8203033235991560192",
+   "posted": "2026-12-10T00:00:00.000Z",
    "score": 51,
-   "matched": [],
-   "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
+   "matched": [
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": true
   },
   {
    "id": "36a4a2453657",
@@ -1467,6 +1529,22 @@
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/service-desk-trainer-%E2%80%93-us-process-at-htc-global-services-4490960374",
    "posted": "2026-12-08T00:00:00.000Z",
+   "score": 51,
+   "matched": [],
+   "first_seen": "2026-12-10T15:40:39.637906Z",
+   "is_new": false
+  },
+  {
+   "id": "c60bcb0ca3c6",
+   "title": "Customer Helpdesk Executive",
+   "company": "Gratitude Inc",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/customer-helpdesk-executive/gratitude-inc/20203220",
+   "posted": "2026-12-07T00:00:00.000Z",
    "score": 51,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
@@ -1714,24 +1792,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-06T09:09:15.060776Z",
-   "is_new": false
-  },
-  {
-   "id": "8261a3a8d3ad",
-   "title": "Fresher Desktop Engineer (Hyderabad)",
-   "company": "Kaizen IT ServicesPvt",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fresher-desktop-engineer-hyderabad/kaizen-it-servicespvt/20149872?jobtype=cr&position_in_results=10",
-   "posted": "2026-11-26T00:00:00.000Z",
-   "score": 33,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-11-28T09:07:51.819951Z",
    "is_new": false
   },
   {
