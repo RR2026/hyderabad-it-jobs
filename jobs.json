@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:44:43.557899Z",
+ "updated": "2026-12-14T16:00:25.597567Z",
  "sample": false,
  "jobs": [
   {
@@ -91,6 +91,28 @@
    "is_new": false
   },
   {
+   "id": "344d86aab811",
+   "title": "Onsite IT Support Engineer",
+   "company": "Endava",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/onsite-support-engineer-1772306658",
+   "posted": "2026-12-12T00:00:00.000Z",
+   "score": 95,
+   "matched": [
+    "Active Directory",
+    "Azure",
+    "Hardware troubleshooting",
+    "Intune",
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-14T16:00:25.597567Z",
+   "is_new": true
+  },
+  {
    "id": "2b1f01dfc16c",
    "title": "Onsite Support Engineer",
    "company": "Endava",
@@ -133,29 +155,6 @@
     "VPN"
    ],
    "first_seen": "2026-12-13T14:44:43.557899Z",
-   "is_new": true
-  },
-  {
-   "id": "8bbc920db129",
-   "title": "Desktop Support Analyst",
-   "company": "Protolabs",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/desktop-support-analyst-protolabs-hyderabad-secunderabad-telangana-70009833",
-   "posted": "2026-11-28T00:00:00.000Z",
-   "score": 91,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "Intune",
-    "L1/L2 support",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-11-30T10:12:27.374209Z",
    "is_new": false
   },
   {
@@ -249,6 +248,26 @@
    "is_new": false
   },
   {
+   "id": "879e9911adcf",
+   "title": "Desktop Support Engineer \u2013 Hyderabad, Telangana, India",
+   "company": "Axiom Technologies Pty Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/desktop-support-engineer-hyderabad-telangana-india--hyderabad--e6f15aef1cf73fc46f284a4dfe61e1d65",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 84,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-14T16:00:25.597567Z",
+   "is_new": true
+  },
+  {
    "id": "6bb3b8d97c3c",
    "title": "Service Desk/IT Support - WFO(Hyderabad) - 24*7 Rotaional shift",
    "company": "Nexturn",
@@ -266,7 +285,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-12T15:50:18.850078Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "45442e7cd747",
@@ -330,26 +349,6 @@
    "is_new": false
   },
   {
-   "id": "55e70d51fe8a",
-   "title": "Walk-in || Technical Support Voice",
-   "company": "Jobography Recruiting Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "Trabajo.org",
-   "url": "https://in.trabajo.org/job-5036-db2407a758150875630fc374252679f7",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "score": 79,
-   "matched": [
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "VPN"
-   ],
-   "first_seen": "2026-11-30T10:12:27.374209Z",
-   "is_new": false
-  },
-  {
    "id": "9bf4656f0826",
    "title": "Associate IT Analyst",
    "company": "Acumatica",
@@ -373,6 +372,44 @@
    "is_new": false
   },
   {
+   "id": "6c67b3124bb2",
+   "title": "IT Helpdesk Analyst",
+   "company": "Larsen & Toubro Infotech Ltd (LTI)",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/engineer-cloud-infra-management-1542294321",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Active Directory",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": false
+  },
+  {
+   "id": "bd49369163a8",
+   "title": "Qlik L1 & L2 Support Engineer (Ticketing Support)",
+   "company": "TalAstra HR Consultants Private Limited",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/qlik-l1-l2-support-engineer-ticketing-support-at-talastra-hr-consultants-private-limited-4501378038",
+   "posted": "2026-12-11T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-14T16:00:25.597567Z",
+   "is_new": true
+  },
+  {
    "id": "37ba1b6a6047",
    "title": "Manufacturing IT support Engineer",
    "company": "Align Technology",
@@ -390,25 +427,6 @@
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
    "is_new": false
-  },
-  {
-   "id": "6c67b3124bb2",
-   "title": "IT Helpdesk Analyst",
-   "company": "Larsen & Toubro Infotech Ltd (LTI)",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/engineer-cloud-infra-management-1542294321",
-   "posted": "2026-12-10T00:00:00.000Z",
-   "score": 76,
-   "matched": [
-    "Active Directory",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-12T15:50:18.850078Z",
-   "is_new": true
   },
   {
    "id": "7c603aa6ff9d",
@@ -503,6 +521,25 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": false
+  },
+  {
+   "id": "f9aebf135860",
+   "title": "L3 Support Engineer",
+   "company": "algoleap",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/l3-support-engineer-at-algoleap-4455863945",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 69,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-14T16:00:25.597567Z",
    "is_new": true
   },
   {
@@ -635,6 +672,24 @@
    "is_new": false
   },
   {
+   "id": "5ec131a3d045",
+   "title": "L1 Support Representative",
+   "company": "Redwood Software",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/l1-support-representative-at-redwood-software-4499021394",
+   "posted": "2026-12-08T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-14T16:00:25.597567Z",
+   "is_new": true
+  },
+  {
    "id": "aa3e4b8cc931",
    "title": "System Admin or Technical Support Engineer",
    "company": "SysTechCorp Inc",
@@ -650,7 +705,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-12T15:50:18.850078Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "93abc66b3222",
@@ -725,6 +780,24 @@
    "is_new": false
   },
   {
+   "id": "0517976e191c",
+   "title": "Technical Support Executive Job in Secunderabad, Hyderabad at SHAIK NOUJIYA",
+   "company": "CollegeSearch",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/technical-support-executive-job-in-secunderabad-hyderabad-at-shaik-noujiya--hyderabad--ed82cd09f07a541d837304db33396a6d8",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-14T16:00:25.597567Z",
+   "is_new": true
+  },
+  {
    "id": "175fb4ba4d7e",
    "title": "ServiceNow Developer: HRSD",
    "company": "Infosys",
@@ -740,7 +813,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-13T14:44:43.557899Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "93676c309c06",
@@ -905,24 +978,6 @@
    "is_new": false
   },
   {
-   "id": "7f6715dd94a7",
-   "title": "385751 Network Support Engineer Hyderabad (India)",
-   "company": "Gratitude",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/network-support-engineer-hyderabad-india/gratitude/20170266?jobtype=cr&position_in_results=4",
-   "posted": "2026-11-29T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-11-30T10:12:27.374209Z",
-   "is_new": false
-  },
-  {
    "id": "65d2706b3a57",
    "title": "ServiceNow Developer: HRSD (Hyderabad)",
    "company": "Infosys",
@@ -958,7 +1013,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-13T14:44:43.557899Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c400036c8363",
@@ -1173,8 +1228,8 @@
    "voice": "",
    "degree": "check",
    "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/technical-support-engineer-i-1645027919",
-   "posted": "2026-12-08T00:00:00.000Z",
+   "url": "https://apna.co/job/hyderabad/technical-support-engineer-i-1554679806",
+   "posted": "2026-12-12T00:00:00.000Z",
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
@@ -1229,19 +1284,19 @@
    "is_new": false
   },
   {
-   "id": "990058b64a31",
-   "title": "Support Engineer, Associate",
-   "company": "Qualcomm",
+   "id": "b5b42faa6198",
+   "title": "Technical Support Specialist Intern",
+   "company": "Steps AI",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/support-engineer-associate/qualcomm/20142400",
-   "posted": "2026-11-25T00:00:00.000Z",
-   "score": 56,
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technical-support-specialist-intern-at-steps-ai-4499558240",
+   "posted": "2026-12-12T00:00:00.000Z",
+   "score": 55,
    "matched": [],
-   "first_seen": "2026-11-30T10:12:27.374209Z",
+   "first_seen": "2026-12-12T15:50:18.850078Z",
    "is_new": false
   },
   {
@@ -1274,23 +1329,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-12T15:50:18.850078Z",
-   "is_new": true
-  },
-  {
-   "id": "b5b42faa6198",
-   "title": "Technical Support Specialist Intern",
-   "company": "Steps AI",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/technical-support-specialist-intern-at-steps-ai-4499558240",
-   "posted": "2026-12-12T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-12T15:50:18.850078Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "113383b75412",
@@ -1326,7 +1365,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-12T15:50:18.850078Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2b7637d0479b",
@@ -1412,7 +1451,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-12T15:50:18.850078Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3a2bfb41e70e",
@@ -1447,6 +1486,22 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-12T15:50:18.850078Z",
+   "is_new": false
+  },
+  {
+   "id": "05718d3e7094",
+   "title": "Support Engineer IV, SPTO Tools, Systems and Automation",
+   "company": "Amazon Dev Center India - Hyderabad",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Amazon Jobs | Impact The Future, Today",
+   "url": "https://www.amazon.jobs/en-gb/jobs/10622928/support-engineer-iv-spto-tools-systems-and-automation",
+   "posted": "2026-12-11T00:00:00.000Z",
+   "score": 51,
+   "matched": [],
+   "first_seen": "2026-12-14T16:00:25.597567Z",
    "is_new": true
   },
   {
