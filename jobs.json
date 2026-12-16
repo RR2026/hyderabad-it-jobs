@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-15T20:39:16.273487Z",
+ "updated": "2026-12-16T12:41:44.891200Z",
  "sample": false,
  "jobs": [
+  {
+   "id": "167b2a85e475",
+   "title": "Helpdesk Associate (IT Support)",
+   "company": "Answerthink India Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/helpdesk-associate-it-support--hyderabad--e13d33fd2d617948463f466a424924841",
+   "posted": "2026-12-15T23:00:00.000Z",
+   "score": 100,
+   "matched": [
+    "Active Directory",
+    "Azure",
+    "Hardware troubleshooting",
+    "Microsoft 365",
+    "VPN"
+   ],
+   "first_seen": "2026-12-07T10:11:45.166295Z",
+   "is_new": false
+  },
   {
    "id": "d6db26e30f43",
    "title": "Global Service Desk, 1st Line Service Analyst",
@@ -22,28 +44,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": false
-  },
-  {
-   "id": "167b2a85e475",
-   "title": "Helpdesk Associate (IT Support)",
-   "company": "Answerthink India Ltd.",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/helpdesk-associate-it-support--hyderabad--e13d33fd2d617948463f466a424924841",
-   "posted": "2026-12-01T00:00:00.000Z",
-   "score": 100,
-   "matched": [
-    "Active Directory",
-    "Azure",
-    "Hardware troubleshooting",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
    "is_new": false
   },
   {
@@ -221,6 +221,26 @@
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
+  },
+  {
+   "id": "7bf5bcd2c5c9",
+   "title": "Desktop Support Engineer \u2013 Hyderabad, Telangana, India",
+   "company": "Axiom Technologies",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/desktop-support-engineer-hyderabad-telangana-india--hyderabad--e6f15aef1cf73fc46f284a4dfe61e1d65",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 84,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-16T12:41:44.891200Z",
+   "is_new": true
   },
   {
    "id": "879e9911adcf",
@@ -422,25 +442,6 @@
    "is_new": false
   },
   {
-   "id": "b37fd5a91097",
-   "title": "Cloud Support Engineer \u2013 Hyderabad",
-   "company": "WebHosting",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/cloud-support-engineer-hyderabad--hyderabad--e9e9446c9edf80a00ba786c207e66af48",
-   "posted": "2026-12-13T00:00:00.000Z",
-   "score": 71,
-   "matched": [
-    "L1/L2 support",
-    "Salesforce"
-   ],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": true
-  },
-  {
    "id": "8274ce13d1e1",
    "title": "Tech Associate, Service Desk 5A",
    "company": "Genpact India Pvt. Ltd.",
@@ -460,6 +461,25 @@
    "is_new": false
   },
   {
+   "id": "b37fd5a91097",
+   "title": "Cloud Support Engineer \u2013 Hyderabad",
+   "company": "WebHosting",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/cloud-support-engineer-hyderabad--hyderabad--e9e9446c9edf80a00ba786c207e66af48",
+   "posted": "2026-12-13T00:00:00.000Z",
+   "score": 71,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-15T20:39:16.273487Z",
+   "is_new": true
+  },
+  {
    "id": "f9aebf135860",
    "title": "L3 Support Engineer",
    "company": "algoleap",
@@ -477,6 +497,24 @@
    ],
    "first_seen": "2026-12-14T16:00:25.597567Z",
    "is_new": false
+  },
+  {
+   "id": "13216efab040",
+   "title": "L2 System Support Engineer",
+   "company": "Altraize",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/l2-system-support-engineer-at-altraize-4501869931",
+   "posted": "2026-12-16T05:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-16T12:41:44.891200Z",
+   "is_new": true
   },
   {
    "id": "d490a2f447f0",
@@ -533,6 +571,25 @@
    "is_new": false
   },
   {
+   "id": "f3b53d14505a",
+   "title": "Desktop Support",
+   "company": "Team Computers",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/desktop-support--secunderabad--e0f85ea8d74cd73521e3bd67ed9802c95",
+   "posted": "2026-12-11T00:00:00.000Z",
+   "score": 66,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-16T12:41:44.891200Z",
+   "is_new": true
+  },
+  {
    "id": "aacad855392c",
    "title": "Support Intermediate",
    "company": "Nextpower",
@@ -551,6 +608,25 @@
    ],
    "first_seen": "2026-12-07T10:11:45.166295Z",
    "is_new": false
+  },
+  {
+   "id": "a4c3d659c8dd",
+   "title": "Technical Support Engineer Secunderabad (India)",
+   "company": "CitiusTech",
+   "location": "Secunderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/2202538549918564352",
+   "posted": "2026-12-14T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "Azure",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-16T12:41:44.891200Z",
+   "is_new": true
   },
   {
    "id": "5ec131a3d045",
@@ -1013,6 +1089,25 @@
    "is_new": false
   },
   {
+   "id": "eea7bd8a4d9d",
+   "title": "Deskside Support Technician",
+   "company": "Worley India Private Limited",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/deskside-support-technician-i-1229655566",
+   "posted": "2026-12-12T00:00:00.000Z",
+   "score": 58,
+   "matched": [
+    "Hardware troubleshooting",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-16T12:41:44.891200Z",
+   "is_new": true
+  },
+  {
    "id": "6dc57c3f587b",
    "title": "ServiceNow Administrator ITSM Training in Miyapur, Hyderabad",
    "company": "UrbanPro.com",
@@ -1040,7 +1135,7 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/l2-mac-mobility-support-engineer-at-ejamerica-4502600948",
-   "posted": "2026-12-15T04:00:00.000Z",
+   "posted": "2026-12-15T00:00:00.000Z",
    "score": 57,
    "matched": [
     "L1/L2 support"
@@ -1081,6 +1176,22 @@
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
    "is_new": false
+  },
+  {
+   "id": "8599a9be4559",
+   "title": "Helpdesk Executive",
+   "company": "ESB-Jones Lang LaSalle Property Consultants (India) Pvt Ltd)",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Internshala",
+   "url": "https://internshala.com/job/detail/helpdesk-executive-job-in-hyderabad-at-esb-jones-lang-lasalle-property-consultants-india-pvt-ltd1797240718",
+   "posted": "2026-12-13T00:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-12-16T12:41:44.891200Z",
+   "is_new": true
   },
   {
    "id": "923ced24fcaa",
@@ -1333,22 +1444,6 @@
    "is_new": false
   },
   {
-   "id": "3be0a7c4a64a",
-   "title": "Customer Support Executive - Fresher Graduate",
-   "company": "Lyros Technologies Pvt Ltd-CMMI Level 3",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/customer-support-executive-fresher-graduate-at-lyros-technologies-pvt-ltd-cmmi-level-3-4501434706",
-   "posted": "2026-12-15T07:00:00.000Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": true
-  },
-  {
    "id": "53f3bbc370af",
    "title": "Business Analyst Claim center (Hyderabad)",
    "company": "PwC Acceleration Center India",
@@ -1366,6 +1461,22 @@
    ],
    "first_seen": "2026-12-12T15:50:18.850078Z",
    "is_new": false
+  },
+  {
+   "id": "3be0a7c4a64a",
+   "title": "Customer Support Executive - Fresher Graduate",
+   "company": "Lyros Technologies Pvt Ltd-CMMI Level 3",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/customer-support-executive-fresher-graduate-at-lyros-technologies-pvt-ltd-cmmi-level-3-4501434706",
+   "posted": "2026-12-15T07:00:00.000Z",
+   "score": 51,
+   "matched": [],
+   "first_seen": "2026-12-15T20:39:16.273487Z",
+   "is_new": true
   },
   {
    "id": "05718d3e7094",
