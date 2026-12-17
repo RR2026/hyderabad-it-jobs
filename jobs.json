@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:41:44.891200Z",
+ "updated": "2026-12-17T07:32:30.500510Z",
  "sample": false,
  "jobs": [
   {
@@ -12,7 +12,7 @@
    "degree": "any",
    "source": "JobLeads",
    "url": "https://www.jobleads.com/in/job/helpdesk-associate-it-support--hyderabad--e13d33fd2d617948463f466a424924841",
-   "posted": "2026-12-15T23:00:00.000Z",
+   "posted": "2026-12-16T00:00:00.000Z",
    "score": 100,
    "matched": [
     "Active Directory",
@@ -69,28 +69,6 @@
    "is_new": false
   },
   {
-   "id": "6134a02b6dc7",
-   "title": "Desktop Support Engineer",
-   "company": "UWorld, LLC",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Workable Jobs",
-   "url": "https://apply.workable.com/uworld/j/FCC97952E4/",
-   "posted": "2026-11-25T00:00:00.000Z",
-   "score": 96,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "MFA",
-    "ServiceNow",
-    "VPN"
-   ],
-   "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": false
-  },
-  {
    "id": "344d86aab811",
    "title": "Onsite IT Support Engineer",
    "company": "Endava",
@@ -100,7 +78,7 @@
    "degree": "any",
    "source": "Apna Jobs",
    "url": "https://apna.co/job/hyderabad/onsite-support-engineer-1772306658",
-   "posted": "2026-12-12T00:00:00.000Z",
+   "posted": "2026-12-13T00:00:00.000Z",
    "score": 95,
    "matched": [
     "Active Directory",
@@ -180,28 +158,6 @@
    "is_new": false
   },
   {
-   "id": "86f2c46535cd",
-   "title": "IT Support Engineer III",
-   "company": "Mitratech India",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "check",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/it-support-engineer-iii--hyderabad--eb7d21717a8c7cc8b5d77c96afe3e9006",
-   "posted": "2026-11-25T00:00:00.000Z",
-   "score": 89,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "MFA",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": false
-  },
-  {
    "id": "f78cb0295b08",
    "title": "Information Technology Support Engineer",
    "company": "Imaging Endpoints",
@@ -232,7 +188,7 @@
    "degree": "any",
    "source": "JobLeads",
    "url": "https://www.jobleads.com/in/job/desktop-support-engineer-hyderabad-telangana-india--hyderabad--e6f15aef1cf73fc46f284a4dfe61e1d65",
-   "posted": "2026-12-10T00:00:00.000Z",
+   "posted": "2026-12-11T00:00:00.000Z",
    "score": 84,
    "matched": [
     "Active Directory",
@@ -423,6 +379,29 @@
    "is_new": false
   },
   {
+   "id": "28b6188bdbf3",
+   "title": "Associate Technical Services Engineer",
+   "company": "Fujitsu",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/associate-technical-services-engineer-fujitsu-hyderabad-secunderabad-telangana-70295255",
+   "posted": "2026-12-15T00:00:00.000Z",
+   "score": 72,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "Intune",
+    "L1/L2 support",
+    "Microsoft 365",
+    "VPN"
+   ],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
+   "is_new": true
+  },
+  {
    "id": "2b0ca14eb9ec",
    "title": "Desktop Support / Technical Support Engineer",
    "company": "Prathipati",
@@ -477,7 +456,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f9aebf135860",
@@ -508,12 +487,30 @@
    "degree": "any",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/l2-system-support-engineer-at-altraize-4501869931",
-   "posted": "2026-12-16T05:00:00.000Z",
+   "posted": "2026-12-16T00:00:00.000Z",
    "score": 68,
    "matched": [
     "L1/L2 support"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
+   "is_new": true
+  },
+  {
+   "id": "aa064025df39",
+   "title": "Executive - Talent Marketing & Employee Experience - Designer L2",
+   "company": "Wipro Reinvent Your World",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/executive-talent-marketing-employee-experience-designer-l2-wipro-reinvent-your-world-hyderabad--techmap_in_wiprolimitP2_1378485555",
+   "posted": "2026-12-16T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
    "is_new": true
   },
   {
@@ -608,6 +605,24 @@
    ],
    "first_seen": "2026-12-07T10:11:45.166295Z",
    "is_new": false
+  },
+  {
+   "id": "cc792fbb56ba",
+   "title": "Technical Support Engineering",
+   "company": "Microsoft",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technical-support-engineering-at-microsoft-4501790068",
+   "posted": "2026-12-13T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
+   "is_new": true
   },
   {
    "id": "a4c3d659c8dd",
@@ -734,6 +749,42 @@
     "Azure"
    ],
    "first_seen": "2026-12-15T20:39:16.273487Z",
+   "is_new": false
+  },
+  {
+   "id": "9ea158f68678",
+   "title": "ServiceNow Developer - Itsm, Cmdb",
+   "company": "Hucon Solutions India Pvt.Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-developer-itsm-cmdb/hucon-solutions-india-pvtltd/20235851",
+   "posted": "2026-12-12T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
+   "is_new": true
+  },
+  {
+   "id": "0014d5cbf7e8",
+   "title": "Consultant, ServiceNow 4A",
+   "company": "Genpact Ltd.",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/consultant-servicenow-4a--hyderabad--e02799d5e0821e022c4e1e292096bdd6f",
+   "posted": "2026-12-14T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
    "is_new": true
   },
   {
@@ -899,24 +950,6 @@
    "is_new": false
   },
   {
-   "id": "1c76fe83ebb3",
-   "title": "Java Support Engineer - INF (8-15) YRS",
-   "company": "Infosys",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/java-support-engineer-inf-8-yrs/infosys/20164268",
-   "posted": "2026-12-02T23:00:41.773247Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": false
-  },
-  {
    "id": "65d2706b3a57",
    "title": "ServiceNow Developer: HRSD (Hyderabad)",
    "company": "Infosys",
@@ -1071,24 +1104,6 @@
    "is_new": false
   },
   {
-   "id": "f01979a5862d",
-   "title": "Laptop Technician,Customer Support Executive",
-   "company": "Ishvora",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/laptop-technician-customer-support-executive-at-ishvora-4494581084",
-   "posted": "2026-11-30T00:00:00.000Z",
-   "score": 59,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-02T23:00:41.773247Z",
-   "is_new": false
-  },
-  {
    "id": "eea7bd8a4d9d",
    "title": "Deskside Support Technician",
    "company": "Worley India Private Limited",
@@ -1141,7 +1156,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "1dd868bc1305",
@@ -1226,6 +1241,22 @@
    "is_new": false
   },
   {
+   "id": "0486a03dfea3",
+   "title": "Support Engineer IV, AIT Tools \u2013 AI & Automation, SPTO Tools, Systems and Automation",
+   "company": "ADCI HYD 13 SEZ",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Amazon Jobs | Impact The Future, Today",
+   "url": "https://www.amazon.jobs/en-gb/jobs/10620764/support-engineer-iv-ait-tools-ai-automation-spto-tools-systems-and-automation",
+   "posted": "2026-12-16T13:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
+   "is_new": true
+  },
+  {
    "id": "b5b42faa6198",
    "title": "Technical Support Specialist Intern",
    "company": "Steps AI",
@@ -1242,6 +1273,70 @@
    "is_new": false
   },
   {
+   "id": "2b7637d0479b",
+   "title": "AML Analyst - Fraud Analytics",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/aml-analyst-fraud-analytics/axis-services/20213376",
+   "posted": "2026-12-10T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": false
+  },
+  {
+   "id": "8714279b3bb4",
+   "title": "Fraud Analyst - Disputes, Chargebacks",
+   "company": "Stalwart Management Consulting",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-analyst-disputes-chargebacks/stalwart-management-consulting/20239344",
+   "posted": "2026-12-14T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
+   "is_new": true
+  },
+  {
+   "id": "319c4279d0d2",
+   "title": "Fraud Detection Specialist - Fraud Voice, Fraud Prevention",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-detection-specialist-fraud-voice-fraud-prevention/axis-services/20225748",
+   "posted": "2026-12-11T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-15T20:39:16.273487Z",
+   "is_new": false
+  },
+  {
+   "id": "51fbd500827c",
+   "title": "Fraud Analyst - Cards Fraud",
+   "company": "Stalwart Management Consulting",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-analyst-cards-fraud/stalwart-management-consulting/20231413",
+   "posted": "2026-12-11T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
+   "is_new": true
+  },
+  {
    "id": "5fff5257369b",
    "title": "Fraud Investigation Analyst - Payments",
    "company": "Teamware solutions pvt ltd",
@@ -1255,23 +1350,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": true
-  },
-  {
-   "id": "319c4279d0d2",
-   "title": "Fraud Detection Specialist - Fraud Voice, Fraud Prevention",
-   "company": "Axis Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-detection-specialist-fraud-voice-fraud-prevention/axis-services/20225748",
-   "posted": "2026-12-10T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "888754d2aeba",
@@ -1342,22 +1421,6 @@
    "is_new": false
   },
   {
-   "id": "2b7637d0479b",
-   "title": "AML Analyst - Fraud Analytics",
-   "company": "Axis Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/aml-analyst-fraud-analytics/axis-services/20213376",
-   "posted": "2026-12-10T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-11T16:50:13.819866Z",
-   "is_new": false
-  },
-  {
    "id": "aa45d5ea11dc",
    "title": "Fraud Investigator",
    "company": "Hucon Solutions India Pvt.Ltd.",
@@ -1371,22 +1434,6 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-07T10:11:45.166295Z",
-   "is_new": false
-  },
-  {
-   "id": "d04b69ce77f7",
-   "title": "System Administrator I  IT Support (Hyderabad)",
-   "company": "Colruyt Group India",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/system-administrator-i-it-support-hyderabad/colruyt-group-india/20171993?jobtype=cr&position_in_results=1",
-   "posted": "2026-11-29T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-02T23:00:41.773247Z",
    "is_new": false
   },
   {
@@ -1422,7 +1469,7 @@
    "score": 53,
    "matched": [],
    "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "36392a7e3eea",
@@ -1444,6 +1491,22 @@
    "is_new": false
   },
   {
+   "id": "3be0a7c4a64a",
+   "title": "Customer Support Executive - Fresher Graduate",
+   "company": "Lyros Technologies Pvt Ltd-CMMI Level 3",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/customer-support-executive-fresher-graduate-at-lyros-technologies-pvt-ltd-cmmi-level-3-4501434706",
+   "posted": "2026-12-15T00:00:00.000Z",
+   "score": 51,
+   "matched": [],
+   "first_seen": "2026-12-15T20:39:16.273487Z",
+   "is_new": false
+  },
+  {
    "id": "53f3bbc370af",
    "title": "Business Analyst Claim center (Hyderabad)",
    "company": "PwC Acceleration Center India",
@@ -1461,22 +1524,6 @@
    ],
    "first_seen": "2026-12-12T15:50:18.850078Z",
    "is_new": false
-  },
-  {
-   "id": "3be0a7c4a64a",
-   "title": "Customer Support Executive - Fresher Graduate",
-   "company": "Lyros Technologies Pvt Ltd-CMMI Level 3",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/customer-support-executive-fresher-graduate-at-lyros-technologies-pvt-ltd-cmmi-level-3-4501434706",
-   "posted": "2026-12-15T07:00:00.000Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": true
   },
   {
    "id": "05718d3e7094",
@@ -1540,24 +1587,6 @@
    "score": 51,
    "matched": [],
    "first_seen": "2026-12-04T02:17:20.823524Z",
-   "is_new": false
-  },
-  {
-   "id": "2c03564dd868",
-   "title": "Managed Services Analyst II (EMS)",
-   "company": "GHX India",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/managed-services-analyst-ii-ems-at-ghx-india-4479848899",
-   "posted": "2026-11-28T00:00:00.000Z",
-   "score": 50,
-   "matched": [
-    "Salesforce"
-   ],
-   "first_seen": "2026-12-02T23:00:41.773247Z",
    "is_new": false
   },
   {
@@ -1717,6 +1746,22 @@
    ],
    "first_seen": "2026-12-06T09:09:15.060776Z",
    "is_new": false
+  },
+  {
+   "id": "ffb6bf55099e",
+   "title": "SAP PPQM Freshers (ITI / Diploma Freshers)",
+   "company": "Placement Baba",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/sap-ppqm-freshers-iti-diploma-freshers--hyderabad--e2fb65ec4083eed4dea11e0a2f313a292",
+   "posted": "2026-12-12T00:00:00.000Z",
+   "score": 30,
+   "matched": [],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
+   "is_new": true
   }
  ]
 }
