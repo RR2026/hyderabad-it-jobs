@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:32:30.500510Z",
+ "updated": "2026-12-18T06:56:04.947788Z",
  "sample": false,
  "jobs": [
   {
@@ -196,7 +196,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "879e9911adcf",
@@ -258,6 +258,46 @@
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
+  },
+  {
+   "id": "c08bf7daeb9f",
+   "title": "Tech Support Engineer",
+   "company": "AVEVA",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/tech-support-engineer-at-aveva-4442631191",
+   "posted": "2026-12-17T18:00:00.000Z",
+   "score": 80,
+   "matched": [
+    "Azure",
+    "L1/L2 support",
+    "VPN"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
+  },
+  {
+   "id": "addbd0bbf1ac",
+   "title": "Support Engineer - Desktop Support, Laptop Support, L2",
+   "company": "Coppergate Consultants Private Limited",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/support-engineer-desktop-support-laptop-support-l2/coppergate-consultants-private-limited/20235814",
+   "posted": "2026-12-12T00:00:00.000Z",
+   "score": 79,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
   },
   {
    "id": "cb14aea19fa2",
@@ -421,6 +461,44 @@
    "is_new": false
   },
   {
+   "id": "d42f1c10a3dd",
+   "title": "ETL Support Engineer (Snowflake) (Hyderabad)",
+   "company": "Fint solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/etl-support-engineer-snowflake-hyderabad/fint-solutions/20283257",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 71,
+   "matched": [
+    "Azure",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
+  },
+  {
+   "id": "e369f5ff6686",
+   "title": "Junior IT Support Executive",
+   "company": "Cloud Angles Digital Transformation",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/junior-it-support-executive/cloud-angles-digital-transformation/20283097",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 71,
+   "matched": [
+    "Hardware troubleshooting",
+    "VPN"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
+  },
+  {
    "id": "8274ce13d1e1",
    "title": "Tech Associate, Service Desk 5A",
    "company": "Genpact India Pvt. Ltd.",
@@ -493,7 +571,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "aa064025df39",
@@ -550,24 +628,6 @@
    "is_new": false
   },
   {
-   "id": "af02ad101425",
-   "title": "Tech Support Engineer",
-   "company": "Ozonetel Communication Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/tech-support-engineer/ozonetel-communication-pvt-ltd/20173747",
-   "posted": "2026-12-04T02:17:20.823524Z",
-   "score": 68,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-04T02:17:20.823524Z",
-   "is_new": false
-  },
-  {
    "id": "f3b53d14505a",
    "title": "Desktop Support",
    "company": "Team Computers",
@@ -584,7 +644,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "aacad855392c",
@@ -625,6 +685,24 @@
    "is_new": true
   },
   {
+   "id": "db89ef6b7c70",
+   "title": "Customer Support Engineer (Technical Support- SQL, Java) (Telangana)",
+   "company": "Model N",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/customer-support-engineer-technical-support-sql-java-telangana/model-n/20283086?jobtype=cr&position_in_results=4",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
+  },
+  {
    "id": "a4c3d659c8dd",
    "title": "Technical Support Engineer Secunderabad (India)",
    "company": "CitiusTech",
@@ -641,7 +719,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5ec131a3d045",
@@ -734,6 +812,24 @@
    "is_new": false
   },
   {
+   "id": "0ab2ab999e22",
+   "title": "Desktop Support Specialist",
+   "company": "Nitya Software Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Sercanto",
+   "url": "https://www.sercanto.in/detail/a/desktop-support-specialist_hyderabad_255712184",
+   "posted": "2026-12-14T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
+  },
+  {
    "id": "52bd2cae479f",
    "title": "Cloud Support Engineers",
    "company": "KS Hire Heaven Software India Pvt Ltd",
@@ -750,6 +846,42 @@
    ],
    "first_seen": "2026-12-15T20:39:16.273487Z",
    "is_new": false
+  },
+  {
+   "id": "33396ecdc2f8",
+   "title": "SPE-CX-Multi Channel Helpdesk",
+   "company": "Cognizant",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Cognizant Careers",
+   "url": "https://careers.cognizant.com/global-en/jobs/20000399781/spe-cx-multi-channel-helpdesk/",
+   "posted": "2026-12-16T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
+  },
+  {
+   "id": "6d446f2a5975",
+   "title": "Technology Support Analyst",
+   "company": "IC",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technology-support-analyst-at-ic-4501314808",
+   "posted": "2026-12-11T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
   },
   {
    "id": "9ea158f68678",
@@ -1113,14 +1245,14 @@
    "degree": "any",
    "source": "Apna Jobs",
    "url": "https://apna.co/job/hyderabad/deskside-support-technician-i-1229655566",
-   "posted": "2026-12-12T00:00:00.000Z",
+   "posted": "2026-12-13T00:00:00.000Z",
    "score": 58,
    "matched": [
     "Hardware troubleshooting",
     "ServiceNow"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6dc57c3f587b",
@@ -1139,6 +1271,24 @@
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
    "is_new": false
+  },
+  {
+   "id": "259d4315f3be",
+   "title": "Milestone Technologies - Quality Data Analyst - Service Desk Operations",
+   "company": "MTI INTEGRATION SERVICES INDIA PRIVATE LIMITED",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Jooble",
+   "url": "https://in.jooble.org/jdp/3389135819975078810",
+   "posted": "2026-12-18T05:00:00.000Z",
+   "score": 57,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
   },
   {
    "id": "8a607e150bea",
@@ -1186,7 +1336,7 @@
    "degree": "check",
    "source": "Apna Jobs",
    "url": "https://apna.co/job/hyderabad/technical-support-engineer-i-1554679806",
-   "posted": "2026-12-12T00:00:00.000Z",
+   "posted": "2026-12-13T00:00:00.000Z",
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
@@ -1206,7 +1356,7 @@
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "923ced24fcaa",
@@ -1239,6 +1389,22 @@
    "matched": [],
    "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
+  },
+  {
+   "id": "0165eea68886",
+   "title": "Technical Support Representative",
+   "company": "Transcendence Human Resources Private Limited",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/technical-support-representative/transcendence-human-resources-private-limited/20237462",
+   "posted": "2026-12-12T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
   },
   {
    "id": "0486a03dfea3",
@@ -1571,41 +1737,6 @@
    "score": 51,
    "matched": [],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
-  },
-  {
-   "id": "070dac55ecf5",
-   "title": "Application and Production Support Engineer",
-   "company": "Invesco (india) Private Limited",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/application-and-production-support-engineer/invesco-india-private-limited/20178359",
-   "posted": "2026-12-04T02:17:20.823524Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-12-04T02:17:20.823524Z",
-   "is_new": false
-  },
-  {
-   "id": "f9e9188c0bb1",
-   "title": "POS Functional Support Specialist",
-   "company": "OSI Digital",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/pos-functional-support-specialist-at-osi-digital-4497612873",
-   "posted": "2026-12-04T02:17:20.823524Z",
-   "score": 47,
-   "matched": [
-    "Azure",
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-04T02:17:20.823524Z",
    "is_new": false
   },
   {
