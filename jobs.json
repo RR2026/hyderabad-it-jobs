@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:56:04.947788Z",
+ "updated": "2026-12-19T06:41:32.534751Z",
  "sample": false,
  "jobs": [
   {
@@ -269,7 +269,7 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/tech-support-engineer-at-aveva-4442631191",
-   "posted": "2026-12-17T18:00:00.000Z",
+   "posted": "2026-12-18T00:00:00.000Z",
    "score": 80,
    "matched": [
     "Azure",
@@ -439,7 +439,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2b0ca14eb9ec",
@@ -589,7 +589,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d490a2f447f0",
@@ -667,24 +667,6 @@
    "is_new": false
   },
   {
-   "id": "cc792fbb56ba",
-   "title": "Technical Support Engineering",
-   "company": "Microsoft",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/technical-support-engineering-at-microsoft-4501790068",
-   "posted": "2026-12-13T00:00:00.000Z",
-   "score": 64,
-   "matched": [
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
-  },
-  {
    "id": "db89ef6b7c70",
    "title": "Customer Support Engineer (Technical Support- SQL, Java) (Telangana)",
    "company": "Model N",
@@ -701,6 +683,24 @@
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
    "is_new": true
+  },
+  {
+   "id": "cc792fbb56ba",
+   "title": "Technical Support Engineering",
+   "company": "Microsoft",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technical-support-engineering-at-microsoft-4501790068",
+   "posted": "2026-12-13T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-17T07:32:30.500510Z",
+   "is_new": false
   },
   {
    "id": "a4c3d659c8dd",
@@ -812,24 +812,6 @@
    "is_new": false
   },
   {
-   "id": "0ab2ab999e22",
-   "title": "Desktop Support Specialist",
-   "company": "Nitya Software Solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Sercanto",
-   "url": "https://www.sercanto.in/detail/a/desktop-support-specialist_hyderabad_255712184",
-   "posted": "2026-12-14T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
-  },
-  {
    "id": "52bd2cae479f",
    "title": "Cloud Support Engineers",
    "company": "KS Hire Heaven Software India Pvt Ltd",
@@ -846,6 +828,42 @@
    ],
    "first_seen": "2026-12-15T20:39:16.273487Z",
    "is_new": false
+  },
+  {
+   "id": "bf1a93e9f66b",
+   "title": "Servicenow Business Analyst Itsm Hyderabad (India)",
+   "company": "CGI",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/5865852358679855104",
+   "posted": "2026-12-16T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-19T06:41:32.534751Z",
+   "is_new": true
+  },
+  {
+   "id": "0ab2ab999e22",
+   "title": "Desktop Support Specialist",
+   "company": "Nitya Software Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Sercanto",
+   "url": "https://www.sercanto.in/detail/a/desktop-support-specialist_hyderabad_255712184",
+   "posted": "2026-12-14T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": true
   },
   {
    "id": "33396ecdc2f8",
@@ -899,7 +917,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0014d5cbf7e8",
@@ -917,7 +935,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ba6815c0c2da",
@@ -1138,6 +1156,22 @@
    "is_new": false
   },
   {
+   "id": "3a0d3efc3fae",
+   "title": "Wealth Management-Hyderabad-Specialist-Deposit Fraud (Telangana)",
+   "company": "Goldman Sachs",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/wealth-management-hyderabad-specialist-deposit-fraud-telangana/goldman-sachs/20281896",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-19T06:41:32.534751Z",
+   "is_new": true
+  },
+  {
    "id": "5064ca16e431",
    "title": "Technical Support Executive and Project Operations",
    "company": "Best Infra Pvt Ltd",
@@ -1327,6 +1361,22 @@
    "is_new": false
   },
   {
+   "id": "2a471442b9f5",
+   "title": "Fraud Analyst / Dispute Analyst - US Voice Process 6.5 LPA",
+   "company": "Demographic Hr Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-analyst-dispute-analyst-us-voice-process-65-lpa/demographic-hr-services/20288118",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-12-19T06:41:32.534751Z",
+   "is_new": true
+  },
+  {
    "id": "677bf1759491",
    "title": "Technical Support Engineer - Banking Technology",
    "company": "Better World Technology",
@@ -1420,7 +1470,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b5b42faa6198",
@@ -1468,7 +1518,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "319c4279d0d2",
@@ -1500,7 +1550,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5fff5257369b",
@@ -1892,7 +1942,7 @@
    "score": 30,
    "matched": [],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": true
+   "is_new": false
   }
  ]
 }
