@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:41:32.534751Z",
+ "updated": "2026-12-20T06:49:43.870839Z",
  "sample": false,
  "jobs": [
   {
@@ -76,9 +76,9 @@
    "mode": "hybrid",
    "voice": "",
    "degree": "any",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/onsite-support-engineer-1772306658",
-   "posted": "2026-12-13T00:00:00.000Z",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/onsite-it-support-engineer-endava-hyderabad--techmap_in_1772306658",
+   "posted": "2026-12-14T00:00:00.000Z",
    "score": 95,
    "matched": [
     "Active Directory",
@@ -133,28 +133,6 @@
     "VPN"
    ],
    "first_seen": "2026-12-13T14:44:43.557899Z",
-   "is_new": false
-  },
-  {
-   "id": "52b5ff1502e2",
-   "title": "Technical Support Engineer - Remote or Hybrid",
-   "company": "Mitratech",
-   "location": "Secunderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "check",
-   "source": "Jooble",
-   "url": "https://in.jooble.org/rjdp/8563482740354239438",
-   "posted": "2026-12-05T09:28:57.445500Z",
-   "score": 89,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "MFA",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-12-05T09:28:57.445500Z",
    "is_new": false
   },
   {
@@ -260,6 +238,26 @@
    "is_new": false
   },
   {
+   "id": "4970dd79190a",
+   "title": "Associate Specialist, Onsite IT Support",
+   "company": "MSD",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/associate-specialist-onsite-it-support-at-msd-4503729840",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 80,
+   "matched": [
+    "Hardware troubleshooting",
+    "Microsoft 365",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
+   "is_new": true
+  },
+  {
    "id": "c08bf7daeb9f",
    "title": "Tech Support Engineer",
    "company": "AVEVA",
@@ -269,7 +267,7 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/tech-support-engineer-at-aveva-4442631191",
-   "posted": "2026-12-18T00:00:00.000Z",
+   "posted": "2026-12-17T00:00:00.000Z",
    "score": 80,
    "matched": [
     "Azure",
@@ -277,6 +275,26 @@
     "VPN"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": false
+  },
+  {
+   "id": "88f5228ed154",
+   "title": "Technical Support Agent - L1- Hindi Speaking Must - Fresher",
+   "company": "Movate",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technical-support-agent-l1-hindi-speaking-must-fresher-at-movate-4503379015",
+   "posted": "2026-12-19T12:00:00.000Z",
+   "score": 80,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
    "is_new": true
   },
   {
@@ -297,7 +315,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cb14aea19fa2",
@@ -317,29 +335,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-11T16:50:13.819866Z",
-   "is_new": false
-  },
-  {
-   "id": "9bf4656f0826",
-   "title": "Associate IT Analyst",
-   "company": "Acumatica",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "check",
-   "source": "Talent.com",
-   "url": "https://in.talent.com/view?id=643141912141040931",
-   "posted": "2026-12-05T09:28:57.445500Z",
-   "score": 78,
-   "matched": [
-    "Azure",
-    "Hardware troubleshooting",
-    "Intune",
-    "L1/L2 support",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-12-05T09:28:57.445500Z",
    "is_new": false
   },
   {
@@ -419,6 +414,25 @@
    "is_new": false
   },
   {
+   "id": "331d936a5ba5",
+   "title": "Clinical EPIC Help Desk / L1 Support Analyst",
+   "company": "InterScripts, Inc.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/clinical-epic-help-desk-l1-support-analyst/interscripts-inc/20344422",
+   "posted": "2026-12-19T16:00:00.000Z",
+   "score": 72,
+   "matched": [
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
+   "is_new": true
+  },
+  {
    "id": "28b6188bdbf3",
    "title": "Associate Technical Services Engineer",
    "company": "Fujitsu",
@@ -461,6 +475,25 @@
    "is_new": false
   },
   {
+   "id": "8ad5c3de89fc",
+   "title": "Analyst, Service Desk 5B",
+   "company": "Genpact India Pvt. Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "SimplyHired",
+   "url": "https://www.simplyhired.co.in/job/4vewqR4-lwU83twB-N2Nl0-QfHIan7BWKXn6veJIRDeEnhJk-96VUg",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 71,
+   "matched": [
+    "Hardware troubleshooting",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
+   "is_new": true
+  },
+  {
    "id": "d42f1c10a3dd",
    "title": "ETL Support Engineer (Snowflake) (Hyderabad)",
    "company": "Fint solutions",
@@ -477,7 +510,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "e369f5ff6686",
@@ -496,7 +529,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8274ce13d1e1",
@@ -667,6 +700,25 @@
    "is_new": false
   },
   {
+   "id": "a4c3d659c8dd",
+   "title": "Technical Support Engineer Secunderabad (India)",
+   "company": "CitiusTech",
+   "location": "Secunderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/2202538549918564352",
+   "posted": "2026-12-15T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "Azure",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-16T12:41:44.891200Z",
+   "is_new": false
+  },
+  {
    "id": "db89ef6b7c70",
    "title": "Customer Support Engineer (Technical Support- SQL, Java) (Telangana)",
    "company": "Model N",
@@ -682,7 +734,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cc792fbb56ba",
@@ -700,25 +752,6 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
-   "id": "a4c3d659c8dd",
-   "title": "Technical Support Engineer Secunderabad (India)",
-   "company": "CitiusTech",
-   "location": "Secunderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/2202538549918564352",
-   "posted": "2026-12-14T00:00:00.000Z",
-   "score": 64,
-   "matched": [
-    "Azure",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-16T12:41:44.891200Z",
    "is_new": false
   },
   {
@@ -812,6 +845,24 @@
    "is_new": false
   },
   {
+   "id": "0ab2ab999e22",
+   "title": "Desktop Support Specialist",
+   "company": "Nitya Software Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Sercanto",
+   "url": "https://www.sercanto.in/detail/a/desktop-support-specialist_hyderabad_255712184",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": false
+  },
+  {
    "id": "52bd2cae479f",
    "title": "Cloud Support Engineers",
    "company": "KS Hire Heaven Software India Pvt Ltd",
@@ -830,42 +881,6 @@
    "is_new": false
   },
   {
-   "id": "bf1a93e9f66b",
-   "title": "Servicenow Business Analyst Itsm Hyderabad (India)",
-   "company": "CGI",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/5865852358679855104",
-   "posted": "2026-12-16T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-19T06:41:32.534751Z",
-   "is_new": true
-  },
-  {
-   "id": "0ab2ab999e22",
-   "title": "Desktop Support Specialist",
-   "company": "Nitya Software Solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Sercanto",
-   "url": "https://www.sercanto.in/detail/a/desktop-support-specialist_hyderabad_255712184",
-   "posted": "2026-12-14T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
-  },
-  {
    "id": "33396ecdc2f8",
    "title": "SPE-CX-Multi Channel Helpdesk",
    "company": "Cognizant",
@@ -881,7 +896,25 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
+   "is_new": false
+  },
+  {
+   "id": "bf1a93e9f66b",
+   "title": "Servicenow Business Analyst Itsm Hyderabad (India)",
+   "company": "CGI",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/5865852358679855104",
+   "posted": "2026-12-16T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-19T06:41:32.534751Z",
+   "is_new": false
   },
   {
    "id": "6d446f2a5975",
@@ -899,7 +932,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9ea158f68678",
@@ -1064,42 +1097,6 @@
    "is_new": false
   },
   {
-   "id": "3f38194dcc31",
-   "title": "ServiceNow Developers/Consultants",
-   "company": "LOCUZ ENTERPRISE SOLUTIONS PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/servicenow-developers-consultants/locuz-enterprise-solutions-private-limited/20166043",
-   "posted": "2026-12-05T09:28:57.445500Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": false
-  },
-  {
-   "id": "69fa980d99e3",
-   "title": "ServiceNow Professional",
-   "company": "Diverse Lynx, LLC",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/servicenow-professional--hyderabad--e6c72f0ce82c8086bbc727caf011a43d8",
-   "posted": "2026-12-05T09:28:57.445500Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": false
-  },
-  {
    "id": "65d2706b3a57",
    "title": "ServiceNow Developer: HRSD (Hyderabad)",
    "company": "Infosys",
@@ -1156,6 +1153,54 @@
    "is_new": false
   },
   {
+   "id": "ad0351dd74d7",
+   "title": "Support Engineer  Legal Tech",
+   "company": "LawVyn",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/support-engineer-legal-tech/lawvyn/20291905",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
+   "is_new": true
+  },
+  {
+   "id": "c4927e14beea",
+   "title": "Helpdesk (Hyderabad)",
+   "company": "Uniservice",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/helpdesk-hyderabad/uniservice/20289497",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
+   "is_new": true
+  },
+  {
+   "id": "77112192b157",
+   "title": "Technical / Customer Support Executive",
+   "company": "Gratitude Inc",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Jooble",
+   "url": "https://in.jooble.org/jdp/5111250404506510126",
+   "posted": "2026-12-15T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
+   "is_new": true
+  },
+  {
    "id": "3a0d3efc3fae",
    "title": "Wealth Management-Hyderabad-Specialist-Deposit Fraud (Telangana)",
    "company": "Goldman Sachs",
@@ -1169,7 +1214,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-19T06:41:32.534751Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5064ca16e431",
@@ -1322,7 +1367,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8a607e150bea",
@@ -1374,7 +1419,7 @@
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-19T06:41:32.534751Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "677bf1759491",
@@ -1454,7 +1499,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "0486a03dfea3",
@@ -1790,6 +1835,24 @@
    "is_new": false
   },
   {
+   "id": "201294fa12d4",
+   "title": "EUC - DEX Analyst [T500-31131]",
+   "company": "Talent500",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/euc-dex-analyst-t500-31131-at-talent500-4504100475",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 41,
+   "matched": [
+    "Microsoft 365"
+   ],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
+   "is_new": true
+  },
+  {
    "id": "8fe2f81438a7",
    "title": "Virtual Desktop Engineer",
    "company": "Macquarie Group",
@@ -1840,38 +1903,6 @@
    "score": 38,
    "matched": [],
    "first_seen": "2026-12-11T16:50:13.819866Z",
-   "is_new": false
-  },
-  {
-   "id": "e24693a5dc60",
-   "title": "Open Position For Java Angular",
-   "company": "Capgemini",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Careerfit",
-   "url": "https://careerfit.ai/find-jobs/open-position-for-java-angular-capgemini-407065",
-   "posted": "2026-12-05T09:28:57.445500Z",
-   "score": 37,
-   "matched": [],
-   "first_seen": "2026-12-05T09:28:57.445500Z",
-   "is_new": false
-  },
-  {
-   "id": "9fb59e2a0b7a",
-   "title": "Electronics Service Engineer",
-   "company": "Ezone Security",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/electronics-service-engineer/ezone-security/20185206",
-   "posted": "2026-12-05T09:28:57.445500Z",
-   "score": 37,
-   "matched": [],
-   "first_seen": "2026-12-05T09:28:57.445500Z",
    "is_new": false
   },
   {
