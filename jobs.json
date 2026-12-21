@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:49:43.870839Z",
+ "updated": "2026-12-21T07:36:25.294278Z",
  "sample": false,
  "jobs": [
   {
@@ -238,6 +238,26 @@
    "is_new": false
   },
   {
+   "id": "ce6ed0bbdae6",
+   "title": "Customer Support Analyst - SaaS Product Support",
+   "company": "BrightEdge",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/customer-support-analyst-saas-product-support-at-brightedge-4502341482",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 80,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-21T07:36:25.294278Z",
+   "is_new": true
+  },
+  {
    "id": "4970dd79190a",
    "title": "Associate Specialist, Onsite IT Support",
    "company": "MSD",
@@ -255,7 +275,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c08bf7daeb9f",
@@ -295,7 +315,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "addbd0bbf1ac",
@@ -336,6 +356,25 @@
    ],
    "first_seen": "2026-12-11T16:50:13.819866Z",
    "is_new": false
+  },
+  {
+   "id": "539b0b4f21dd",
+   "title": "Technical Support Engineer",
+   "company": "ORBCOMM",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technical-support-engineer-at-orbcomm-4487011950",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Hardware troubleshooting",
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-21T07:36:25.294278Z",
+   "is_new": true
   },
   {
    "id": "bd49369163a8",
@@ -430,7 +469,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "28b6188bdbf3",
@@ -475,6 +514,25 @@
    "is_new": false
   },
   {
+   "id": "e4b297d62916",
+   "title": "Help Desk Engineer",
+   "company": "Movate Technologies",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/help-desk-engineer/movate-technologies/20341828",
+   "posted": "2026-12-19T00:00:00.000Z",
+   "score": 71,
+   "matched": [
+    "Hardware troubleshooting",
+    "VPN"
+   ],
+   "first_seen": "2026-12-21T07:36:25.294278Z",
+   "is_new": true
+  },
+  {
    "id": "8ad5c3de89fc",
    "title": "Analyst, Service Desk 5B",
    "company": "Genpact India Pvt. Ltd.",
@@ -491,7 +549,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d42f1c10a3dd",
@@ -700,6 +758,25 @@
    "is_new": false
   },
   {
+   "id": "281eca8de533",
+   "title": "Specialist, Technical Support Analyst(engineering)",
+   "company": "MSD",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/specialist-technical-support-analyst-engineering-at-msd-4504523504",
+   "posted": "2026-12-20T23:00:00.000Z",
+   "score": 65,
+   "matched": [
+    "Azure",
+    "MFA"
+   ],
+   "first_seen": "2026-12-21T07:36:25.294278Z",
+   "is_new": true
+  },
+  {
    "id": "a4c3d659c8dd",
    "title": "Technical Support Engineer Secunderabad (India)",
    "company": "CitiusTech",
@@ -845,24 +922,6 @@
    "is_new": false
   },
   {
-   "id": "0ab2ab999e22",
-   "title": "Desktop Support Specialist",
-   "company": "Nitya Software Solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Sercanto",
-   "url": "https://www.sercanto.in/detail/a/desktop-support-specialist_hyderabad_255712184",
-   "posted": "2026-12-18T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
-  },
-  {
    "id": "52bd2cae479f",
    "title": "Cloud Support Engineers",
    "company": "KS Hire Heaven Software India Pvt Ltd",
@@ -881,22 +940,22 @@
    "is_new": false
   },
   {
-   "id": "33396ecdc2f8",
-   "title": "SPE-CX-Multi Channel Helpdesk",
-   "company": "Cognizant",
+   "id": "a4d43b926473",
+   "title": "Automated Release Management - AI Agents - ServiceNow (Hyderabad)",
+   "company": "Diverse Lynx",
    "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "nonvoice",
+   "mode": "onsite",
+   "voice": "",
    "degree": "any",
-   "source": "Cognizant Careers",
-   "url": "https://careers.cognizant.com/global-en/jobs/20000399781/spe-cx-multi-channel-helpdesk/",
-   "posted": "2026-12-16T00:00:00.000Z",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/automated-release-management-ai-agents-servicenow-hyderabad/diverse-lynx/20343690",
+   "posted": "2026-12-19T00:00:00.000Z",
    "score": 63,
    "matched": [
-    "Hardware troubleshooting"
+    "ServiceNow"
    ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
+   "first_seen": "2026-12-21T07:36:25.294278Z",
+   "is_new": true
   },
   {
    "id": "bf1a93e9f66b",
@@ -914,6 +973,42 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-19T06:41:32.534751Z",
+   "is_new": false
+  },
+  {
+   "id": "0ab2ab999e22",
+   "title": "Desktop Support Specialist",
+   "company": "Nitya Software Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Sercanto",
+   "url": "https://www.sercanto.in/detail/a/desktop-support-specialist_hyderabad_255712184",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": false
+  },
+  {
+   "id": "33396ecdc2f8",
+   "title": "SPE-CX-Multi Channel Helpdesk",
+   "company": "Cognizant",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Cognizant Careers",
+   "url": "https://careers.cognizant.com/global-en/jobs/20000399781/spe-cx-multi-channel-helpdesk/",
+   "posted": "2026-12-16T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
    "is_new": false
   },
   {
@@ -1153,6 +1248,22 @@
    "is_new": false
   },
   {
+   "id": "3a0d3efc3fae",
+   "title": "Wealth Management-Hyderabad-Specialist-Deposit Fraud (Telangana)",
+   "company": "Goldman Sachs",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/wealth-management-hyderabad-specialist-deposit-fraud-telangana/goldman-sachs/20281896",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-19T06:41:32.534751Z",
+   "is_new": false
+  },
+  {
    "id": "ad0351dd74d7",
    "title": "Support Engineer  Legal Tech",
    "company": "LawVyn",
@@ -1166,7 +1277,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c4927e14beea",
@@ -1182,7 +1293,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "77112192b157",
@@ -1198,22 +1309,6 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": true
-  },
-  {
-   "id": "3a0d3efc3fae",
-   "title": "Wealth Management-Hyderabad-Specialist-Deposit Fraud (Telangana)",
-   "company": "Goldman Sachs",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/wealth-management-hyderabad-specialist-deposit-fraud-telangana/goldman-sachs/20281896",
-   "posted": "2026-12-17T00:00:00.000Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-12-19T06:41:32.534751Z",
    "is_new": false
   },
   {
@@ -1281,22 +1376,6 @@
    "is_new": false
   },
   {
-   "id": "796a4bf766f6",
-   "title": "Media & Telecom Customer Support",
-   "company": "Sutherland",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Talent.com",
-   "url": "https://in.talent.com/view?id=648560616038214529",
-   "posted": "2026-12-06T09:09:15.060776Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-12-06T09:09:15.060776Z",
-   "is_new": false
-  },
-  {
    "id": "716e29a9e2a0",
    "title": "Package Consultant-ServiceNow",
    "company": "IBM",
@@ -1350,6 +1429,24 @@
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
    "is_new": false
+  },
+  {
+   "id": "fab50fcbf0fd",
+   "title": "IND Servicenow ITOM Engineer, Infrastructure",
+   "company": "The Hartford",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/ind-servicenow-itom-engineer-infrastructure/the-hartford/20252536?jobtype=cr&position_in_results=2",
+   "posted": "2026-12-15T00:00:00.000Z",
+   "score": 57,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-21T07:36:25.294278Z",
+   "is_new": true
   },
   {
    "id": "259d4315f3be",
@@ -1850,7 +1947,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8fe2f81438a7",
@@ -1939,24 +2036,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
-   "is_new": false
-  },
-  {
-   "id": "8b9953a79ae0",
-   "title": "Hiring: HP Printer Engineer / Technician",
-   "company": "Tidecore AVIT Solutions Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/hiring-hp-printer-engineer-technician-at-tidecore-avit-solutions-pvt-ltd-4494524275",
-   "posted": "2026-12-06T09:09:15.060776Z",
-   "score": 33,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-06T09:09:15.060776Z",
    "is_new": false
   },
   {
