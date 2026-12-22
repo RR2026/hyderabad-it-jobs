@@ -1,28 +1,29 @@
 {
- "updated": "2026-12-21T07:36:25.294278Z",
+ "updated": "2026-12-22T07:44:40.914161Z",
  "sample": false,
  "jobs": [
   {
-   "id": "167b2a85e475",
-   "title": "Helpdesk Associate (IT Support)",
-   "company": "Answerthink India Ltd.",
+   "id": "c6483dcf5366",
+   "title": "Service Desk L1 Technician",
+   "company": "Milestone Technologies, Inc.",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "",
+   "voice": "nonvoice",
    "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/helpdesk-associate-it-support--hyderabad--e13d33fd2d617948463f466a424924841",
-   "posted": "2026-12-16T00:00:00.000Z",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/service-desk-l1-technician-at-milestone-technologies-inc-4500732805",
+   "posted": "2026-12-15T00:00:00.000Z",
    "score": 100,
    "matched": [
     "Active Directory",
-    "Azure",
     "Hardware troubleshooting",
-    "Microsoft 365",
+    "Intune",
+    "L1/L2 support",
+    "ServiceNow",
     "VPN"
    ],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
-   "is_new": false
+   "first_seen": "2026-12-22T07:44:40.914161Z",
+   "is_new": true
   },
   {
    "id": "d6db26e30f43",
@@ -69,6 +70,31 @@
    "is_new": false
   },
   {
+   "id": "14ddb91df3d3",
+   "title": "IT Support Specialist",
+   "company": "Minfy",
+   "location": "Peeramcheru",
+   "mode": "remote",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/it-support-specialist-at-minfy-4504806059",
+   "posted": "2026-12-21T12:00:00.000Z",
+   "score": 95,
+   "matched": [
+    "Active Directory",
+    "Azure",
+    "Hardware troubleshooting",
+    "Intune",
+    "L1/L2 support",
+    "Microsoft 365",
+    "ServiceNow",
+    "VPN"
+   ],
+   "first_seen": "2026-12-22T07:44:40.914161Z",
+   "is_new": true
+  },
+  {
    "id": "344d86aab811",
    "title": "Onsite IT Support Engineer",
    "company": "Endava",
@@ -88,28 +114,6 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-14T16:00:25.597567Z",
-   "is_new": false
-  },
-  {
-   "id": "2b1f01dfc16c",
-   "title": "Onsite Support Engineer",
-   "company": "Endava",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/onsite-support-engineer-at-endava-4497148028",
-   "posted": "2026-12-07T10:11:45.166295Z",
-   "score": 95,
-   "matched": [
-    "Active Directory",
-    "Azure",
-    "Hardware troubleshooting",
-    "Intune",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
    "is_new": false
   },
   {
@@ -238,23 +242,24 @@
    "is_new": false
   },
   {
-   "id": "ce6ed0bbdae6",
-   "title": "Customer Support Analyst - SaaS Product Support",
-   "company": "BrightEdge",
+   "id": "4cd14726e2a4",
+   "title": "Developer (Tools & Automation) - L2 Service Desk",
+   "company": "HCLTech",
    "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/customer-support-analyst-saas-product-support-at-brightedge-4502341482",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "engineering",
+   "source": "JobLagGayi",
+   "url": "https://www.joblaggayi.in/jobs/developer-tools-automation-l2-service-desk-2ba81d",
    "posted": "2026-12-17T00:00:00.000Z",
-   "score": 80,
+   "score": 82,
    "matched": [
+    "Active Directory",
     "L1/L2 support",
-    "Salesforce",
-    "ServiceNow"
+    "MFA",
+    "Microsoft 365"
    ],
-   "first_seen": "2026-12-21T07:36:25.294278Z",
+   "first_seen": "2026-12-22T07:44:40.914161Z",
    "is_new": true
   },
   {
@@ -278,6 +283,46 @@
    "is_new": false
   },
   {
+   "id": "88f5228ed154",
+   "title": "Technical Support Agent - L1- Hindi Speaking Must - Fresher",
+   "company": "Movate",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technical-support-agent-l1-hindi-speaking-must-fresher-at-movate-4503379015",
+   "posted": "2026-12-19T00:00:00.000Z",
+   "score": 80,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-20T06:49:43.870839Z",
+   "is_new": false
+  },
+  {
+   "id": "ce6ed0bbdae6",
+   "title": "Customer Support Analyst - SaaS Product Support",
+   "company": "BrightEdge",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/customer-support-analyst-saas-product-support-at-brightedge-4502341482",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 80,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-21T07:36:25.294278Z",
+   "is_new": false
+  },
+  {
    "id": "c08bf7daeb9f",
    "title": "Tech Support Engineer",
    "company": "AVEVA",
@@ -295,26 +340,6 @@
     "VPN"
    ],
    "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
-  },
-  {
-   "id": "88f5228ed154",
-   "title": "Technical Support Agent - L1- Hindi Speaking Must - Fresher",
-   "company": "Movate",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/technical-support-agent-l1-hindi-speaking-must-fresher-at-movate-4503379015",
-   "posted": "2026-12-19T12:00:00.000Z",
-   "score": 80,
-   "matched": [
-    "L1/L2 support",
-    "Salesforce",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-20T06:49:43.870839Z",
    "is_new": false
   },
   {
@@ -358,6 +383,25 @@
    "is_new": false
   },
   {
+   "id": "3a7fe70b5e0b",
+   "title": "Desktop Support Engineer 1+years Experience Hyderabad (India)",
+   "company": "Inspace Technologies",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/7739326988799705088",
+   "posted": "2026-12-20T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Hardware troubleshooting",
+    "VPN"
+   ],
+   "first_seen": "2026-12-22T07:44:40.914161Z",
+   "is_new": true
+  },
+  {
    "id": "539b0b4f21dd",
    "title": "Technical Support Engineer",
    "company": "ORBCOMM",
@@ -374,6 +418,25 @@
     "Salesforce"
    ],
    "first_seen": "2026-12-21T07:36:25.294278Z",
+   "is_new": false
+  },
+  {
+   "id": "a1e8539fd0e7",
+   "title": "IT Help Desk Resources",
+   "company": "FiniteHRConsulting",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/it-help-desk-resources/finitehrconsulting/20253253?jobtype=cr&position_in_results=56",
+   "posted": "2026-12-15T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-22T07:44:40.914161Z",
    "is_new": true
   },
   {
@@ -462,7 +525,7 @@
    "degree": "check",
    "source": "Shine",
    "url": "https://www.shine.com/jobs/clinical-epic-help-desk-l1-support-analyst/interscripts-inc/20344422",
-   "posted": "2026-12-19T16:00:00.000Z",
+   "posted": "2026-12-19T00:00:00.000Z",
    "score": 72,
    "matched": [
     "L1/L2 support",
@@ -495,25 +558,6 @@
    "is_new": false
   },
   {
-   "id": "2b0ca14eb9ec",
-   "title": "Desktop Support / Technical Support Engineer",
-   "company": "Prathipati",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/desktop-support-technical-support-engineer--hyderabad--eb269d27001709609fddb98e718b3efe4",
-   "posted": "2026-12-07T10:11:45.166295Z",
-   "score": 72,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
-   "is_new": false
-  },
-  {
    "id": "e4b297d62916",
    "title": "Help Desk Engineer",
    "company": "Movate Technologies",
@@ -530,7 +574,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-21T07:36:25.294278Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8ad5c3de89fc",
@@ -719,6 +763,25 @@
    "is_new": false
   },
   {
+   "id": "c4c023eee823",
+   "title": "Help Desk Analyst",
+   "company": "Verisk",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/help-desk-analyst/verisk/20253783?jobtype=cr&position_in_results=7",
+   "posted": "2026-12-15T00:00:00.000Z",
+   "score": 67,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-22T07:44:40.914161Z",
+   "is_new": true
+  },
+  {
    "id": "f3b53d14505a",
    "title": "Desktop Support",
    "company": "Team Computers",
@@ -738,26 +801,6 @@
    "is_new": false
   },
   {
-   "id": "aacad855392c",
-   "title": "Support Intermediate",
-   "company": "Nextpower",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/support-intermediate-at-nextpower-4464878522",
-   "posted": "2026-12-06T00:00:00.000Z",
-   "score": 66,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
-   "is_new": false
-  },
-  {
    "id": "281eca8de533",
    "title": "Specialist, Technical Support Analyst(engineering)",
    "company": "MSD",
@@ -774,7 +817,7 @@
     "MFA"
    ],
    "first_seen": "2026-12-21T07:36:25.294278Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a4c3d659c8dd",
@@ -904,24 +947,6 @@
    "is_new": false
   },
   {
-   "id": "e02b82f318bc",
-   "title": "Associate Specialist - ServiceNow HRSD Hyderabad (India) Electronic Arts Full-time employee Human Resources (HR) 2\u20135 years Information Technology (IT)",
-   "company": "Gameharbour",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/associate-specialist-servicenow-hrsd-hyderabad-india-electronic-arts-full-time-employee-human-resources-hr-2-5-years-information-technology-it--hyderabad--ed929a2e5a9f99bb3dcc51f9512b77d1e",
-   "posted": "2026-12-07T10:11:45.166295Z",
-   "score": 64,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
-   "is_new": false
-  },
-  {
    "id": "52bd2cae479f",
    "title": "Cloud Support Engineers",
    "company": "KS Hire Heaven Software India Pvt Ltd",
@@ -955,7 +980,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-21T07:36:25.294278Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bf1a93e9f66b",
@@ -1174,24 +1199,6 @@
    "is_new": false
   },
   {
-   "id": "8d22c8b7639f",
-   "title": "ServiceNow IRM Developer - Technical Consultant",
-   "company": "NTT DATA Global Delivery Services Ltd",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/tech-consultant-servicenow-irm-developer-1977878577",
-   "posted": "2026-12-07T10:11:45.166295Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
-   "is_new": false
-  },
-  {
    "id": "65d2706b3a57",
    "title": "ServiceNow Developer: HRSD (Hyderabad)",
    "company": "Infosys",
@@ -1227,24 +1234,6 @@
     "VPN"
    ],
    "first_seen": "2026-12-13T14:44:43.557899Z",
-   "is_new": false
-  },
-  {
-   "id": "c400036c8363",
-   "title": "Portal Developer & web component developer Servicenow -Remote",
-   "company": "Technogen, Inc.",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Olibr",
-   "url": "https://olibr.com/jobs/portal-developer-web-component-developer-servicenow-remote-technogen-inc-y83il",
-   "posted": "2026-12-03T00:00:00.000Z",
-   "score": 61,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
    "is_new": false
   },
   {
@@ -1360,22 +1349,6 @@
    "is_new": false
   },
   {
-   "id": "3dcd7e6ac5d3",
-   "title": "Analyst, Enforcement and Reporting (Fraud Reporting) 6 month contract",
-   "company": "Tide",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "voice",
-   "degree": "any",
-   "source": "Talent.com",
-   "url": "https://in.talent.com/view?id=641596998295290795",
-   "posted": "2026-12-07T10:11:45.166295Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
-   "is_new": false
-  },
-  {
    "id": "716e29a9e2a0",
    "title": "Package Consultant-ServiceNow",
    "company": "IBM",
@@ -1446,7 +1419,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-21T07:36:25.294278Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "259d4315f3be",
@@ -1779,22 +1752,6 @@
    "is_new": false
   },
   {
-   "id": "aa45d5ea11dc",
-   "title": "Fraud Investigator",
-   "company": "Hucon Solutions India Pvt.Ltd.",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-investigator/hucon-solutions-india-pvtltd/20176146",
-   "posted": "2026-12-07T10:11:45.166295Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-07T10:11:45.166295Z",
-   "is_new": false
-  },
-  {
    "id": "536dfa39197e",
    "title": "Escalation Specialist (SME) - Technical voice support",
    "company": "HTC Global Services",
@@ -1812,6 +1769,22 @@
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
    "is_new": false
+  },
+  {
+   "id": "6a41512f38d5",
+   "title": "Onsite Technical support",
+   "company": "WovV Technologies",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "SimplyHired",
+   "url": "https://www.simplyhired.co.in/job/z4uEamLNIArAMLKTWV9K9aA10PY6VcpwhTO4nu9NuMvVGgfKl81ReA",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 53,
+   "matched": [],
+   "first_seen": "2026-12-22T07:44:40.914161Z",
+   "is_new": true
   },
   {
    "id": "d9ffa48f84e2",
@@ -1932,6 +1905,22 @@
    "is_new": false
   },
   {
+   "id": "8732fda564a2",
+   "title": "App Dev & Support Engineer I",
+   "company": "Conduent Business Services India LLP",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Conduent",
+   "url": "https://careers.conduent.com/us/en/job/25264/App-Dev-Support-Engineer-I",
+   "posted": "2026-12-20T00:00:00.000Z",
+   "score": 49,
+   "matched": [],
+   "first_seen": "2026-12-22T07:44:40.914161Z",
+   "is_new": true
+  },
+  {
    "id": "201294fa12d4",
    "title": "EUC - DEX Analyst [T500-31131]",
    "company": "Talent500",
@@ -1985,6 +1974,24 @@
    ],
    "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
+  },
+  {
+   "id": "8fb2908b2320",
+   "title": "Associate(Salesforce Analyst), Client Experience Center-Hyderabad - Hyderabad",
+   "company": "Deloitte",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/associate-salesforce-analyst-client-experience-center-hyderabad-hyderabad-at-deloitte-4495080141",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 38,
+   "matched": [
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-22T07:44:40.914161Z",
+   "is_new": true
   },
   {
    "id": "e2c0c1bf8cef",
