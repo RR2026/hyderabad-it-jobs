@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:44:40.914161Z",
+ "updated": "2026-12-23T07:35:25.945544Z",
  "sample": false,
  "jobs": [
   {
@@ -24,50 +24,6 @@
    ],
    "first_seen": "2026-12-22T07:44:40.914161Z",
    "is_new": true
-  },
-  {
-   "id": "d6db26e30f43",
-   "title": "Global Service Desk, 1st Line Service Analyst",
-   "company": "Keyloop",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/global-service-desk-1st-line-service-analyst-at-keyloop-4499290294",
-   "posted": "2026-12-07T18:00:00.000Z",
-   "score": 100,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "Microsoft 365",
-    "Salesforce",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": false
-  },
-  {
-   "id": "35719cf1cc4b",
-   "title": "Remote Desktop Support Engineer",
-   "company": "UWorld",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/remote-desktop-support-engineer/uworld/20180893",
-   "posted": "2026-12-02T00:00:00.000Z",
-   "score": 96,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "MFA",
-    "ServiceNow",
-    "VPN"
-   ],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": false
   },
   {
    "id": "14ddb91df3d3",
@@ -140,27 +96,6 @@
    "is_new": false
   },
   {
-   "id": "f78cb0295b08",
-   "title": "Information Technology Support Engineer",
-   "company": "Imaging Endpoints",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/information-technology-support-engineer--hyderabad--e807727c9eb689b1b7545140b877eb9ae",
-   "posted": "2026-12-07T00:00:00.000Z",
-   "score": 87,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "L1/L2 support",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": false
-  },
-  {
    "id": "7bf5bcd2c5c9",
    "title": "Desktop Support Engineer \u2013 Hyderabad, Telangana, India",
    "company": "Axiom Technologies",
@@ -218,27 +153,6 @@
     "VPN"
    ],
    "first_seen": "2026-12-12T15:50:18.850078Z",
-   "is_new": false
-  },
-  {
-   "id": "45442e7cd747",
-   "title": "ICT Junior Service Desk Analyst",
-   "company": "Endava",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "check",
-   "source": "Jooble",
-   "url": "https://in.jooble.org/rjdp/-7371643226494047901",
-   "posted": "2026-12-02T00:00:00.000Z",
-   "score": 83,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "Microsoft 365",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
   },
   {
@@ -383,25 +297,6 @@
    "is_new": false
   },
   {
-   "id": "3a7fe70b5e0b",
-   "title": "Desktop Support Engineer 1+years Experience Hyderabad (India)",
-   "company": "Inspace Technologies",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/7739326988799705088",
-   "posted": "2026-12-20T00:00:00.000Z",
-   "score": 76,
-   "matched": [
-    "Hardware troubleshooting",
-    "VPN"
-   ],
-   "first_seen": "2026-12-22T07:44:40.914161Z",
-   "is_new": true
-  },
-  {
    "id": "539b0b4f21dd",
    "title": "Technical Support Engineer",
    "company": "ORBCOMM",
@@ -419,6 +314,44 @@
    ],
    "first_seen": "2026-12-21T07:36:25.294278Z",
    "is_new": false
+  },
+  {
+   "id": "1df7764efbc2",
+   "title": "Hiring For Servicenow Business Analyst_CSA Certification Mandate",
+   "company": "Varite",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/hiring-for-servicenow-business-analyst-csa-certification-mandate-varite-hyderabad--techmap_in_211226007706",
+   "posted": "2026-12-21T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Hardware troubleshooting",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
+  },
+  {
+   "id": "3a7fe70b5e0b",
+   "title": "Desktop Support Engineer 1+years Experience Hyderabad (India)",
+   "company": "Inspace Technologies",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/7739326988799705088",
+   "posted": "2026-12-20T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Hardware troubleshooting",
+    "VPN"
+   ],
+   "first_seen": "2026-12-22T07:44:40.914161Z",
+   "is_new": true
   },
   {
    "id": "a1e8539fd0e7",
@@ -497,25 +430,6 @@
    "is_new": false
   },
   {
-   "id": "7c603aa6ff9d",
-   "title": "Desktop Support Engineer - L1",
-   "company": "Sysnet Global Technologies Pvt.Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Glassdoor",
-   "url": "https://www.glassdoor.co.in/job-listing/desktop-support-engineer-l1-sysnet-global-technologies-JV_IC2865319_KO0,27_KE28,54.htm?jl=1009956172750",
-   "posted": "2026-12-01T00:00:00.000Z",
-   "score": 76,
-   "matched": [
-    "Hardware troubleshooting",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": false
-  },
-  {
    "id": "331d936a5ba5",
    "title": "Clinical EPIC Help Desk / L1 Support Analyst",
    "company": "InterScripts, Inc.",
@@ -556,6 +470,25 @@
    ],
    "first_seen": "2026-12-17T07:32:30.500510Z",
    "is_new": false
+  },
+  {
+   "id": "b63bddffab7a",
+   "title": "Full Stack Engineer/ServiceNow HRSD",
+   "company": "Infosys",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-servicenow-hrsd-at-infosys-4486921083",
+   "posted": "2026-12-19T00:00:00.000Z",
+   "score": 71,
+   "matched": [
+    "Active Directory",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
   },
   {
    "id": "e4b297d62916",
@@ -691,6 +624,24 @@
    "is_new": false
   },
   {
+   "id": "faad1a9e8faf",
+   "title": "AI INTEGRATION ENGINEER L2",
+   "company": "Wipro",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/ai-integration-engineer-l2-at-wipro-4505609141",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
+  },
+  {
    "id": "13216efab040",
    "title": "L2 System Support Engineer",
    "company": "Altraize",
@@ -742,24 +693,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-11T16:50:13.819866Z",
-   "is_new": false
-  },
-  {
-   "id": "c995118de359",
-   "title": "IT Support Associate",
-   "company": "Amazon",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/it-support-associate-at-amazon-4455903989",
-   "posted": "2026-12-09T16:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
   },
   {
@@ -820,6 +753,42 @@
    "is_new": false
   },
   {
+   "id": "db89ef6b7c70",
+   "title": "Customer Support Engineer (Technical Support- SQL, Java) (Telangana)",
+   "company": "Model N",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/customer-support-engineer-technical-support-sql-java-telangana/model-n/20283086",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-18T06:56:04.947788Z",
+   "is_new": false
+  },
+  {
+   "id": "5ffdda6a5724",
+   "title": "Associate Specialist - ServiceNow HRSD",
+   "company": "Electronic Arts (EA)",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/associate-specialist-servicenow-hrsd-at-electronic-arts-ea-4494559301",
+   "posted": "2026-12-22T16:00:00.000Z",
+   "score": 64,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
+  },
+  {
    "id": "a4c3d659c8dd",
    "title": "Technical Support Engineer Secunderabad (India)",
    "company": "CitiusTech",
@@ -836,24 +805,6 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": false
-  },
-  {
-   "id": "db89ef6b7c70",
-   "title": "Customer Support Engineer (Technical Support- SQL, Java) (Telangana)",
-   "company": "Model N",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/customer-support-engineer-technical-support-sql-java-telangana/model-n/20283086?jobtype=cr&position_in_results=4",
-   "posted": "2026-12-17T00:00:00.000Z",
-   "score": 64,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
    "is_new": false
   },
   {
@@ -945,6 +896,42 @@
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
    "is_new": false
+  },
+  {
+   "id": "2069196c1d8f",
+   "title": "IT Support Engineer",
+   "company": "R J Enterprises",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad-region/it-support-engineer-806767188",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
+  },
+  {
+   "id": "d9ccd0adb128",
+   "title": "Servicenow  Platform Engineering and Support 170155",
+   "company": "Earnmodes",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-platform-engineering-and-support/earnmodes/20278965",
+   "posted": "2026-12-17T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
   },
   {
    "id": "52bd2cae479f",
@@ -1333,22 +1320,6 @@
    "is_new": false
   },
   {
-   "id": "9b308eba2374",
-   "title": "Customer Support",
-   "company": "Tricolour Manpower Solutions LLP",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/customer-support/tricolour-manpower-solutions-llp/19523904",
-   "posted": "2026-12-02T00:00:00.000Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
-   "is_new": false
-  },
-  {
    "id": "716e29a9e2a0",
    "title": "Package Consultant-ServiceNow",
    "company": "IBM",
@@ -1402,6 +1373,24 @@
    ],
    "first_seen": "2026-12-09T13:11:36.738780Z",
    "is_new": false
+  },
+  {
+   "id": "05a81ee576bd",
+   "title": "Specialist, ServiceNow Support Engineer - Security",
+   "company": "MSD",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "check",
+   "source": "Instahyre",
+   "url": "https://www.instahyre.com/job-639592-specialist-servicenow-support-engineer-security-at-msd-hyderabad/",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "score": 57,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
   },
   {
    "id": "fab50fcbf0fd",
@@ -1476,6 +1465,38 @@
    "is_new": false
   },
   {
+   "id": "055ebfbcc043",
+   "title": "Technical Support Engineer - SQL",
+   "company": "IND002 Thomson Reuters International Services Private Limited",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "check",
+   "source": "Workday",
+   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/India-Hyderabad-Telangana/Technical-Support-Engineer---SQL_JREQ206615",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
+  },
+  {
+   "id": "ef3002f3589f",
+   "title": "industrial support engineer",
+   "company": "Primum Talent",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/industrial-support-engineer/primum-talent/20379431",
+   "posted": "2026-12-21T00:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
+  },
+  {
    "id": "2a471442b9f5",
    "title": "Fraud Analyst / Dispute Analyst - US Voice Process 6.5 LPA",
    "company": "Demographic Hr Services",
@@ -1537,22 +1558,6 @@
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-11T16:50:13.819866Z",
-   "is_new": false
-  },
-  {
-   "id": "f1471240c063",
-   "title": "Support Engineer II, Selling Partner Experience, Selling Partner Experience - SPECS Invictus",
-   "company": "Amazon",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/support-engineer-ii-selling-partner-experience-selling-partner-experience-specs-invictus-at-amazon-4482728882?refId=iUSifQebEj06Oiuvs3%2B7SQ%3D%3D&trackingId=oIzsQuLM46xzo6Rlp1MfkA%3D%3D",
-   "posted": "2026-12-04T00:00:00.000Z",
-   "score": 56,
-   "matched": [],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
   },
   {
@@ -1921,6 +1926,24 @@
    "is_new": true
   },
   {
+   "id": "197bd5beebf6",
+   "title": "Early in Career Recruiter | APAC & EMEA",
+   "company": "ServiceNow",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "check",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/early-in-career-recruiter-apac-emea-at-servicenow-4498161891",
+   "posted": "2026-12-18T00:00:00.000Z",
+   "score": 46,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": true
+  },
+  {
    "id": "201294fa12d4",
    "title": "EUC - DEX Analyst [T500-31131]",
    "company": "Talent500",
@@ -1955,24 +1978,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
-  },
-  {
-   "id": "ae515d7b76d6",
-   "title": "Network Operations Center - Analyst",
-   "company": "Zelis Healthcare",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/network-operations-center-analyst--hyderabad--e4ec529cd3517b7dfe6068710881837cb",
-   "posted": "2026-12-01T00:00:00.000Z",
-   "score": 39,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-08T12:03:53.802125Z",
    "is_new": false
   },
   {
