@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:39:57.000476Z",
+ "updated": "2026-12-25T07:52:57.843376Z",
  "sample": false,
  "jobs": [
   {
@@ -71,6 +71,32 @@
    ],
    "first_seen": "2026-12-14T16:00:25.597567Z",
    "is_new": false
+  },
+  {
+   "id": "f840358e8ead",
+   "title": "Technical Support Specialist (INFRA) - L2",
+   "company": "Hi-Tech City",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "SimplyHired",
+   "url": "https://www.simplyhired.co.in/job/kc-YD9YEh5UQVmHv3wPtiEnfr137jCKwHzGCJ5WAA7op9SBwL-KYXg",
+   "posted": "2026-12-24T15:00:00.000Z",
+   "score": 93,
+   "matched": [
+    "Active Directory",
+    "Azure",
+    "Hardware troubleshooting",
+    "Intune",
+    "L1/L2 support",
+    "MFA",
+    "Microsoft 365",
+    "ServiceNow",
+    "VPN"
+   ],
+   "first_seen": "2026-12-25T07:52:57.843376Z",
+   "is_new": true
   },
   {
    "id": "7f990e99a87d",
@@ -446,7 +472,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-12-24T07:39:57.000476Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "28b6188bdbf3",
@@ -507,7 +533,7 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-24T07:39:57.000476Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b63bddffab7a",
@@ -643,24 +669,6 @@
    "is_new": false
   },
   {
-   "id": "b8cd815991bb",
-   "title": "Technical Support Engineer Hybrid working",
-   "company": "Matillion",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/technical-support-engineer-hybrid-working/matillion/20399526",
-   "posted": "2026-12-22T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "Azure"
-   ],
-   "first_seen": "2026-12-24T07:39:57.000476Z",
-   "is_new": true
-  },
-  {
    "id": "faad1a9e8faf",
    "title": "AI INTEGRATION ENGINEER L2",
    "company": "Wipro",
@@ -676,6 +684,24 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-23T07:35:25.945544Z",
+   "is_new": false
+  },
+  {
+   "id": "b8cd815991bb",
+   "title": "Technical Support Engineer Hybrid working",
+   "company": "Matillion",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/technical-support-engineer-hybrid-working/matillion/20399526",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "Azure"
+   ],
+   "first_seen": "2026-12-24T07:39:57.000476Z",
    "is_new": false
   },
   {
@@ -768,25 +794,6 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": false
-  },
-  {
-   "id": "281eca8de533",
-   "title": "Specialist, Technical Support Analyst(engineering)",
-   "company": "MSD",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/specialist-technical-support-analyst-engineering-at-msd-4504523504",
-   "posted": "2026-12-20T23:00:00.000Z",
-   "score": 65,
-   "matched": [
-    "Azure",
-    "MFA"
-   ],
-   "first_seen": "2026-12-21T07:36:25.294278Z",
    "is_new": false
   },
   {
@@ -899,6 +906,24 @@
    "is_new": false
   },
   {
+   "id": "cc5aa8c58966",
+   "title": "AI Agent Support Engineer L1 Team Leadership L2 Support",
+   "company": "ZettaMine Labs",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Instahyre",
+   "url": "https://www.instahyre.com/job-645738-ai-agent-support-engineer-l1-team-leadership-l2-support-at-zettamine-labs-hyderabad/",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-25T07:52:57.843376Z",
+   "is_new": true
+  },
+  {
    "id": "3c6774f112ef",
    "title": "Service Desk Engineer - Command Center",
    "company": "Alphacom Systems and Solutions Pvt Ltd",
@@ -914,7 +939,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-24T07:39:57.000476Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2069196c1d8f",
@@ -1097,24 +1122,6 @@
    "is_new": false
   },
   {
-   "id": "ba6815c0c2da",
-   "title": "Desktop Support Engineer - Technical Support, Itsupport, Troubleshooting",
-   "company": "SVN SYSTECH INDIA PRIVATE LIMITED",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/desktop-support-engineer-technical-support-itsupport-troubleshooting/svn-systech-india-private-limited/20211978",
-   "posted": "2026-12-08T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
-  },
-  {
    "id": "1408336020eb",
    "title": "ServiceNow Developer - Core Platform, Glide, Javascript",
    "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",
@@ -1187,6 +1194,24 @@
    "is_new": false
   },
   {
+   "id": "b1a6d11a219a",
+   "title": "Satellite Communication Support Engineer",
+   "company": "Amazon India Limited",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/support-engineer-amazon-leo-enterprise-customer-su-1059765296",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 61,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-25T07:52:57.843376Z",
+   "is_new": true
+  },
+  {
    "id": "65d2706b3a57",
    "title": "ServiceNow Developer: HRSD (Hyderabad)",
    "company": "Infosys",
@@ -1223,6 +1248,38 @@
    ],
    "first_seen": "2026-12-13T14:44:43.557899Z",
    "is_new": false
+  },
+  {
+   "id": "cd00d654b9ab",
+   "title": "High End Voice English & Hindi Customer Support",
+   "company": "Orcapod Consulting Services",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Jobaaj",
+   "url": "https://www.jobaaj.com/job/orcapod-consulting-services-high-end-voice-english-hindi-customer-support-hyderabad-2-to-4-years-2396243",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-25T07:52:57.843376Z",
+   "is_new": true
+  },
+  {
+   "id": "4721eee29353",
+   "title": "Risk & Fraud analyst",
+   "company": "Wipro",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Jobaaj",
+   "url": "https://www.jobaaj.com/job/wipro-risk-fraud-analyst-hyderabad-telangana-india-2-to-5-years-2378966",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-25T07:52:57.843376Z",
+   "is_new": true
   },
   {
    "id": "3a0d3efc3fae",
@@ -1286,38 +1343,6 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": false
-  },
-  {
-   "id": "5064ca16e431",
-   "title": "Technical Support Executive and Project Operations",
-   "company": "Best Infra Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "SimplyHired",
-   "url": "https://www.simplyhired.co.in/job/_jmsIXkY31V3i8YGh5PSHFsD0rQm_5jWF8u0Lg6kXOLFo-V8oc9YTQ",
-   "posted": "2026-12-04T00:00:00.000Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
-  },
-  {
-   "id": "26f987735bd8",
-   "title": "Technical Support \u2013 SPE (1 to 4 Years)",
-   "company": "Cognizant",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "Frontrunner Jobs",
-   "url": "https://jobsfrontrunner.com/jobs/cognizant-walk-in-technical-support-spe-1-to-4-years-1kk90",
-   "posted": "2026-12-07T00:00:00.000Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-12-10T15:40:39.637906Z",
    "is_new": false
   },
   {
@@ -1430,6 +1455,22 @@
    "is_new": false
   },
   {
+   "id": "923ced24fcaa",
+   "title": "Fraud Investigation Analyst",
+   "company": "Teamware Solutions",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/fraud-investigation-analyst-teamware-solutions-hyderabad-secunderabad-telangana-70442243",
+   "posted": "2026-12-24T17:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "is_new": false
+  },
+  {
    "id": "ef3002f3589f",
    "title": "industrial support engineer",
    "company": "Primum Talent",
@@ -1478,22 +1519,6 @@
    "is_new": false
   },
   {
-   "id": "677bf1759491",
-   "title": "Technical Support Engineer - Banking Technology",
-   "company": "Better World Technology",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/technical-support-engineer-i-1554679806",
-   "posted": "2026-12-13T00:00:00.000Z",
-   "score": 56,
-   "matched": [],
-   "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
-  },
-  {
    "id": "8599a9be4559",
    "title": "Helpdesk Executive",
    "company": "ESB-Jones Lang LaSalle Property Consultants (India) Pvt Ltd)",
@@ -1510,19 +1535,35 @@
    "is_new": false
   },
   {
-   "id": "923ced24fcaa",
-   "title": "Fraud Investigation Analyst",
-   "company": "Teamware Solutions",
+   "id": "bdbc5302e4aa",
+   "title": "Customer Service & Technical Support Executive - | Hyderabad",
+   "company": "Gratitude",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/customer-service-technical-support-executive-hyderabad/gratitude/20403315?jobtype=cr&position_in_results=3",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-25T07:52:57.843376Z",
+   "is_new": true
+  },
+  {
+   "id": "281eca8de533",
+   "title": "Specialist, Technical Support Analyst(engineering)",
+   "company": "MSD",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/fraud-investigation-analyst-at-teamware-solutions-4499494704?refId=KZUWPnoYetJbMqybSV3niQ%3D%3D&trackingId=rGWrEkoN%2Bq5%2B%2Blyzxei9zA%3D%3D",
-   "posted": "2026-12-07T00:00:00.000Z",
-   "score": 56,
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/specialist-technical-support-analystengineering/msd/20369602?jobtype=cr&position_in_results=60",
+   "posted": "2026-12-21T00:00:00.000Z",
+   "score": 55,
    "matched": [],
-   "first_seen": "2026-12-11T16:50:13.819866Z",
+   "first_seen": "2026-12-21T07:36:25.294278Z",
    "is_new": false
   },
   {
@@ -1808,38 +1849,6 @@
    "is_new": false
   },
   {
-   "id": "36a4a2453657",
-   "title": "Service Desk Trainer \u2013 US Process",
-   "company": "HTC Global Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/service-desk-trainer-%E2%80%93-us-process-at-htc-global-services-4490960374",
-   "posted": "2026-12-08T00:00:00.000Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
-  },
-  {
-   "id": "c60bcb0ca3c6",
-   "title": "Customer Helpdesk Executive",
-   "company": "Gratitude Inc",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/customer-helpdesk-executive/gratitude-inc/20203220",
-   "posted": "2026-12-07T00:00:00.000Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-12-10T15:40:39.637906Z",
-   "is_new": false
-  },
-  {
    "id": "8732fda564a2",
    "title": "App Dev & Support Engineer I",
    "company": "Conduent Business Services India LLP",
@@ -1889,25 +1898,6 @@
     "Microsoft 365"
    ],
    "first_seen": "2026-12-20T06:49:43.870839Z",
-   "is_new": false
-  },
-  {
-   "id": "8fe2f81438a7",
-   "title": "Virtual Desktop Engineer",
-   "company": "Macquarie Group",
-   "location": "Hyderabad",
-   "mode": "remote",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/virtual-desktop-engineer-at-macquarie-group-4490298822",
-   "posted": "2026-12-06T00:00:00.000Z",
-   "score": 41,
-   "matched": [
-    "Azure",
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-10T15:40:39.637906Z",
    "is_new": false
   },
   {
