@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:33:04.839145Z",
+ "updated": "2026-12-28T08:32:39.341781Z",
  "sample": false,
  "jobs": [
   {
@@ -48,7 +48,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "14ddb91df3d3",
@@ -124,29 +124,6 @@
    "is_new": false
   },
   {
-   "id": "7f990e99a87d",
-   "title": "End User Support Specialist",
-   "company": "Navsan",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/end-user-support-specialist--hyderabad--e55d4dbc656c77c412c8bea49fc71a321",
-   "posted": "2026-12-08T00:00:00.000Z",
-   "score": 93,
-   "matched": [
-    "Azure",
-    "Hardware troubleshooting",
-    "Intune",
-    "MFA",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-12-13T14:44:43.557899Z",
-   "is_new": false
-  },
-  {
    "id": "4fb5984892e4",
    "title": "Windows 11 Desktop Support (Hyderabad)",
    "company": "Wipro",
@@ -164,7 +141,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7bf5bcd2c5c9",
@@ -345,6 +322,44 @@
     "VPN"
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
+   "is_new": false
+  },
+  {
+   "id": "eca4e2e344e1",
+   "title": "Software Support Engineer II",
+   "company": "Vertex",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Instahyre",
+   "url": "https://www.instahyre.com/job-651747-software-support-engineer-ii-at-vertex-hyderabad/",
+   "posted": "2026-12-24T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "L1/L2 support",
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-28T08:32:39.341781Z",
+   "is_new": true
+  },
+  {
+   "id": "b5e0e452f341",
+   "title": "SAP Infrastructure Support Engineer",
+   "company": "VISEO",
+   "location": "Hyderabad",
+   "mode": "hybrid",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/sap-infrastructure-support-engineer-at-viseo-4503661692",
+   "posted": "2026-12-21T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Azure",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-28T08:32:39.341781Z",
    "is_new": true
   },
   {
@@ -460,7 +475,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a723fcbe219e",
@@ -479,7 +494,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "331d936a5ba5",
@@ -695,21 +710,57 @@
    "is_new": false
   },
   {
-   "id": "019a401d9721",
-   "title": "Full-time Software support engineer",
-   "company": "Vertex Tax Solutions India Pvt Ltd",
+   "id": "537f1e368af9",
+   "title": "TechnologyTechnical Support - Systems Support Analyst 2 Systems Support",
+   "company": "Artech Information Systems",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "any",
-   "source": "Jooble",
-   "url": "https://in.jooble.org/rjdp/-5957772601250394025",
-   "posted": "2026-12-23T00:00:00.000Z",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/technologytechnical-support-systems-support-analyst-2-systems-support/artech-information-systems/20406859",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-28T08:32:39.341781Z",
+   "is_new": true
+  },
+  {
+   "id": "d5ab2fdb9f2a",
+   "title": "Full-time Software support engineer (Hyderabad)",
+   "company": "Vertex Tax Solutions India",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/2082742291306381312",
+   "posted": "2026-12-26T00:00:00.000Z",
    "score": 68,
    "matched": [
     "Salesforce"
    ],
-   "first_seen": "2026-12-26T07:34:39.088539Z",
+   "first_seen": "2026-12-28T08:32:39.341781Z",
+   "is_new": true
+  },
+  {
+   "id": "5172e94d345e",
+   "title": "Tech Support Engineer",
+   "company": "Ozonetel communications",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/tech-support-engineer/ozonetel-communications/20414383",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-28T08:32:39.341781Z",
    "is_new": true
   },
   {
@@ -728,7 +779,43 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
+   "is_new": false
+  },
+  {
+   "id": "215c9e515fe6",
+   "title": "Help Desk Support Trainee (Hyderabad)",
+   "company": "Movate Technologies",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/help-desk-support-trainee-hyderabad/movate-technologies/20459421",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-28T08:32:39.341781Z",
    "is_new": true
+  },
+  {
+   "id": "019a401d9721",
+   "title": "Full-time Software support engineer",
+   "company": "Vertex Tax Solutions India Pvt Ltd",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Jooble",
+   "url": "https://in.jooble.org/rjdp/-5957772601250394025",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-26T07:34:39.088539Z",
+   "is_new": false
   },
   {
    "id": "2ef602f5b9e8",
@@ -746,7 +833,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "faad1a9e8faf",
@@ -821,6 +908,44 @@
    "is_new": false
   },
   {
+   "id": "621ee974edfe",
+   "title": "Helpdesk - Service Desk Associate Technician-ASD",
+   "company": "TTEC",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/helpdesk-service-desk-associate-technician-asd/ttec/20420654",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 67,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-28T08:32:39.341781Z",
+   "is_new": true
+  },
+  {
+   "id": "98e383b05960",
+   "title": "Service Desk - Associate Consultant - L1",
+   "company": "NTT DATA Business Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Instahyre",
+   "url": "https://www.instahyre.com/job-654788-service-desk-associate-consultant-l1-at-ntt-data-business-solutions-hyderabad/",
+   "posted": "2026-12-24T00:00:00.000Z",
+   "score": 67,
+   "matched": [
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-28T08:32:39.341781Z",
+   "is_new": true
+  },
+  {
    "id": "c4c023eee823",
    "title": "Help Desk Analyst",
    "company": "Verisk",
@@ -857,7 +982,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "f3b53d14505a",
@@ -877,6 +1002,25 @@
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
    "is_new": false
+  },
+  {
+   "id": "9f2bd8bb8a1a",
+   "title": "Walk-in | Level1 Technical Support/Service Desk Specialist (Voice)",
+   "company": "Diebold",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "check",
+   "source": "JobLeads",
+   "url": "https://www.jobleads.com/in/job/walk-in-level1-technical-support-service-desk-specialist-voice--hyderabad--eca4fa989280c526140aabed0aebfbacf",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "score": 65,
+   "matched": [
+    "Hardware troubleshooting",
+    "VPN"
+   ],
+   "first_seen": "2026-12-28T08:32:39.341781Z",
+   "is_new": true
   },
   {
    "id": "db89ef6b7c70",
@@ -1003,7 +1147,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3c6774f112ef",
@@ -1222,24 +1366,6 @@
    "is_new": false
   },
   {
-   "id": "175fb4ba4d7e",
-   "title": "ServiceNow Developer: HRSD",
-   "company": "Infosys",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/servicenow-developer-hrsd--hyderabad--e034409396589261f9b182677780a0884",
-   "posted": "2026-12-07T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-13T14:44:43.557899Z",
-   "is_new": false
-  },
-  {
    "id": "958c06d9b1ca",
    "title": "ServiceNow Developer (ITSM / SPM / SPO) (Secunderabad)",
    "company": "Willware Technologies",
@@ -1255,7 +1381,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7bc59f46d775",
@@ -1273,7 +1399,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b1a6d11a219a",
@@ -1294,26 +1420,6 @@
    "is_new": false
   },
   {
-   "id": "91849695c060",
-   "title": "Network Administrator (Nigh Shift Only)",
-   "company": "COA Network",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/network-administrator-nigh-shift-only--hyderabad--ea1a87b8fb7cfacadf97c76c095dd7d7d",
-   "posted": "2026-12-08T00:00:00.000Z",
-   "score": 61,
-   "matched": [
-    "Active Directory",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-12-13T14:44:43.557899Z",
-   "is_new": false
-  },
-  {
    "id": "550f88a03b53",
    "title": "Analyst, Bank Payments AR&I, Preventive Fraud (6 months contract) (Hyderabad)",
    "company": "Recognized",
@@ -1327,7 +1433,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6c2ac2f1c635",
@@ -1343,7 +1449,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4721eee29353",
@@ -1375,7 +1481,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-26T07:34:39.088539Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cd00d654b9ab",
@@ -1578,7 +1684,7 @@
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "923ced24fcaa",
@@ -1594,7 +1700,7 @@
    "score": 56,
    "matched": [],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "055ebfbcc043",
@@ -1658,7 +1764,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "281eca8de533",
@@ -1690,7 +1796,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-26T07:34:39.088539Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "bdbc5302e4aa",
@@ -1821,7 +1927,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6a41512f38d5",
@@ -1937,7 +2043,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "201294fa12d4",
