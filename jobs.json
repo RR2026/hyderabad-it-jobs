@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:32:39.341781Z",
+ "updated": "2026-12-29T08:38:40.227214Z",
  "sample": false,
  "jobs": [
   {
@@ -76,28 +76,6 @@
    "is_new": false
   },
   {
-   "id": "344d86aab811",
-   "title": "Onsite IT Support Engineer",
-   "company": "Endava",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "BeBee",
-   "url": "https://bebee.com/in/jobs/onsite-it-support-engineer-endava-hyderabad--techmap_in_1772306658",
-   "posted": "2026-12-14T00:00:00.000Z",
-   "score": 95,
-   "matched": [
-    "Active Directory",
-    "Azure",
-    "Hardware troubleshooting",
-    "Intune",
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-12-14T16:00:25.597567Z",
-   "is_new": false
-  },
-  {
    "id": "f840358e8ead",
    "title": "Technical Support Specialist (INFRA) - L2",
    "company": "Hi-Tech City",
@@ -161,26 +139,6 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": false
-  },
-  {
-   "id": "879e9911adcf",
-   "title": "Desktop Support Engineer \u2013 Hyderabad, Telangana, India",
-   "company": "Axiom Technologies Pty Ltd.",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/desktop-support-engineer-hyderabad-telangana-india--hyderabad--e6f15aef1cf73fc46f284a4dfe61e1d65",
-   "posted": "2026-12-10T00:00:00.000Z",
-   "score": 84,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-14T16:00:25.597567Z",
    "is_new": false
   },
   {
@@ -341,7 +299,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b5e0e452f341",
@@ -360,7 +318,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "3a7fe70b5e0b",
@@ -436,25 +394,6 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-22T07:44:40.914161Z",
-   "is_new": false
-  },
-  {
-   "id": "bd49369163a8",
-   "title": "Qlik L1 & L2 Support Engineer (Ticketing Support)",
-   "company": "TalAstra HR Consultants Private Limited",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/qlik-l1-l2-support-engineer-ticketing-support-at-talastra-hr-consultants-private-limited-4501378038",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "score": 76,
-   "matched": [
-    "L1/L2 support",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-14T16:00:25.597567Z",
    "is_new": false
   },
   {
@@ -691,22 +630,21 @@
    "is_new": false
   },
   {
-   "id": "f9aebf135860",
-   "title": "L3 Support Engineer",
-   "company": "algoleap",
+   "id": "5172e94d345e",
+   "title": "Tech Support Engineer",
+   "company": "Ozonetel communications",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "",
+   "voice": "voice",
    "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/l3-support-engineer-at-algoleap-4455863945",
-   "posted": "2026-12-10T00:00:00.000Z",
-   "score": 69,
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/tech-support-engineer/ozonetel-communications/20414383",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 68,
    "matched": [
-    "L1/L2 support",
-    "Salesforce"
+    "Hardware troubleshooting"
    ],
-   "first_seen": "2026-12-14T16:00:25.597567Z",
+   "first_seen": "2026-12-28T08:32:39.341781Z",
    "is_new": false
   },
   {
@@ -725,7 +663,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d5ab2fdb9f2a",
@@ -743,25 +681,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
-  },
-  {
-   "id": "5172e94d345e",
-   "title": "Tech Support Engineer",
-   "company": "Ozonetel communications",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/tech-support-engineer/ozonetel-communications/20414383",
-   "posted": "2026-12-23T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "a5a9e40af847",
@@ -797,7 +717,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "019a401d9721",
@@ -924,7 +844,7 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "98e383b05960",
@@ -943,7 +863,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "c4c023eee823",
@@ -1004,6 +924,27 @@
    "is_new": false
   },
   {
+   "id": "1b066e2b5e8a",
+   "title": "Administrator - Miscrosoft Windows,Microsoft Servers RDS,Touch Services (Secunderabad)",
+   "company": "HCL Technologies",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "check",
+   "source": "Jobrapido.com",
+   "url": "https://in.jobrapido.com/jobpreview/2297250412815712256",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "score": 65,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "L1/L2 support",
+    "VPN"
+   ],
+   "first_seen": "2026-12-29T08:38:40.227214Z",
+   "is_new": true
+  },
+  {
    "id": "9f2bd8bb8a1a",
    "title": "Walk-in | Level1 Technical Support/Service Desk Specialist (Voice)",
    "company": "Diebold",
@@ -1020,7 +961,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "db89ef6b7c70",
@@ -1096,22 +1037,22 @@
    "is_new": false
   },
   {
-   "id": "5ec131a3d045",
-   "title": "L1 Support Representative",
-   "company": "Redwood Software",
+   "id": "96fa17131b7e",
+   "title": "Technical Support Engineer - Desktop Support, Desktop Engineer, IT Support",
+   "company": "IZEE MANPOWER CONSULTANCY PVT LTD",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/l1-support-representative-at-redwood-software-4499021394",
-   "posted": "2026-12-08T00:00:00.000Z",
-   "score": 64,
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/technical-support-engineer-desktop-support-desktop-engineer-it-support/izee-manpower-consultancy-pvt-ltd/20415297",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 63,
    "matched": [
-    "L1/L2 support"
+    "Hardware troubleshooting"
    ],
-   "first_seen": "2026-12-14T16:00:25.597567Z",
-   "is_new": false
+   "first_seen": "2026-12-29T08:38:40.227214Z",
+   "is_new": true
   },
   {
    "id": "cc5aa8c58966",
@@ -1348,24 +1289,6 @@
    "is_new": false
   },
   {
-   "id": "0517976e191c",
-   "title": "Technical Support Executive Job in Secunderabad, Hyderabad at SHAIK NOUJIYA",
-   "company": "CollegeSearch",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/technical-support-executive-job-in-secunderabad-hyderabad-at-shaik-noujiya--hyderabad--ed82cd09f07a541d837304db33396a6d8",
-   "posted": "2026-12-10T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-14T16:00:25.597567Z",
-   "is_new": false
-  },
-  {
    "id": "958c06d9b1ca",
    "title": "ServiceNow Developer (ITSM / SPM / SPO) (Secunderabad)",
    "company": "Willware Technologies",
@@ -1427,9 +1350,9 @@
    "mode": "remote",
    "voice": "",
    "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/analyst-bank-payments-ari-preventive-fraud-6-months-contract-hyderabad/recognized/20449395",
-   "posted": "2026-12-25T00:00:00.000Z",
+   "source": "Jobaaj",
+   "url": "https://www.jobaaj.com/job/recognized-analyst-bank-payments-ar-i-preventive-fraud-6-months-contract-hyderabad-hyderabad-1-to-5-years-2412518",
+   "posted": "2026-12-28T00:00:00.000Z",
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-27T07:33:04.839145Z",
@@ -1587,12 +1510,12 @@
    "title": "Specialist, ServiceNow Support Engineer - Security",
    "company": "MSD",
    "location": "Hyderabad",
-   "mode": "hybrid",
+   "mode": "onsite",
    "voice": "",
    "degree": "check",
-   "source": "Instahyre",
-   "url": "https://www.instahyre.com/job-639592-specialist-servicenow-support-engineer-security-at-msd-hyderabad/",
-   "posted": "2026-12-22T00:00:00.000Z",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/specialist-servicenow-support-engineer-security/msd/20408641",
+   "posted": "2026-12-23T00:00:00.000Z",
    "score": 57,
    "matched": [
     "ServiceNow"
@@ -1687,22 +1610,6 @@
    "is_new": false
   },
   {
-   "id": "923ced24fcaa",
-   "title": "Fraud Investigation Analyst",
-   "company": "Teamware Solutions",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "check",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/fraud-investigation-analyst-teamware-solutions-hyderabad-secunderabad-telangana-70442243",
-   "posted": "2026-12-24T00:00:00.000Z",
-   "score": 56,
-   "matched": [],
-   "first_seen": "2026-12-27T07:33:04.839145Z",
-   "is_new": false
-  },
-  {
    "id": "055ebfbcc043",
    "title": "Technical Support Engineer - SQL",
    "company": "IND002 Thomson Reuters International Services Private Limited",
@@ -1749,6 +1656,54 @@
    "matched": [],
    "first_seen": "2026-12-16T12:41:44.891200Z",
    "is_new": false
+  },
+  {
+   "id": "6c4a4b40703c",
+   "title": "Customer & Technical Support Associate \u2013 International  (SaaS)",
+   "company": "Gratitude Inc",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "MyGlit ATS",
+   "url": "https://myglit.com/india/job/gratitude-inc-customer-technical-support-associate-international-voice-saas-hyderabad-0Eb4",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-29T08:38:40.227214Z",
+   "is_new": true
+  },
+  {
+   "id": "2b5de6a8ccd1",
+   "title": "Fraud Investigation Analyst - Fraud Dispute, Transaction Monitoring, Detection",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-investigation-analyst-fraud-dispute-transaction-monitoring-detection/axis-services/20397843",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-29T08:38:40.227214Z",
+   "is_new": true
+  },
+  {
+   "id": "ea7630c37283",
+   "title": "Fraud Strategy Analyst - Credit Cards",
+   "company": "Impetus Career Consultants",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-strategy-analyst-credit-cards/impetus-career-consultants/20400145",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-29T08:38:40.227214Z",
+   "is_new": true
   },
   {
    "id": "b27b1487973c",
@@ -1962,6 +1917,22 @@
    "is_new": false
   },
   {
+   "id": "923ced24fcaa",
+   "title": "Fraud Investigation Analyst",
+   "company": "Teamware Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-investigation-analyst/teamware-solutions/20449393",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "score": 51,
+   "matched": [],
+   "first_seen": "2026-12-27T07:33:04.839145Z",
+   "is_new": false
+  },
+  {
    "id": "3be0a7c4a64a",
    "title": "Customer Support Executive - Fresher Graduate",
    "company": "Lyros Technologies Pvt Ltd-CMMI Level 3",
@@ -1978,20 +1949,23 @@
    "is_new": false
   },
   {
-   "id": "05718d3e7094",
-   "title": "Support Engineer IV, SPTO Tools, Systems and Automation",
-   "company": "Amazon Dev Center India - Hyderabad",
+   "id": "327b94a45870",
+   "title": "Amazon Connect Support",
+   "company": "Infosys",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "",
+   "voice": "voice",
    "degree": "check",
-   "source": "Amazon Jobs | Impact The Future, Today",
-   "url": "https://www.amazon.jobs/en-gb/jobs/10622928/support-engineer-iv-spto-tools-systems-and-automation",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-12-14T16:00:25.597567Z",
-   "is_new": false
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/amazon-connect-support-at-infosys-4497569889",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "score": 49,
+   "matched": [
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-29T08:38:40.227214Z",
+   "is_new": true
   },
   {
    "id": "8732fda564a2",
