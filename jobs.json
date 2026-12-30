@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:38:40.227214Z",
+ "updated": "2026-12-30T08:14:16.191601Z",
  "sample": false,
  "jobs": [
   {
@@ -100,6 +100,27 @@
    ],
    "first_seen": "2026-12-25T07:52:57.843376Z",
    "is_new": false
+  },
+  {
+   "id": "8a2b93b20704",
+   "title": "PPL-IT Support-Engineer-Hyderabad",
+   "company": "Premier Logistic",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/ppl-it-support-engineer-hyderabad/premier-logistic/20484856",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "score": 87,
+   "matched": [
+    "Active Directory",
+    "Hardware troubleshooting",
+    "L1/L2 support",
+    "VPN"
+   ],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
   },
   {
    "id": "4fb5984892e4",
@@ -611,23 +632,22 @@
    "is_new": false
   },
   {
-   "id": "b37fd5a91097",
-   "title": "Cloud Support Engineer \u2013 Hyderabad",
-   "company": "WebHosting",
+   "id": "4fce3e4a9d57",
+   "title": "Help Desk Support Trainee (Hyderabad)",
+   "company": "Enovate Technologies",
    "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
+   "mode": "remote",
+   "voice": "nonvoice",
    "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/cloud-support-engineer-hyderabad--hyderabad--e9e9446c9edf80a00ba786c207e66af48",
-   "posted": "2026-12-13T00:00:00.000Z",
-   "score": 71,
+   "source": "Jobaaj",
+   "url": "https://www.jobaaj.com/job/enovate-technologies-help-desk-support-trainee-hyderabad-hyderabad-1-to-5-years-2414827",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "score": 68,
    "matched": [
-    "L1/L2 support",
-    "Salesforce"
+    "Hardware troubleshooting"
    ],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": false
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
   },
   {
    "id": "5172e94d345e",
@@ -1037,6 +1057,42 @@
    "is_new": false
   },
   {
+   "id": "df42f8d7d889",
+   "title": "Wipro Hyderabad Hiring Administrator L0 - Desktop Support Role",
+   "company": "Wipro",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/wipro-hyderabad-hiring-administrator-l0-desktop-support-role/wipro/20491631",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
+  },
+  {
+   "id": "5261295cd3a0",
+   "title": "Technical Support Engineer - Voice & chat",
+   "company": "Accentrix Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/technical-support-engineer-voice-chat-accentrix-solutions-hyderabad--techmap_in_281226017405",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
+  },
+  {
    "id": "96fa17131b7e",
    "title": "Technical Support Engineer - Desktop Support, Desktop Engineer, IT Support",
    "company": "IZEE MANPOWER CONSULTANCY PVT LTD",
@@ -1142,24 +1198,6 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-23T07:35:25.945544Z",
-   "is_new": false
-  },
-  {
-   "id": "52bd2cae479f",
-   "title": "Cloud Support Engineers",
-   "company": "KS Hire Heaven Software India Pvt Ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/cloud-support-engineers-at-ks-hire-heaven-software-india-pvt-ltd-4499965140",
-   "posted": "2026-12-14T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Azure"
-   ],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
    "is_new": false
   },
   {
@@ -1287,6 +1325,24 @@
    ],
    "first_seen": "2026-12-17T07:32:30.500510Z",
    "is_new": false
+  },
+  {
+   "id": "c1c313e66b19",
+   "title": "Platform Support Engineer \u2013 L2",
+   "company": "MediaMint",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/platform-support-engineer-%E2%80%93-l2-at-mediamint-4507012929",
+   "posted": "2026-12-29T09:00:00.000Z",
+   "score": 61,
+   "matched": [
+    "L1/L2 support"
+   ],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
   },
   {
    "id": "958c06d9b1ca",
@@ -1560,24 +1616,6 @@
    "is_new": false
   },
   {
-   "id": "8a607e150bea",
-   "title": "L2 MAC & MOBILITY SUPPORT ENGINEER",
-   "company": "eJAmerica",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/l2-mac-mobility-support-engineer-at-ejamerica-4502600948",
-   "posted": "2026-12-15T00:00:00.000Z",
-   "score": 57,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": false
-  },
-  {
    "id": "ef3002f3589f",
    "title": "industrial support engineer",
    "company": "Primum Talent",
@@ -1656,6 +1694,22 @@
    "matched": [],
    "first_seen": "2026-12-16T12:41:44.891200Z",
    "is_new": false
+  },
+  {
+   "id": "b8b4a6afb23e",
+   "title": "Application Support Analyst - GXP",
+   "company": "Globex Digital",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/application-support-analyst-gxp-at-globex-digital-4505868028",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
   },
   {
    "id": "6c4a4b40703c",
@@ -1818,22 +1872,6 @@
    "is_new": false
   },
   {
-   "id": "319c4279d0d2",
-   "title": "Fraud Detection Specialist - Fraud Voice, Fraud Prevention",
-   "company": "Axis Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-detection-specialist-fraud-voice-fraud-prevention/axis-services/20225748",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": false
-  },
-  {
    "id": "51fbd500827c",
    "title": "Fraud Analyst - Cards Fraud",
    "company": "Stalwart Management Consulting",
@@ -1847,22 +1885,6 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
-   "id": "5fff5257369b",
-   "title": "Fraud Investigation Analyst - Payments",
-   "company": "Teamware solutions pvt ltd",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-investigation-analyst-payments/teamware-solutions-pvt-ltd/20212015",
-   "posted": "2026-12-08T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
    "is_new": false
   },
   {
@@ -1901,22 +1923,6 @@
    "is_new": false
   },
   {
-   "id": "d9ffa48f84e2",
-   "title": "Fraud Data Analytics",
-   "company": "Innodata Inc.",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/fraud-data-analytics-at-innodata-inc-4499120717",
-   "posted": "2026-12-10T00:00:00.000Z",
-   "score": 53,
-   "matched": [],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": false
-  },
-  {
    "id": "923ced24fcaa",
    "title": "Fraud Investigation Analyst",
    "company": "Teamware Solutions",
@@ -1933,20 +1939,22 @@
    "is_new": false
   },
   {
-   "id": "3be0a7c4a64a",
-   "title": "Customer Support Executive - Fresher Graduate",
-   "company": "Lyros Technologies Pvt Ltd-CMMI Level 3",
+   "id": "9a6ed64ee0aa",
+   "title": "Tier 2 Product Support Specialist",
+   "company": "SkillSoft",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/customer-support-executive-fresher-graduate-at-lyros-technologies-pvt-ltd-cmmi-level-3-4501434706",
-   "posted": "2026-12-15T00:00:00.000Z",
-   "score": 51,
-   "matched": [],
-   "first_seen": "2026-12-15T20:39:16.273487Z",
-   "is_new": false
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/tier-2-product-support-specialist/skillsoft/20476109?jobtype=cr&position_in_results=2",
+   "posted": "2026-12-27T00:00:00.000Z",
+   "score": 50,
+   "matched": [
+    "Salesforce"
+   ],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
   },
   {
    "id": "327b94a45870",
@@ -2038,6 +2046,22 @@
    "is_new": false
   },
   {
+   "id": "a1a8189e241c",
+   "title": "Technical Services Engineer Hyderabad (India)",
+   "company": "BOI Digital Marketing",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/technical-services-engineer-hyderabad-india/boi-digital-marketing/20492316",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "score": 38,
+   "matched": [],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
+  },
+  {
    "id": "8fb2908b2320",
    "title": "Associate(Salesforce Analyst), Client Experience Center-Hyderabad - Hyderabad",
    "company": "Deloitte",
@@ -2054,6 +2078,22 @@
    ],
    "first_seen": "2026-12-22T07:44:40.914161Z",
    "is_new": false
+  },
+  {
+   "id": "8e1c8327c5d7",
+   "title": "Tech Support Executive",
+   "company": "Gratitude Inc",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/tech-support-executive/gratitude-inc/20487514",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "score": 37,
+   "matched": [],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": true
   },
   {
    "id": "ffb6bf55099e",
