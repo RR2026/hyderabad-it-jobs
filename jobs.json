@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:14:16.191601Z",
+ "updated": "2026-12-31T08:15:57.266076Z",
  "sample": false,
  "jobs": [
   {
@@ -120,7 +120,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4fb5984892e4",
@@ -140,26 +140,6 @@
     "L1/L2 support"
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
-   "is_new": false
-  },
-  {
-   "id": "7bf5bcd2c5c9",
-   "title": "Desktop Support Engineer \u2013 Hyderabad, Telangana, India",
-   "company": "Axiom Technologies",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/desktop-support-engineer-hyderabad-telangana-india--hyderabad--e6f15aef1cf73fc46f284a4dfe61e1d65",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "score": 84,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-16T12:41:44.891200Z",
    "is_new": false
   },
   {
@@ -193,7 +173,7 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/technical-support-agent-l1-hindi-speaking-must-fresher-at-movate-4503379015",
-   "posted": "2026-12-22T00:00:00.000Z",
+   "posted": "2026-12-30T00:00:00.000Z",
    "score": 80,
    "matched": [
     "L1/L2 support",
@@ -495,29 +475,6 @@
    "is_new": false
   },
   {
-   "id": "28b6188bdbf3",
-   "title": "Associate Technical Services Engineer",
-   "company": "Fujitsu",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Foundit",
-   "url": "https://www.foundit.in/job/associate-technical-services-engineer-fujitsu-hyderabad-secunderabad-telangana-70295255",
-   "posted": "2026-12-15T00:00:00.000Z",
-   "score": 72,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting",
-    "Intune",
-    "L1/L2 support",
-    "Microsoft 365",
-    "VPN"
-   ],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
    "id": "e4b297d62916",
    "title": "Help Desk Engineer",
    "company": "Movate Technologies",
@@ -632,6 +589,25 @@
    "is_new": false
   },
   {
+   "id": "208ec4916c05",
+   "title": "Servicenow Tester(4-9years)",
+   "company": "Infosys",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/servicenow-tester4-9years-infosys-hyderabad--techmap_in_301226026719",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "score": 69,
+   "matched": [
+    "Azure",
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
+  },
+  {
    "id": "4fce3e4a9d57",
    "title": "Help Desk Support Trainee (Hyderabad)",
    "company": "Enovate Technologies",
@@ -647,7 +623,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5172e94d345e",
@@ -681,24 +657,6 @@
    "score": 68,
    "matched": [
     "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-28T08:32:39.341781Z",
-   "is_new": false
-  },
-  {
-   "id": "d5ab2fdb9f2a",
-   "title": "Full-time Software support engineer (Hyderabad)",
-   "company": "Vertex Tax Solutions India",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/2082742291306381312",
-   "posted": "2026-12-26T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "Salesforce"
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
    "is_new": false
@@ -812,42 +770,6 @@
    "is_new": false
   },
   {
-   "id": "13216efab040",
-   "title": "L2 System Support Engineer",
-   "company": "Altraize",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/l2-system-support-engineer-at-altraize-4501869931",
-   "posted": "2026-12-16T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": false
-  },
-  {
-   "id": "aa064025df39",
-   "title": "Executive - Talent Marketing & Employee Experience - Designer L2",
-   "company": "Wipro Reinvent Your World",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "BeBee",
-   "url": "https://bebee.com/in/jobs/executive-talent-marketing-employee-experience-designer-l2-wipro-reinvent-your-world-hyderabad--techmap_in_wiprolimitP2_1378485555",
-   "posted": "2026-12-16T00:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
    "id": "621ee974edfe",
    "title": "Helpdesk - Service Desk Associate Technician-ASD",
    "company": "TTEC",
@@ -925,25 +847,6 @@
    "is_new": false
   },
   {
-   "id": "f3b53d14505a",
-   "title": "Desktop Support",
-   "company": "Team Computers",
-   "location": "Secunderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/desktop-support--secunderabad--e0f85ea8d74cd73521e3bd67ed9802c95",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "score": 66,
-   "matched": [
-    "Active Directory",
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": false
-  },
-  {
    "id": "1b066e2b5e8a",
    "title": "Administrator - Miscrosoft Windows,Microsoft Servers RDS,Touch Services (Secunderabad)",
    "company": "HCL Technologies",
@@ -962,7 +865,7 @@
     "VPN"
    ],
    "first_seen": "2026-12-29T08:38:40.227214Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "9f2bd8bb8a1a",
@@ -1020,59 +923,22 @@
    "is_new": false
   },
   {
-   "id": "a4c3d659c8dd",
-   "title": "Technical Support Engineer Secunderabad (India)",
-   "company": "CitiusTech",
-   "location": "Secunderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/2202538549918564352",
-   "posted": "2026-12-15T00:00:00.000Z",
-   "score": 64,
-   "matched": [
-    "Azure",
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": false
-  },
-  {
-   "id": "cc792fbb56ba",
-   "title": "Technical Support Engineering",
-   "company": "Microsoft",
+   "id": "d5ab2fdb9f2a",
+   "title": "Full-time Software support engineer (Hyderabad)",
+   "company": "Vertex Tax Solutions India",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/technical-support-engineering-at-microsoft-4501790068",
-   "posted": "2026-12-13T00:00:00.000Z",
-   "score": 64,
-   "matched": [
-    "Microsoft 365"
-   ],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
-   "id": "df42f8d7d889",
-   "title": "Wipro Hyderabad Hiring Administrator L0 - Desktop Support Role",
-   "company": "Wipro",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
    "degree": "any",
    "source": "Shine",
-   "url": "https://www.shine.com/jobs/wipro-hyderabad-hiring-administrator-l0-desktop-support-role/wipro/20491631",
+   "url": "https://www.shine.com/jobs/full-time-software-support-engineer-hyderabad/vertex-tax-solutions-india/20490896",
    "posted": "2026-12-28T00:00:00.000Z",
    "score": 63,
    "matched": [
-    "Hardware troubleshooting"
+    "Salesforce"
    ],
-   "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": true
+   "first_seen": "2026-12-28T08:32:39.341781Z",
+   "is_new": false
   },
   {
    "id": "5261295cd3a0",
@@ -1090,7 +956,43 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": false
+  },
+  {
+   "id": "d85352f88dd4",
+   "title": "IT Support Engineer - Service Desk, Japanese, IT Administration",
+   "company": "Siera IT Services Private Limited",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/it-support-engineer-service-desk-japanese-it-administration/siera-it-services-private-limited/20513284",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
    "is_new": true
+  },
+  {
+   "id": "df42f8d7d889",
+   "title": "Wipro Hyderabad Hiring Administrator L0 - Desktop Support Role",
+   "company": "Wipro",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/wipro-hyderabad-hiring-administrator-l0-desktop-support-role/wipro/20491631",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": false
   },
   {
    "id": "96fa17131b7e",
@@ -1108,7 +1010,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-29T08:38:40.227214Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "cc5aa8c58966",
@@ -1291,42 +1193,6 @@
    "is_new": false
   },
   {
-   "id": "9ea158f68678",
-   "title": "ServiceNow Developer - Itsm, Cmdb",
-   "company": "Hucon Solutions India Pvt.Ltd.",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/servicenow-developer-itsm-cmdb/hucon-solutions-india-pvtltd/20235851",
-   "posted": "2026-12-12T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
-   "id": "0014d5cbf7e8",
-   "title": "Consultant, ServiceNow 4A",
-   "company": "Genpact Ltd.",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/consultant-servicenow-4a--hyderabad--e02799d5e0821e022c4e1e292096bdd6f",
-   "posted": "2026-12-14T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
    "id": "c1c313e66b19",
    "title": "Platform Support Engineer \u2013 L2",
    "company": "MediaMint",
@@ -1336,13 +1202,13 @@
    "degree": "any",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/platform-support-engineer-%E2%80%93-l2-at-mediamint-4507012929",
-   "posted": "2026-12-29T09:00:00.000Z",
+   "posted": "2026-12-29T00:00:00.000Z",
    "score": 61,
    "matched": [
     "L1/L2 support"
    ],
    "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "958c06d9b1ca",
@@ -1397,6 +1263,38 @@
    ],
    "first_seen": "2026-12-25T07:52:57.843376Z",
    "is_new": false
+  },
+  {
+   "id": "aae633294e5e",
+   "title": "Specialist, Vault Quality Support Engineer",
+   "company": "Msd",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Sercanto",
+   "url": "https://www.sercanto.in/detail/a/specialist-vault-quality-support-engineer_hyderabad_256171832",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
+  },
+  {
+   "id": "5473c0125f7b",
+   "title": "VRMO Mgr II - Investigations, Fraud Prevention",
+   "company": "ADCI - BLR 14 SEZ",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Glassdoor",
+   "url": "https://www.glassdoor.co.in/job-listing/vrmo-mgr-ii-investigations-fraud-prevention-amazon-JV_IC2865319_KO0,43_KE44,50.htm?jl=1010366352759",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "score": 60,
+   "matched": [],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
   },
   {
    "id": "550f88a03b53",
@@ -1543,25 +1441,6 @@
    "is_new": false
   },
   {
-   "id": "eea7bd8a4d9d",
-   "title": "Deskside Support Technician",
-   "company": "Worley India Private Limited",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Apna Jobs",
-   "url": "https://apna.co/job/hyderabad/deskside-support-technician-i-1229655566",
-   "posted": "2026-12-13T00:00:00.000Z",
-   "score": 58,
-   "matched": [
-    "Hardware troubleshooting",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": false
-  },
-  {
    "id": "05a81ee576bd",
    "title": "Specialist, ServiceNow Support Engineer - Security",
    "company": "MSD",
@@ -1680,20 +1559,36 @@
    "is_new": false
   },
   {
-   "id": "8599a9be4559",
-   "title": "Helpdesk Executive",
-   "company": "ESB-Jones Lang LaSalle Property Consultants (India) Pvt Ltd)",
+   "id": "c657e3970773",
+   "title": "Technical Support Engineer - PRE Sales, Network, Storage",
+   "company": "Creatigrity Technologies Pvt Ltd",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
-   "degree": "check",
-   "source": "Internshala",
-   "url": "https://internshala.com/job/detail/helpdesk-executive-job-in-hyderabad-at-esb-jones-lang-lasalle-property-consultants-india-pvt-ltd1797240718",
-   "posted": "2026-12-13T00:00:00.000Z",
-   "score": 56,
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/technical-support-engineer-pre-sales-network-storage/creatigrity-technologies-pvt-ltd/20528141",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "score": 55,
    "matched": [],
-   "first_seen": "2026-12-16T12:41:44.891200Z",
-   "is_new": false
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
+  },
+  {
+   "id": "25a8fc2ccbf5",
+   "title": "Financial Crimes Investigator - Fraud Investigation, CDD, Risk Management",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/financial-crimes-investigator-fraud-investigation-cdd-risk-management/axis-services/20553904",
+   "posted": "2026-12-30T17:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
   },
   {
    "id": "b8b4a6afb23e",
@@ -1709,7 +1604,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6c4a4b40703c",
@@ -1725,7 +1620,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-29T08:38:40.227214Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "2b5de6a8ccd1",
@@ -1741,7 +1636,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-29T08:38:40.227214Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "ea7630c37283",
@@ -1757,7 +1652,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-29T08:38:40.227214Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b27b1487973c",
@@ -1840,54 +1735,6 @@
    "is_new": false
   },
   {
-   "id": "0486a03dfea3",
-   "title": "Support Engineer IV, AIT Tools \u2013 AI & Automation, SPTO Tools, Systems and Automation",
-   "company": "ADCI HYD 13 SEZ",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Amazon Jobs | Impact The Future, Today",
-   "url": "https://www.amazon.jobs/en-gb/jobs/10620764/support-engineer-iv-ait-tools-ai-automation-spto-tools-systems-and-automation",
-   "posted": "2026-12-16T13:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
-   "id": "8714279b3bb4",
-   "title": "Fraud Analyst - Disputes, Chargebacks",
-   "company": "Stalwart Management Consulting",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-analyst-disputes-chargebacks/stalwart-management-consulting/20239344",
-   "posted": "2026-12-14T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
-   "id": "51fbd500827c",
-   "title": "Fraud Analyst - Cards Fraud",
-   "company": "Stalwart Management Consulting",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-analyst-cards-fraud/stalwart-management-consulting/20231413",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
-  },
-  {
    "id": "9429df33f6f5",
    "title": "Microsoft Windows and Server Administrator",
    "company": "HCL Technologies Limited",
@@ -1905,6 +1752,22 @@
    ],
    "first_seen": "2026-12-27T07:33:04.839145Z",
    "is_new": false
+  },
+  {
+   "id": "15fc26f60220",
+   "title": "Fraud Investigation  SME | Team Leader - Cards - Banking",
+   "company": "Converse Placement Services India Private Limited",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/fraud-investigation-sme-team-leader-cards-banking/converse-placement-services-india-private-limited/20449420",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "score": 53,
+   "matched": [],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
   },
   {
    "id": "6a41512f38d5",
@@ -1954,7 +1817,7 @@
     "Salesforce"
    ],
    "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "327b94a45870",
@@ -1973,7 +1836,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-29T08:38:40.227214Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8732fda564a2",
@@ -2010,6 +1873,24 @@
    "is_new": false
   },
   {
+   "id": "af9675ee6ddb",
+   "title": "Service now portal development",
+   "company": "Moxieit Digital",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/service-now-portal-development-moxieit-digital-hyderabad--techmap_in_301226926122",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "score": 45,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
+  },
+  {
    "id": "7d52111a05c1",
    "title": "Product Support Specialist - Outlook Configuration, Microsoft, Ticketing Tool",
    "company": "GHRS TRAINING LLP",
@@ -2026,6 +1907,24 @@
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
    "is_new": false
+  },
+  {
+   "id": "c6b3d1899e52",
+   "title": "CMDB Specialist",
+   "company": "Nexwave Talent Management Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Iitjobs",
+   "url": "https://www.iitjobs.com/job/cmdb-specialist-hyderabad-telangana-india-752064",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "score": 43,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
   },
   {
    "id": "201294fa12d4",
@@ -2059,7 +1958,7 @@
    "score": 38,
    "matched": [],
    "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8fb2908b2320",
@@ -2080,6 +1979,38 @@
    "is_new": false
   },
   {
+   "id": "4486b45904be",
+   "title": "Application Support Executive",
+   "company": "MakeRoot",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/application-support-executive/makeroot/20532291",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "score": 37,
+   "matched": [],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
+  },
+  {
+   "id": "d97c9e2f17ce",
+   "title": "Talent System Administrator - JSON",
+   "company": "S&P Global",
+   "location": "Secunderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Foundit",
+   "url": "https://www.foundit.in/job/talent-system-administrator-json-s-p-global-hyderabad-secunderabad-telangana-70478006",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "score": 37,
+   "matched": [],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
+  },
+  {
    "id": "8e1c8327c5d7",
    "title": "Tech Support Executive",
    "company": "Gratitude Inc",
@@ -2093,23 +2024,41 @@
    "score": 37,
    "matched": [],
    "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "ffb6bf55099e",
-   "title": "SAP PPQM Freshers (ITI / Diploma Freshers)",
-   "company": "Placement Baba",
+   "id": "11dd737505f3",
+   "title": "Immediate openings For PLM Team center Admin",
+   "company": "Softpath Technologies",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "any",
-   "source": "JobLeads",
-   "url": "https://www.jobleads.com/in/job/sap-ppqm-freshers-iti-diploma-freshers--hyderabad--e2fb65ec4083eed4dea11e0a2f313a292",
-   "posted": "2026-12-12T00:00:00.000Z",
-   "score": 30,
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/immediate-openings-for-plm-team-center-admin-softpath-technologies-hyderabad--techmap_in_291226012965",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "score": 35,
    "matched": [],
-   "first_seen": "2026-12-17T07:32:30.500510Z",
-   "is_new": false
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
+  },
+  {
+   "id": "4063aebd581d",
+   "title": "Full Stack Engineer JavaScript, PowerBI, Tableau and APIs",
+   "company": "Blend360",
+   "location": "Hyderabad",
+   "mode": "remote",
+   "voice": "",
+   "degree": "any",
+   "source": "Talent.com",
+   "url": "https://in.talent.com/view?id=652463983448364049",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "score": 31,
+   "matched": [
+    "Azure"
+   ],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "is_new": true
   }
  ]
 }
