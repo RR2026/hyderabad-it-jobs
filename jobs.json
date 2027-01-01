@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:15:57.266076Z",
+ "updated": "2027-01-01T08:42:29.316937Z",
  "sample": false,
  "jobs": [
   {
@@ -100,6 +100,27 @@
    ],
    "first_seen": "2026-12-25T07:52:57.843376Z",
    "is_new": false
+  },
+  {
+   "id": "85b3e7ca69f1",
+   "title": "FBS Service Desk Technician I",
+   "company": "Capgemini",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/fbs-service-desk-technician-i-at-capgemini-4505036366",
+   "posted": "2026-12-28T00:00:00.000Z",
+   "score": 92,
+   "matched": [
+    "Azure",
+    "Hardware troubleshooting",
+    "Intune",
+    "ServiceNow"
+   ],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "8a2b93b20704",
@@ -224,44 +245,24 @@
    "is_new": false
   },
   {
-   "id": "c08bf7daeb9f",
-   "title": "Tech Support Engineer",
-   "company": "AVEVA",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "",
-   "degree": "check",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/tech-support-engineer-at-aveva-4442631191",
-   "posted": "2026-12-17T00:00:00.000Z",
-   "score": 80,
-   "matched": [
-    "Azure",
-    "L1/L2 support",
-    "VPN"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
-  },
-  {
-   "id": "addbd0bbf1ac",
-   "title": "Support Engineer - Desktop Support, Laptop Support, L2",
-   "company": "Coppergate Consultants Private Limited",
+   "id": "c1bc7c55d749",
+   "title": "AV Support L1",
+   "company": "Iron Systems",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/support-engineer-desktop-support-laptop-support-l2/coppergate-consultants-private-limited/20235814",
-   "posted": "2026-12-12T00:00:00.000Z",
-   "score": 79,
+   "source": "Iitjobs",
+   "url": "https://www.iitjobs.com/job/av-support-l1-hyderabad-telangana-india-787141",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "score": 77,
    "matched": [
     "Active Directory",
     "Hardware troubleshooting",
     "L1/L2 support"
    ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "36f70caf3c77",
@@ -282,6 +283,25 @@
    ],
    "first_seen": "2026-12-26T07:34:39.088539Z",
    "is_new": false
+  },
+  {
+   "id": "8674c7c97ced",
+   "title": "Technical Support Executive- German Speaking",
+   "company": "ALLPS",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Jobstore",
+   "url": "https://www.jobstore.com/in/job/l44855691/technical-support-executive-german-speaking-job",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Microsoft 365",
+    "ServiceNow"
+   ],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "eca4e2e344e1",
@@ -418,6 +438,25 @@
    "is_new": false
   },
   {
+   "id": "fab5122b055d",
+   "title": "Technical Support Escalation Engineer",
+   "company": "Microsoft Corporation India Pvt Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "check",
+   "source": "Apna Jobs",
+   "url": "https://apna.co/job/hyderabad/support-escalation-engineer-csp-1208295619",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "score": 72,
+   "matched": [
+    "Azure",
+    "Microsoft 365"
+   ],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
+  },
+  {
    "id": "a723fcbe219e",
    "title": "Night Shift IT Support Engineer (Secunderabad)",
    "company": "ORBCOMM",
@@ -473,6 +512,25 @@
    ],
    "first_seen": "2026-12-24T07:39:57.000476Z",
    "is_new": false
+  },
+  {
+   "id": "03d720e50966",
+   "title": "Desktop Support Administrator",
+   "company": "TalentD",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/desktop-support-administrator/talentd/20454762",
+   "posted": "2026-12-25T00:00:00.000Z",
+   "score": 71,
+   "matched": [
+    "Hardware troubleshooting",
+    "L1/L2 support"
+   ],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "e4b297d62916",
@@ -551,44 +609,6 @@
    "is_new": false
   },
   {
-   "id": "d42f1c10a3dd",
-   "title": "ETL Support Engineer (Snowflake) (Hyderabad)",
-   "company": "Fint solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/etl-support-engineer-snowflake-hyderabad/fint-solutions/20283257",
-   "posted": "2026-12-17T00:00:00.000Z",
-   "score": 71,
-   "matched": [
-    "Azure",
-    "ServiceNow"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
-  },
-  {
-   "id": "e369f5ff6686",
-   "title": "Junior IT Support Executive",
-   "company": "Cloud Angles Digital Transformation",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/junior-it-support-executive/cloud-angles-digital-transformation/20283097",
-   "posted": "2026-12-17T00:00:00.000Z",
-   "score": 71,
-   "matched": [
-    "Hardware troubleshooting",
-    "VPN"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
-  },
-  {
    "id": "208ec4916c05",
    "title": "Servicenow Tester(4-9years)",
    "company": "Infosys",
@@ -605,7 +625,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4fce3e4a9d57",
@@ -624,6 +644,24 @@
    ],
    "first_seen": "2026-12-30T08:14:16.191601Z",
    "is_new": false
+  },
+  {
+   "id": "49217888ab45",
+   "title": "Technical Support Engineer  openings in hyderabad",
+   "company": "confidential",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/technical-support-engineer-job-openings-in-hyderabad/confidential/20571175",
+   "posted": "2026-12-31T12:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "5172e94d345e",
@@ -887,22 +925,22 @@
    "is_new": false
   },
   {
-   "id": "db89ef6b7c70",
-   "title": "Customer Support Engineer (Technical Support- SQL, Java) (Telangana)",
-   "company": "Model N",
+   "id": "a50ed29b1955",
+   "title": "Desktop & Site Support Engineer",
+   "company": "TP",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "check",
    "source": "Shine",
-   "url": "https://www.shine.com/jobs/customer-support-engineer-technical-support-sql-java-telangana/model-n/20283086",
-   "posted": "2026-12-17T00:00:00.000Z",
+   "url": "https://www.shine.com/jobs/desktop-site-support-engineer/tp/20573917",
+   "posted": "2026-12-31T13:00:00.000Z",
    "score": 64,
    "matched": [
-    "L1/L2 support"
+    "Hardware troubleshooting"
    ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "5ffdda6a5724",
@@ -923,6 +961,24 @@
    "is_new": false
   },
   {
+   "id": "d22e817c90fe",
+   "title": "International Technical Support Specialist - Troubleshooting, Desktop Support",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/international-technical-support-specialist-troubleshooting-desktop-support/axis-services/20566035",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
+  },
+  {
    "id": "d5ab2fdb9f2a",
    "title": "Full-time Software support engineer (Hyderabad)",
    "company": "Vertex Tax Solutions India",
@@ -941,24 +997,6 @@
    "is_new": false
   },
   {
-   "id": "5261295cd3a0",
-   "title": "Technical Support Engineer - Voice & chat",
-   "company": "Accentrix Solutions",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "voice",
-   "degree": "any",
-   "source": "BeBee",
-   "url": "https://bebee.com/in/jobs/technical-support-engineer-voice-chat-accentrix-solutions-hyderabad--techmap_in_281226017405",
-   "posted": "2026-12-29T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-30T08:14:16.191601Z",
-   "is_new": false
-  },
-  {
    "id": "d85352f88dd4",
    "title": "IT Support Engineer - Service Desk, Japanese, IT Administration",
    "company": "Siera IT Services Private Limited",
@@ -974,7 +1012,7 @@
     "Hardware troubleshooting"
    ],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "df42f8d7d889",
@@ -987,6 +1025,24 @@
    "source": "Shine",
    "url": "https://www.shine.com/jobs/wipro-hyderabad-hiring-administrator-l0-desktop-support-role/wipro/20491631",
    "posted": "2026-12-28T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2026-12-30T08:14:16.191601Z",
+   "is_new": false
+  },
+  {
+   "id": "5261295cd3a0",
+   "title": "Technical Support Engineer - Voice & chat",
+   "company": "Accentrix Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "voice",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/technical-support-engineer-voice-chat-accentrix-solutions-hyderabad--techmap_in_281226017405",
+   "posted": "2026-12-29T00:00:00.000Z",
    "score": 63,
    "matched": [
     "Hardware troubleshooting"
@@ -1139,58 +1195,24 @@
    "is_new": false
   },
   {
-   "id": "0ab2ab999e22",
-   "title": "Desktop Support Specialist",
-   "company": "Nitya Software Solutions",
+   "id": "c7672bb0c6d7",
+   "title": "Analyst-Data Center Operations",
+   "company": "Wipfli India",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "any",
-   "source": "Sercanto",
-   "url": "https://www.sercanto.in/detail/a/desktop-support-specialist_hyderabad_255712184",
-   "posted": "2026-12-18T00:00:00.000Z",
-   "score": 63,
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/analyst-data-center-operations-wipfli-india-hyderabad--techmap_in_090926029663",
+   "posted": "2026-12-26T00:00:00.000Z",
+   "score": 61,
    "matched": [
-    "Hardware troubleshooting"
+    "Azure",
+    "L1/L2 support",
+    "ServiceNow"
    ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
-  },
-  {
-   "id": "33396ecdc2f8",
-   "title": "SPE-CX-Multi Channel Helpdesk",
-   "company": "Cognizant",
-   "location": "Hyderabad",
-   "mode": "hybrid",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Cognizant Careers",
-   "url": "https://careers.cognizant.com/global-en/jobs/20000399781/spe-cx-multi-channel-helpdesk/",
-   "posted": "2026-12-16T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
-  },
-  {
-   "id": "6d446f2a5975",
-   "title": "Technology Support Analyst",
-   "company": "IC",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "LinkedIn",
-   "url": "https://in.linkedin.com/jobs/view/technology-support-analyst-at-ic-4501314808",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "c1c313e66b19",
@@ -1278,7 +1300,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "5473c0125f7b",
@@ -1294,7 +1316,7 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "550f88a03b53",
@@ -1477,22 +1499,20 @@
    "is_new": false
   },
   {
-   "id": "259d4315f3be",
-   "title": "Milestone Technologies - Quality Data Analyst - Service Desk Operations",
-   "company": "MTI INTEGRATION SERVICES INDIA PRIVATE LIMITED",
+   "id": "f1471240c063",
+   "title": "Support Engineer II, Selling Partner Experience, Selling Partner Experience - SPECS Invictus",
+   "company": "Amazon",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "check",
-   "source": "Jooble",
-   "url": "https://in.jooble.org/jdp/3389135819975078810",
-   "posted": "2026-12-18T05:00:00.000Z",
-   "score": 57,
-   "matched": [
-    "L1/L2 support"
-   ],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/support-engineer-ii-selling-partner-experience-selling-partner-experience-specs-invictus-at-amazon-4482728882",
+   "posted": "2026-12-31T13:00:00.000Z",
+   "score": 56,
+   "matched": [],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "ef3002f3589f",
@@ -1559,6 +1579,22 @@
    "is_new": false
   },
   {
+   "id": "e5126193549c",
+   "title": "Procurement Support Analyst - Due Diligence",
+   "company": "Flutter Entertainment",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/procurement-support-analyst-due-diligence/flutter-entertainment/20563507?jobtype=cr&position_in_results=41",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
+  },
+  {
    "id": "c657e3970773",
    "title": "Technical Support Engineer - PRE Sales, Network, Storage",
    "company": "Creatigrity Technologies Pvt Ltd",
@@ -1572,7 +1608,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "25a8fc2ccbf5",
@@ -1588,7 +1624,7 @@
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "b8b4a6afb23e",
@@ -1719,22 +1755,6 @@
    "is_new": false
   },
   {
-   "id": "0165eea68886",
-   "title": "Technical Support Representative",
-   "company": "Transcendence Human Resources Private Limited",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/technical-support-representative/transcendence-human-resources-private-limited/20237462",
-   "posted": "2026-12-12T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-18T06:56:04.947788Z",
-   "is_new": false
-  },
-  {
    "id": "9429df33f6f5",
    "title": "Microsoft Windows and Server Administrator",
    "company": "HCL Technologies Limited",
@@ -1767,7 +1787,7 @@
    "score": 53,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "6a41512f38d5",
@@ -1888,7 +1908,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "7d52111a05c1",
@@ -1924,7 +1944,7 @@
     "ServiceNow"
    ],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "201294fa12d4",
@@ -1992,7 +2012,7 @@
    "score": 37,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "d97c9e2f17ce",
@@ -2008,7 +2028,7 @@
    "score": 37,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "8e1c8327c5d7",
@@ -2040,7 +2060,7 @@
    "score": 35,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "4063aebd581d",
@@ -2058,7 +2078,7 @@
     "Azure"
    ],
    "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": true
+   "is_new": false
   }
  ]
 }
