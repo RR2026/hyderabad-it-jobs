@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:42:29.316937Z",
+ "updated": "2027-01-02T08:03:22.025446Z",
  "sample": false,
  "jobs": [
   {
@@ -285,6 +285,25 @@
    "is_new": false
   },
   {
+   "id": "b827f261c14f",
+   "title": "Windows Directory Services \u2013 Support Engineer",
+   "company": "Vivantify Technology Solutions India Pvt. Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/windows-directory-services-%E2%80%93-support-engineer-at-vivantify-technology-solutions-india-pvt-ltd-4506773900",
+   "posted": "2027-01-01T11:00:00.000Z",
+   "score": 76,
+   "matched": [
+    "Active Directory",
+    "Azure"
+   ],
+   "first_seen": "2027-01-02T08:03:22.025446Z",
+   "is_new": true
+  },
+  {
    "id": "8674c7c97ced",
    "title": "Technical Support Executive- German Speaking",
    "company": "ALLPS",
@@ -292,8 +311,8 @@
    "mode": "onsite",
    "voice": "nonvoice",
    "degree": "any",
-   "source": "Jobstore",
-   "url": "https://www.jobstore.com/in/job/l44855691/technical-support-executive-german-speaking-job",
+   "source": "LinkedIn",
+   "url": "https://in.linkedin.com/jobs/view/technical-support-executive-german-speaking-at-allps-4506711713",
    "posted": "2026-12-31T00:00:00.000Z",
    "score": 76,
    "matched": [
@@ -609,6 +628,25 @@
    "is_new": false
   },
   {
+   "id": "9c35dc3c9b54",
+   "title": "AI-Led ServiceNow Presales Consultant",
+   "company": "Zencon Group Inc.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Talent.com",
+   "url": "https://in.talent.com/view?id=653021247798060758",
+   "posted": "2027-01-01T00:00:00.000Z",
+   "score": 69,
+   "matched": [
+    "L1/L2 support",
+    "ServiceNow"
+   ],
+   "first_seen": "2027-01-02T08:03:22.025446Z",
+   "is_new": true
+  },
+  {
    "id": "208ec4916c05",
    "title": "Servicenow Tester(4-9years)",
    "company": "Infosys",
@@ -616,9 +654,9 @@
    "mode": "onsite",
    "voice": "",
    "degree": "any",
-   "source": "BeBee",
-   "url": "https://bebee.com/in/jobs/servicenow-tester4-9years-infosys-hyderabad--techmap_in_301226026719",
-   "posted": "2026-12-30T00:00:00.000Z",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/servicenow-tester4-9years/infosys/20576167",
+   "posted": "2026-12-31T00:00:00.000Z",
    "score": 69,
    "matched": [
     "Azure",
@@ -626,6 +664,24 @@
    ],
    "first_seen": "2026-12-31T08:15:57.266076Z",
    "is_new": false
+  },
+  {
+   "id": "49217888ab45",
+   "title": "Technical Support Engineer  openings in hyderabad",
+   "company": "confidential",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/technical-support-engineer-job-openings-in-hyderabad/confidential/20571175",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "score": 68,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "4fce3e4a9d57",
@@ -644,24 +700,6 @@
    ],
    "first_seen": "2026-12-30T08:14:16.191601Z",
    "is_new": false
-  },
-  {
-   "id": "49217888ab45",
-   "title": "Technical Support Engineer  openings in hyderabad",
-   "company": "confidential",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/technical-support-engineer-job-openings-in-hyderabad/confidential/20571175",
-   "posted": "2026-12-31T12:00:00.000Z",
-   "score": 68,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2027-01-01T08:42:29.316937Z",
-   "is_new": true
   },
   {
    "id": "5172e94d345e",
@@ -934,7 +972,7 @@
    "degree": "check",
    "source": "Shine",
    "url": "https://www.shine.com/jobs/desktop-site-support-engineer/tp/20573917",
-   "posted": "2026-12-31T13:00:00.000Z",
+   "posted": "2026-12-31T00:00:00.000Z",
    "score": 64,
    "matched": [
     "Hardware troubleshooting"
@@ -961,24 +999,6 @@
    "is_new": false
   },
   {
-   "id": "d22e817c90fe",
-   "title": "International Technical Support Specialist - Troubleshooting, Desktop Support",
-   "company": "Axis Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/international-technical-support-specialist-troubleshooting-desktop-support/axis-services/20566035",
-   "posted": "2026-12-31T00:00:00.000Z",
-   "score": 63,
-   "matched": [
-    "Hardware troubleshooting"
-   ],
-   "first_seen": "2027-01-01T08:42:29.316937Z",
-   "is_new": true
-  },
-  {
    "id": "d5ab2fdb9f2a",
    "title": "Full-time Software support engineer (Hyderabad)",
    "company": "Vertex Tax Solutions India",
@@ -995,6 +1015,24 @@
    ],
    "first_seen": "2026-12-28T08:32:39.341781Z",
    "is_new": false
+  },
+  {
+   "id": "d22e817c90fe",
+   "title": "International Technical Support Specialist - Troubleshooting, Desktop Support",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/international-technical-support-specialist-troubleshooting-desktop-support/axis-services/20566035",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "score": 63,
+   "matched": [
+    "Hardware troubleshooting"
+   ],
+   "first_seen": "2027-01-01T08:42:29.316937Z",
+   "is_new": true
   },
   {
    "id": "d85352f88dd4",
@@ -1177,22 +1215,58 @@
    "is_new": false
   },
   {
-   "id": "bf1a93e9f66b",
-   "title": "Servicenow Business Analyst Itsm Hyderabad (India)",
-   "company": "CGI",
+   "id": "f1fcfaaf7c73",
+   "title": "ServiceNow Front-end Developer | PAN India | Immediate Joiner",
+   "company": "DigiHelic Solutions Pvt. Ltd.",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Talent.com",
+   "url": "https://in.talent.com/view?id=653021216026142422",
+   "posted": "2027-01-01T00:00:00.000Z",
+   "score": 61,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2027-01-02T08:03:22.025446Z",
+   "is_new": true
+  },
+  {
+   "id": "3a41b69103ad",
+   "title": "307202ServiceNow ITSM/Service Catalog",
+   "company": "Diverse Lynx India",
    "location": "Hyderabad",
    "mode": "onsite",
    "voice": "",
    "degree": "any",
    "source": "Jobrapido.com",
-   "url": "https://in.jobrapido.com/jobpreview/5865852358679855104",
-   "posted": "2026-12-16T00:00:00.000Z",
-   "score": 63,
+   "url": "https://in.jobrapido.com/jobpreview/7333633517709950976",
+   "posted": "2027-01-01T00:00:00.000Z",
+   "score": 61,
    "matched": [
     "ServiceNow"
    ],
-   "first_seen": "2026-12-19T06:41:32.534751Z",
-   "is_new": false
+   "first_seen": "2027-01-02T08:03:22.025446Z",
+   "is_new": true
+  },
+  {
+   "id": "9398e5e90d53",
+   "title": "ServiceNow Developer / Technical Consultant \u2013 SPM / HRSD / HAM",
+   "company": "GC Technologies Pvt Ltd",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "BeBee",
+   "url": "https://bebee.com/in/jobs/servicenow-developer-technical-consultant-spm-hrsd-ham-gc-technologies-pvt-ltd-hyderabad--fj-2541971014",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "score": 61,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2027-01-02T08:03:22.025446Z",
+   "is_new": true
   },
   {
    "id": "c7672bb0c6d7",
@@ -1287,19 +1361,19 @@
    "is_new": false
   },
   {
-   "id": "aae633294e5e",
-   "title": "Specialist, Vault Quality Support Engineer",
-   "company": "Msd",
+   "id": "550f88a03b53",
+   "title": "Analyst, Bank Payments AR&I, Preventive Fraud (6 months contract) (Hyderabad)",
+   "company": "Recognized",
    "location": "Hyderabad",
-   "mode": "onsite",
+   "mode": "remote",
    "voice": "",
    "degree": "any",
-   "source": "Sercanto",
-   "url": "https://www.sercanto.in/detail/a/specialist-vault-quality-support-engineer_hyderabad_256171832",
-   "posted": "2026-12-29T00:00:00.000Z",
+   "source": "Jobaaj",
+   "url": "https://www.jobaaj.com/job/recognized-analyst-bank-payments-ar-i-preventive-fraud-6-months-contract-hyderabad-hyderabad-1-to-5-years-2412518",
+   "posted": "2026-12-28T00:00:00.000Z",
    "score": 60,
    "matched": [],
-   "first_seen": "2026-12-31T08:15:57.266076Z",
+   "first_seen": "2026-12-27T07:33:04.839145Z",
    "is_new": false
   },
   {
@@ -1319,19 +1393,19 @@
    "is_new": false
   },
   {
-   "id": "550f88a03b53",
-   "title": "Analyst, Bank Payments AR&I, Preventive Fraud (6 months contract) (Hyderabad)",
-   "company": "Recognized",
+   "id": "aae633294e5e",
+   "title": "Specialist, Vault Quality Support Engineer",
+   "company": "Msd",
    "location": "Hyderabad",
-   "mode": "remote",
+   "mode": "onsite",
    "voice": "",
    "degree": "any",
-   "source": "Jobaaj",
-   "url": "https://www.jobaaj.com/job/recognized-analyst-bank-payments-ar-i-preventive-fraud-6-months-contract-hyderabad-hyderabad-1-to-5-years-2412518",
-   "posted": "2026-12-28T00:00:00.000Z",
+   "source": "Sercanto",
+   "url": "https://www.sercanto.in/detail/a/specialist-vault-quality-support-engineer_hyderabad_256171832",
+   "posted": "2026-12-29T00:00:00.000Z",
    "score": 60,
    "matched": [],
-   "first_seen": "2026-12-27T07:33:04.839145Z",
+   "first_seen": "2026-12-31T08:15:57.266076Z",
    "is_new": false
   },
   {
@@ -1396,22 +1470,6 @@
    "score": 60,
    "matched": [],
    "first_seen": "2026-12-25T07:52:57.843376Z",
-   "is_new": false
-  },
-  {
-   "id": "3a0d3efc3fae",
-   "title": "Wealth Management-Hyderabad-Specialist-Deposit Fraud (Telangana)",
-   "company": "Goldman Sachs",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/wealth-management-hyderabad-specialist-deposit-fraud-telangana/goldman-sachs/20281896",
-   "posted": "2026-12-17T00:00:00.000Z",
-   "score": 60,
-   "matched": [],
-   "first_seen": "2026-12-19T06:41:32.534751Z",
    "is_new": false
   },
   {
@@ -1508,7 +1566,7 @@
    "degree": "check",
    "source": "LinkedIn",
    "url": "https://in.linkedin.com/jobs/view/support-engineer-ii-selling-partner-experience-selling-partner-experience-specs-invictus-at-amazon-4482728882",
-   "posted": "2026-12-31T13:00:00.000Z",
+   "posted": "2026-12-31T00:00:00.000Z",
    "score": 56,
    "matched": [],
    "first_seen": "2027-01-01T08:42:29.316937Z",
@@ -1563,19 +1621,35 @@
    "is_new": false
   },
   {
-   "id": "2a471442b9f5",
-   "title": "Fraud Analyst / Dispute Analyst - US Voice Process 6.5 LPA",
-   "company": "Demographic Hr Services",
+   "id": "9d7f5c5c218b",
+   "title": "AML KYC Analyst - International Banking, Fraud Investigation, BPO",
+   "company": "Axis Services",
    "location": "Hyderabad",
    "mode": "onsite",
-   "voice": "voice",
-   "degree": "check",
+   "voice": "",
+   "degree": "any",
    "source": "Shine",
-   "url": "https://www.shine.com/jobs/fraud-analyst-dispute-analyst-us-voice-process-65-lpa/demographic-hr-services/20288118",
-   "posted": "2026-12-17T00:00:00.000Z",
-   "score": 56,
+   "url": "https://www.shine.com/jobs/aml-kyc-analyst-international-banking-fraud-investigation-bpo/axis-services/20552119",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "score": 55,
    "matched": [],
-   "first_seen": "2026-12-19T06:41:32.534751Z",
+   "first_seen": "2027-01-02T08:03:22.025446Z",
+   "is_new": true
+  },
+  {
+   "id": "25a8fc2ccbf5",
+   "title": "Financial Crimes Investigator - Fraud Investigation, CDD, Risk Management",
+   "company": "Axis Services",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "nonvoice",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/financial-crimes-investigator-fraud-investigation-cdd-risk-management/axis-services/20553904",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "score": 55,
+   "matched": [],
+   "first_seen": "2026-12-31T08:15:57.266076Z",
    "is_new": false
   },
   {
@@ -1605,22 +1679,6 @@
    "source": "Shine",
    "url": "https://www.shine.com/jobs/technical-support-engineer-pre-sales-network-storage/creatigrity-technologies-pvt-ltd/20528141",
    "posted": "2026-12-29T00:00:00.000Z",
-   "score": 55,
-   "matched": [],
-   "first_seen": "2026-12-31T08:15:57.266076Z",
-   "is_new": false
-  },
-  {
-   "id": "25a8fc2ccbf5",
-   "title": "Financial Crimes Investigator - Fraud Investigation, CDD, Risk Management",
-   "company": "Axis Services",
-   "location": "Hyderabad",
-   "mode": "onsite",
-   "voice": "nonvoice",
-   "degree": "any",
-   "source": "Shine",
-   "url": "https://www.shine.com/jobs/financial-crimes-investigator-fraud-investigation-cdd-risk-management/axis-services/20553904",
-   "posted": "2026-12-30T17:00:00.000Z",
    "score": 55,
    "matched": [],
    "first_seen": "2026-12-31T08:15:57.266076Z",
@@ -1820,6 +1878,24 @@
    "matched": [],
    "first_seen": "2026-12-27T07:33:04.839145Z",
    "is_new": false
+  },
+  {
+   "id": "df1188ffe10f",
+   "title": "Service Now Support",
+   "company": "Alignity Solutions",
+   "location": "Hyderabad",
+   "mode": "onsite",
+   "voice": "",
+   "degree": "any",
+   "source": "Shine",
+   "url": "https://www.shine.com/jobs/service-now-support/alignity-solutions/20561398",
+   "posted": "2026-12-31T00:00:00.000Z",
+   "score": 50,
+   "matched": [
+    "ServiceNow"
+   ],
+   "first_seen": "2027-01-02T08:03:22.025446Z",
+   "is_new": true
   },
   {
    "id": "9a6ed64ee0aa",
